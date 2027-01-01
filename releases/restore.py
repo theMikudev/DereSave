@@ -1,4 +1,4 @@
-"""Restore the private checkpoint archive into an empty folder without executing model code."""
+"""Restore the Yandere checkpoint archive into a new folder without executing model code."""
 from pathlib import Path
 import argparse,hashlib,json,re,shutil,urllib.request,zipfile
 

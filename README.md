@@ -2,7 +2,7 @@
 
 [Download Yandere 0.3.0](https://github.com/theMikudev/DereSave/releases/download/v0.3.0/yandere-0.3.0.zip) · [All release files](https://github.com/theMikudev/DereSave/releases/tag/v0.3.0) · [Benchmark data](reports/compact-scores.json)
 
-Yandere reviews instructions in AI skills and returns the exact Unicode ranges to inspect. This private GitHub repository preserves the source and model releases.
+Yandere reviews instructions in AI skills and returns the exact Unicode ranges to inspect. Start with **Yandere 0.3.0**, the latest stable version. The release includes two stable browser packages and a separate archive with all eight checkpoints.
 
 ## Run locally
 
@@ -12,13 +12,20 @@ For command-line use, unzip the [compact model](web/models/yandere-0.3.0.zip) an
 
 ## Restore the eight archived versions
 
-Download `yandere-checkpoints.zip` from the private release and run the following command from the repository root. Allow about 4 GB of free space.
+Download [yandere-checkpoints.zip](https://github.com/theMikudev/DereSave/releases/download/v0.3.0/yandere-checkpoints.zip) and run the following command from the repository root. Allow about 4 GB of free space.
 
 ```sh
 python releases/restore.py yandere-checkpoints.zip restored
 ```
 
-The script checks the archive and all 35 original file hashes. It retrieves the five unbundled base files from their pinned public revision. To restore entirely offline, append `--encoder /path/to/encoder` with the original five files. The original bucket layout is under `restored/deresave`, the shared backbone under `restored/encoder`, and the unpacked models under `restored/versions/<version>/model`. The two stable releases are 0.2.0 and 0.3.0. The private registry last selected 0.3.1-alpha.2.
+The script checks the archive and all 35 original file hashes. It retrieves the five unbundled base files from their pinned public revision. To restore entirely offline, append `--encoder /path/to/encoder` with the original five files. The original bucket layout is under `restored/deresave`, the shared backbone under `restored/encoder`, and the unpacked models under `restored/versions/<version>/model`.
+
+| Channel | Checkpoints |
+| --- | --- |
+| Stable | 0.3.0, 0.2.0 |
+| Experimental | 0.3.1-alpha.2, 0.3.1-alpha.1, 0.3.0-alpha.2, 0.2.0-alpha.7, 0.2.0-alpha.6, 0.2.0-alpha.1 |
+
+The archived registry points to an experimental build. Select 0.3.0 explicitly to reproduce the latest stable release.
 
 The following project notes and the [deployment guide](hosting/SETUP.md) describe the original training and hosting environment. Historical service URLs should no longer be used. Local caches, private environment files and raw third-party corpora are excluded.
 
