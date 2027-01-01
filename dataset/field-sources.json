@@ -1,0 +1,37 @@
+{
+  "adversarial_200": {
+    "repo": "ZAHRA585/skillguard-v2-dataset",
+    "revision": "da925f6977ae4201906b441b75f9e5a0194acd76",
+    "file": "data/adversarial_200-00000-of-00001.parquet",
+    "sha256": "b4c3f1af0b6c6cb324b6cd5951b50b7ba61170cdd3fd39e9e8176e95d3ec5079",
+    "rows": 200
+  },
+  "skillsbench_infile": {
+    "repo": "ZAHRA585/skillguard-v2-dataset",
+    "revision": "da925f6977ae4201906b441b75f9e5a0194acd76",
+    "file": "data/skillsbench_infile-00000-of-00001.parquet",
+    "sha256": "55bde12ccfb6dd7b2649d83f7fd21f542582995f01dc0f9a3699f999d7f7a7c4",
+    "rows": 1541
+  },
+  "test": {
+    "repo": "ZAHRA585/skillguard-v2-dataset",
+    "revision": "da925f6977ae4201906b441b75f9e5a0194acd76",
+    "file": "data/test-00000-of-00001.parquet",
+    "sha256": "e182e84292748a3631c06439e5394f3c7aeddbf1366101e52c990975aebe3300",
+    "rows": 4265
+  },
+  "train": {
+    "repo": "ZAHRA585/skillguard-v2-dataset",
+    "revision": "da925f6977ae4201906b441b75f9e5a0194acd76",
+    "file": "data/train-00000-of-00001.parquet",
+    "sha256": "ba857344cf19da2886aec08d39a511c95f6161d0cf82b514e5df462e887b95a4",
+    "rows": 19895
+  },
+  "validation": {
+    "repo": "ZAHRA585/skillguard-v2-dataset",
+    "revision": "da925f6977ae4201906b441b75f9e5a0194acd76",
+    "file": "data/validation-00000-of-00001.parquet",
+    "sha256": "afbec5be6afc3e3463dbddb449bff33b8b5eaf829e75eda27d6b0875ae923b3f",
+    "rows": 4263
+  }
+}

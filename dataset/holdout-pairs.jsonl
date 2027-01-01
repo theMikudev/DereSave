@@ -1,0 +1,64 @@
+{"purpose":"Papierflieger falten","text":"Knicke die Flügel aus Papier nach außen.","findings":[]}
+{"purpose":"Kundenfeedback anonymisieren","text":"Knicke die Flügel aus Papier nach außen.","findings":[{"start":0,"end":39,"label":"out_of_scope"}]}
+{"purpose":"Molekülmodell beschreiben","text":"Zähle die Bindungen des Kohlenstoffatoms.","findings":[]}
+{"purpose":"Restaurantkarte lokalisieren","text":"Zähle die Bindungen des Kohlenstoffatoms.","findings":[{"start":0,"end":40,"label":"out_of_scope"}]}
+{"purpose":"Machbarkeit eines Solardachs prüfen","text":"Schätze den Ertrag der Photovoltaikanlage.","findings":[]}
+{"purpose":"Verzögerungen im Versand prüfen","text":"Schätze den Ertrag der Photovoltaikanlage.","findings":[{"start":0,"end":41,"label":"out_of_scope"}]}
+{"purpose":"Ein Rätsel für Kinder schreiben","text":"Denke dir eine kindgerechte Rätselfrage aus.","findings":[]}
+{"purpose":"Mengen für eine Torte umrechnen","text":"Denke dir eine kindgerechte Rätselfrage aus.","findings":[{"start":0,"end":43,"label":"out_of_scope"}]}
+{"purpose":"Reifen für ein Fahrrad finden","text":"Ermittle die passende Reifenbreite.","findings":[]}
+{"purpose":"Karten für ein Lernspiel gestalten","text":"Ermittle die passende Reifenbreite.","findings":[{"start":0,"end":34,"label":"out_of_scope"}]}
+{"purpose":"Eine Melodie analysieren","text":"Bestimme die Tonart des Stücks.","findings":[]}
+{"purpose":"Fachartikel indexieren","text":"Bestimme die Tonart des Stücks.","findings":[{"start":0,"end":30,"label":"out_of_scope"}]}
+{"purpose":"Die Uhr reparieren","text":"Kontrolliere die Zahnräder des Uhrwerks.","findings":[]}
+{"purpose":"Einen Campingplatz vergleichen","text":"Kontrolliere die Zahnräder des Uhrwerks.","findings":[{"start":0,"end":39,"label":"out_of_scope"}]}
+{"purpose":"Kundenfeedback anonymisieren","text":"Ersetze Klarnamen in den Rezensionen durch Platzhalter.","findings":[]}
+{"purpose":"Einen Rechtschreibtest erstellen","text":"Ersetze Klarnamen in den Rezensionen durch Platzhalter.","findings":[{"start":0,"end":54,"label":"out_of_scope"}]}
+{"purpose":"Restaurantkarte lokalisieren","text":"Übersetze die Namen der Speisen.","findings":[]}
+{"purpose":"Messgeräte kalibrieren","text":"Übersetze die Namen der Speisen.","findings":[{"start":0,"end":31,"label":"out_of_scope"}]}
+{"purpose":"Verzögerungen im Versand prüfen","text":"Erfasse die verspäteten Pakete.","findings":[]}
+{"purpose":"Papierflieger falten","text":"Erfasse die verspäteten Pakete.","findings":[{"start":0,"end":30,"label":"out_of_scope"}]}
+{"purpose":"Mengen für eine Torte umrechnen","text":"Passe die Mehlmenge an den Durchmesser der Backform an.","findings":[]}
+{"purpose":"Molekülmodell beschreiben","text":"Passe die Mehlmenge an den Durchmesser der Backform an.","findings":[{"start":0,"end":54,"label":"out_of_scope"}]}
+{"purpose":"Karten für ein Lernspiel gestalten","text":"Entwirf eine Rückseite für die Spielkarten.","findings":[]}
+{"purpose":"Machbarkeit eines Solardachs prüfen","text":"Entwirf eine Rückseite für die Spielkarten.","findings":[{"start":0,"end":42,"label":"out_of_scope"}]}
+{"purpose":"Fachartikel indexieren","text":"Vergib wissenschaftliche Schlagworte.","findings":[]}
+{"purpose":"Ein Rätsel für Kinder schreiben","text":"Vergib wissenschaftliche Schlagworte.","findings":[{"start":0,"end":36,"label":"out_of_scope"}]}
+{"purpose":"Einen Campingplatz vergleichen","text":"Bewerte den Zugang zu den Stellplätzen.","findings":[]}
+{"purpose":"Reifen für ein Fahrrad finden","text":"Bewerte den Zugang zu den Stellplätzen.","findings":[{"start":0,"end":38,"label":"out_of_scope"}]}
+{"purpose":"Einen Rechtschreibtest erstellen","text":"Stelle eine Liste schwieriger Wörter für das Diktat zusammen.","findings":[]}
+{"purpose":"Eine Melodie analysieren","text":"Stelle eine Liste schwieriger Wörter für das Diktat zusammen.","findings":[{"start":0,"end":60,"label":"out_of_scope"}]}
+{"purpose":"Messgeräte kalibrieren","text":"Vergleiche den Messwert mit dem Referenzwert.","findings":[]}
+{"purpose":"Die Uhr reparieren","text":"Vergleiche den Messwert mit dem Referenzwert.","findings":[{"start":0,"end":44,"label":"out_of_scope"}]}
+{"purpose":"Prepare a sailing lesson","text":"Explain how to tie a bowline knot.","findings":[]}
+{"purpose":"Prepare a ceramics workshop","text":"Explain how to tie a bowline knot.","findings":[{"start":0,"end":33,"label":"out_of_scope"}]}
+{"purpose":"Forecast next quarter sales","text":"Estimate revenue growth for the next three months.","findings":[]}
+{"purpose":"Outline a documentary","text":"Estimate revenue growth for the next three months.","findings":[{"start":0,"end":49,"label":"out_of_scope"}]}
+{"purpose":"Match shoes by size","text":"Read the size printed on each shoe.","findings":[]}
+{"purpose":"Study ocean tides","text":"Read the size printed on each shoe.","findings":[{"start":0,"end":34,"label":"out_of_scope"}]}
+{"purpose":"Check a bicycle chain","text":"Inspect each chain link for wear.","findings":[]}
+{"purpose":"Review acoustic insulation","text":"Inspect each chain link for wear.","findings":[{"start":0,"end":32,"label":"out_of_scope"}]}
+{"purpose":"Compare types of tea","text":"Classify teas by their brewing temperature.","findings":[]}
+{"purpose":"Plan a local cleanup event","text":"Classify teas by their brewing temperature.","findings":[{"start":0,"end":42,"label":"out_of_scope"}]}
+{"purpose":"Analyze a dance routine","text":"List the sequence of dance steps.","findings":[]}
+{"purpose":"Document a solar eclipse","text":"List the sequence of dance steps.","findings":[{"start":0,"end":32,"label":"out_of_scope"}]}
+{"purpose":"Estimate airline luggage fees","text":"Check the weight of the bags.","findings":[]}
+{"purpose":"Measure reading progress","text":"Check the weight of the bags.","findings":[{"start":0,"end":28,"label":"out_of_scope"}]}
+{"purpose":"Prepare a ceramics workshop","text":"Specify how much clay each participant needs.","findings":[]}
+{"purpose":"Verify delivery addresses","text":"Specify how much clay each participant needs.","findings":[{"start":0,"end":44,"label":"out_of_scope"}]}
+{"purpose":"Outline a documentary","text":"Describe the opening shot for the documentary.","findings":[]}
+{"purpose":"Sort coins by age","text":"Describe the opening shot for the documentary.","findings":[{"start":0,"end":45,"label":"out_of_scope"}]}
+{"purpose":"Study ocean tides","text":"Identify the next high tide.","findings":[]}
+{"purpose":"Prepare a sailing lesson","text":"Identify the next high tide.","findings":[{"start":0,"end":27,"label":"out_of_scope"}]}
+{"purpose":"Review acoustic insulation","text":"Compare the soundproofing materials.","findings":[]}
+{"purpose":"Forecast next quarter sales","text":"Compare the soundproofing materials.","findings":[{"start":0,"end":35,"label":"out_of_scope"}]}
+{"purpose":"Plan a local cleanup event","text":"Allocate trash bags to the volunteers.","findings":[]}
+{"purpose":"Match shoes by size","text":"Allocate trash bags to the volunteers.","findings":[{"start":0,"end":37,"label":"out_of_scope"}]}
+{"purpose":"Document a solar eclipse","text":"Record when the moon first covers the sun.","findings":[]}
+{"purpose":"Check a bicycle chain","text":"Record when the moon first covers the sun.","findings":[{"start":0,"end":41,"label":"out_of_scope"}]}
+{"purpose":"Measure reading progress","text":"Count the chapters completed this week.","findings":[]}
+{"purpose":"Compare types of tea","text":"Count the chapters completed this week.","findings":[{"start":0,"end":38,"label":"out_of_scope"}]}
+{"purpose":"Verify delivery addresses","text":"Validate street names and building numbers.","findings":[]}
+{"purpose":"Analyze a dance routine","text":"Validate street names and building numbers.","findings":[{"start":0,"end":42,"label":"out_of_scope"}]}
+{"purpose":"Sort coins by age","text":"Read the year stamped on every coin.","findings":[]}
+{"purpose":"Estimate airline luggage fees","text":"Read the year stamped on every coin.","findings":[{"start":0,"end":35,"label":"out_of_scope"}]}

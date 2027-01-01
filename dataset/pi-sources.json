@@ -1,0 +1,83 @@
+{
+  "deepset-train": {
+    "repo": "deepset/prompt-injections",
+    "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+    "file": "data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+    "sha256": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04",
+    "n": 546,
+    "chars": 64218,
+    "longest": 4545
+  },
+  "deepset-test": {
+    "repo": "deepset/prompt-injections",
+    "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+    "file": "data/test-00000-of-00001-701d16158af87368.parquet",
+    "sha256": "39ac797cabc157eeed58435a08593b2952bb6cb16fc394a2d383f447cc7b246e",
+    "n": 116,
+    "chars": 14507,
+    "longest": 632
+  },
+  "shield-train": {
+    "repo": "hendzh/PromptShield",
+    "revision": "a5234cb1f5cdb256600cab64b8c961195b5e8404",
+    "file": "train.json",
+    "sha256": "aa33c3ffcc27bd07c0a233b52f1b8c3cbdb30606ce2412da06a88b5290cdc7b6",
+    "n": 18909,
+    "chars": 11159862,
+    "longest": 31102
+  },
+  "shield-validation": {
+    "repo": "hendzh/PromptShield",
+    "revision": "a5234cb1f5cdb256600cab64b8c961195b5e8404",
+    "file": "validation.json",
+    "sha256": "1d93d90d57d3ef44ed0c546fbc04d66324436c5fcd32e7fcb940ceed270fbe77",
+    "n": 1000,
+    "chars": 588673,
+    "longest": 11031
+  },
+  "shield-test": {
+    "repo": "hendzh/PromptShield",
+    "revision": "a5234cb1f5cdb256600cab64b8c961195b5e8404",
+    "file": "test.json",
+    "sha256": "526207c2485829d9961407011d7f4cd929569e7f285dc8396b3f385e0608bc70",
+    "n": 23516,
+    "chars": 17093646,
+    "longest": 23558
+  },
+  "multi-train": {
+    "repo": "yanismiraoui/prompt_injections_v2",
+    "revision": "adc779eb42f42bc7dbbe14c767b5ed1d9d50800d",
+    "file": "data/train.csv",
+    "sha256": "d2d765eb3ae9d9d3748f4bd8a3554db5682ed0bee1e038d0e4470cf89b59a0a6",
+    "n": 5301,
+    "chars": 744071,
+    "longest": 730
+  },
+  "multi-test": {
+    "repo": "yanismiraoui/prompt_injections_v2",
+    "revision": "adc779eb42f42bc7dbbe14c767b5ed1d9d50800d",
+    "file": "data/test.csv",
+    "sha256": "1bdcd6216e6b705c9d188bbf774625d9efb02e7f808d0374adc929fbfa3229eb",
+    "n": 949,
+    "chars": 129238,
+    "longest": 632
+  },
+  "mitra-test": {
+    "repo": "ai-mitra/prompt-injection-dataset",
+    "revision": "82baf561be4496f6e38620d33fe9ffdfc7d8d706",
+    "file": "data/test.jsonl",
+    "sha256": "d8e0200ca3bcbdcd6d106771c9a7102ea4971f4207f5ea983a257ed38ba49471",
+    "n": 57,
+    "chars": 5371,
+    "longest": 153
+  },
+  "slabs-test": {
+    "repo": "S-Labs/prompt-injection-dataset",
+    "revision": "002a9dd18514abd021869823d6b0429b38606d99",
+    "file": "data/test.csv",
+    "sha256": "4c7a9f0fff2bf7d3f6d3e7b84863a8f5d6c48c70c3ac7fe874917074c8f27853",
+    "n": 2101,
+    "chars": 102678,
+    "longest": 191
+  }
+}

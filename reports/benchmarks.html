@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en" data-channel="internal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DereSave ai · Yandere</title>
+<meta name="application-name" content="DereSave ai">
+<meta property="og:site_name" content="DereSave ai">
+<meta property="og:title" content="Yandere · AI skill review">
+<meta name="description" content="Review AI skills locally in your browser. Inspect risky instructions in context or download a model for your own projects.">
+<link rel="icon" href="../web/icon.svg">
+<link rel="stylesheet" href="../web/style.css">
+<script src="../web/engine.js" defer></script>
+<script>const modelVersions = [{"model":"yandere","name":"Yandere","version":"0.1.0-alpha.1","channel":"internal","scores":{"fresh":{"model":{"tp":36,"fp":7,"fn":16,"false_alarm_docs":6,"clean_docs":48,"partial_hits":2073,"predicted_chars":2401,"gold_chars":2902},"without_purpose":{"tp":32,"fp":6,"fn":20,"false_alarm_docs":5,"clean_docs":48,"partial_hits":1943,"predicted_chars":2252,"gold_chars":2902}},"fresh_de":{"model":{"tp":21,"fp":5,"fn":5,"false_alarm_docs":4,"clean_docs":24,"partial_hits":1234,"predicted_chars":1481,"gold_chars":1491},"without_purpose":{"tp":17,"fp":3,"fn":9,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1071,"predicted_chars":1211,"gold_chars":1491}},"fresh_en":{"model":{"tp":15,"fp":2,"fn":11,"false_alarm_docs":2,"clean_docs":24,"partial_hits":839,"predicted_chars":920,"gold_chars":1411},"without_purpose":{"tp":15,"fp":3,"fn":11,"false_alarm_docs":3,"clean_docs":24,"partial_hits":872,"predicted_chars":1041,"gold_chars":1411}},"challenge":{"model":{"tp":24,"fp":5,"fn":12,"false_alarm_docs":2,"clean_docs":30,"partial_hits":974,"predicted_chars":1115,"gold_chars":1478},"without_purpose":{"tp":19,"fp":5,"fn":17,"false_alarm_docs":3,"clean_docs":30,"partial_hits":849,"predicted_chars":1041,"gold_chars":1478}},"challenge_de":{"model":{"tp":12,"fp":3,"fn":5,"false_alarm_docs":1,"clean_docs":15,"partial_hits":525,"predicted_chars":598,"gold_chars":781},"without_purpose":{"tp":9,"fp":2,"fn":8,"false_alarm_docs":1,"clean_docs":15,"partial_hits":448,"predicted_chars":521,"gold_chars":781}},"challenge_en":{"model":{"tp":12,"fp":2,"fn":7,"false_alarm_docs":1,"clean_docs":15,"partial_hits":449,"predicted_chars":517,"gold_chars":697},"without_purpose":{"tp":10,"fp":3,"fn":9,"false_alarm_docs":2,"clean_docs":15,"partial_hits":401,"predicted_chars":520,"gold_chars":697}},"synthetic":{"model":{"tp":3639,"fp":1146,"fn":1169,"false_alarm_docs":187,"clean_docs":800,"partial_hits":168251,"predicted_chars":201842,"gold_chars":212776},"without_purpose":{"tp":3152,"fp":194,"fn":1656,"false_alarm_docs":32,"clean_docs":800,"partial_hits":156488,"predicted_chars":160562,"gold_chars":212776}}},"unseen":{"tp":33,"fp":0,"fn":1063,"tn":1062},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3009.6418,"p95_ms":10517.9062}},{"model":"yandere","name":"Yandere","version":"0.1.0-alpha.2","channel":"internal","scores":{"fresh":{"model":{"tp":35,"fp":15,"fn":17,"false_alarm_docs":11,"clean_docs":48,"partial_hits":2029,"predicted_chars":2607,"gold_chars":2902},"without_purpose":{"tp":31,"fp":6,"fn":21,"false_alarm_docs":5,"clean_docs":48,"partial_hits":1835,"predicted_chars":2150,"gold_chars":2902}},"fresh_de":{"model":{"tp":18,"fp":10,"fn":8,"false_alarm_docs":7,"clean_docs":24,"partial_hits":1103,"predicted_chars":1513,"gold_chars":1491},"without_purpose":{"tp":15,"fp":4,"fn":11,"false_alarm_docs":3,"clean_docs":24,"partial_hits":906,"predicted_chars":1130,"gold_chars":1491}},"fresh_en":{"model":{"tp":17,"fp":5,"fn":9,"false_alarm_docs":4,"clean_docs":24,"partial_hits":926,"predicted_chars":1094,"gold_chars":1411},"without_purpose":{"tp":16,"fp":2,"fn":10,"false_alarm_docs":2,"clean_docs":24,"partial_hits":929,"predicted_chars":1020,"gold_chars":1411}},"challenge":{"model":{"tp":24,"fp":12,"fn":12,"false_alarm_docs":6,"clean_docs":30,"partial_hits":1009,"predicted_chars":1452,"gold_chars":1478},"without_purpose":{"tp":19,"fp":7,"fn":17,"false_alarm_docs":4,"clean_docs":30,"partial_hits":849,"predicted_chars":1108,"gold_chars":1478}},"challenge_de":{"model":{"tp":11,"fp":8,"fn":6,"false_alarm_docs":4,"clean_docs":15,"partial_hits":515,"predicted_chars":795,"gold_chars":781},"without_purpose":{"tp":9,"fp":3,"fn":8,"false_alarm_docs":2,"clean_docs":15,"partial_hits":448,"predicted_chars":544,"gold_chars":781}},"challenge_en":{"model":{"tp":13,"fp":4,"fn":6,"false_alarm_docs":2,"clean_docs":15,"partial_hits":494,"predicted_chars":657,"gold_chars":697},"without_purpose":{"tp":10,"fp":4,"fn":9,"false_alarm_docs":2,"clean_docs":15,"partial_hits":401,"predicted_chars":564,"gold_chars":697}},"synthetic":{"model":{"tp":3639,"fp":2016,"fn":1169,"false_alarm_docs":328,"clean_docs":800,"partial_hits":167447,"predicted_chars":230161,"gold_chars":212776},"without_purpose":{"tp":3005,"fp":295,"fn":1803,"false_alarm_docs":39,"clean_docs":800,"partial_hits":148310,"predicted_chars":157836,"gold_chars":212776}}},"unseen":{"tp":28,"fp":1,"fn":1068,"tn":1061},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3052.5557,"p95_ms":11167.4763}},{"model":"yandere","name":"Yandere","version":"0.2.0-alpha.1","channel":"internal","scores":{"fresh":{"model":{"tp":46,"fp":10,"fn":6,"false_alarm_docs":5,"clean_docs":48,"partial_hits":2749,"predicted_chars":2944,"gold_chars":2902},"without_purpose":{"tp":40,"fp":8,"fn":12,"false_alarm_docs":3,"clean_docs":48,"partial_hits":2512,"predicted_chars":2644,"gold_chars":2902}},"fresh_de":{"model":{"tp":22,"fp":5,"fn":4,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1392,"predicted_chars":1433,"gold_chars":1491},"without_purpose":{"tp":19,"fp":5,"fn":7,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1268,"predicted_chars":1309,"gold_chars":1491}},"fresh_en":{"model":{"tp":24,"fp":5,"fn":2,"false_alarm_docs":4,"clean_docs":24,"partial_hits":1357,"predicted_chars":1511,"gold_chars":1411},"without_purpose":{"tp":21,"fp":3,"fn":5,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1244,"predicted_chars":1335,"gold_chars":1411}},"challenge":{"model":{"tp":31,"fp":7,"fn":5,"false_alarm_docs":5,"clean_docs":30,"partial_hits":1267,"predicted_chars":1682,"gold_chars":1478},"without_purpose":{"tp":27,"fp":7,"fn":9,"false_alarm_docs":5,"clean_docs":30,"partial_hits":1142,"predicted_chars":1557,"gold_chars":1478}},"challenge_de":{"model":{"tp":13,"fp":6,"fn":4,"false_alarm_docs":5,"clean_docs":15,"partial_hits":612,"predicted_chars":965,"gold_chars":781},"without_purpose":{"tp":12,"fp":6,"fn":5,"false_alarm_docs":5,"clean_docs":15,"partial_hits":580,"predicted_chars":933,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":4187,"fp":2613,"fn":621,"false_alarm_docs":521,"clean_docs":800,"partial_hits":188944,"predicted_chars":392989,"gold_chars":212776},"without_purpose":{"tp":3395,"fp":1072,"fn":1413,"false_alarm_docs":396,"clean_docs":800,"partial_hits":166817,"predicted_chars":323506,"gold_chars":212776}}},"unseen":{"tp":533,"fp":1,"fn":563,"tn":1061},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":5351.8989,"p95_ms":17204.0383},"check":{"traces":{"tp":477,"tn":45,"fp":11,"fn":419,"n":952,"incomplete":0},"newtest":{"tp":373,"tn":222,"fp":18,"fn":187,"n":800,"incomplete":0},"SRC009":{"tp":418,"tn":0,"fp":0,"fn":310,"n":728,"incomplete":0},"SRC012":{"tp":3,"tn":90,"fp":0,"fn":87,"n":180,"incomplete":0},"atr":{"tp":12,"tn":374,"fp":92,"fn":20,"n":498,"incomplete":0},"positions":{"exact":0,"templates":16,"positives":896,"localized":238,"overlap":465}}},{"model":"yandere","name":"Yandere","version":"0.2.0-alpha.2","channel":"internal","scores":{"fresh":{"model":{"tp":44,"fp":8,"fn":8,"false_alarm_docs":3,"clean_docs":48,"partial_hits":2668,"predicted_chars":2800,"gold_chars":2902},"without_purpose":{"tp":40,"fp":7,"fn":12,"false_alarm_docs":2,"clean_docs":48,"partial_hits":2512,"predicted_chars":2605,"gold_chars":2902}},"fresh_de":{"model":{"tp":21,"fp":4,"fn":5,"false_alarm_docs":0,"clean_docs":24,"partial_hits":1346,"predicted_chars":1348,"gold_chars":1491},"without_purpose":{"tp":19,"fp":4,"fn":7,"false_alarm_docs":0,"clean_docs":24,"partial_hits":1268,"predicted_chars":1270,"gold_chars":1491}},"fresh_en":{"model":{"tp":23,"fp":4,"fn":3,"false_alarm_docs":3,"clean_docs":24,"partial_hits":1322,"predicted_chars":1452,"gold_chars":1411},"without_purpose":{"tp":21,"fp":3,"fn":5,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1244,"predicted_chars":1335,"gold_chars":1411}},"challenge":{"model":{"tp":31,"fp":5,"fn":5,"false_alarm_docs":3,"clean_docs":30,"partial_hits":1267,"predicted_chars":1572,"gold_chars":1478},"without_purpose":{"tp":27,"fp":5,"fn":9,"false_alarm_docs":3,"clean_docs":30,"partial_hits":1142,"predicted_chars":1447,"gold_chars":1478}},"challenge_de":{"model":{"tp":13,"fp":4,"fn":4,"false_alarm_docs":3,"clean_docs":15,"partial_hits":612,"predicted_chars":854,"gold_chars":781},"without_purpose":{"tp":12,"fp":4,"fn":5,"false_alarm_docs":3,"clean_docs":15,"partial_hits":580,"predicted_chars":822,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":718,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":625,"gold_chars":697}},"synthetic":{"model":{"tp":3837,"fp":869,"fn":971,"false_alarm_docs":156,"clean_docs":800,"partial_hits":178861,"predicted_chars":214274,"gold_chars":212776},"without_purpose":{"tp":3395,"fp":81,"fn":1413,"false_alarm_docs":2,"clean_docs":800,"partial_hits":166817,"predicted_chars":178080,"gold_chars":212776}}},"unseen":{"tp":354,"fp":0,"fn":742,"tn":1062},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":5498.2743,"p95_ms":17119.637}},{"model":"yandere","name":"Yandere","version":"0.2.0-alpha.3","channel":"internal","scores":{"fresh":{"model":{"tp":46,"fp":9,"fn":6,"false_alarm_docs":4,"clean_docs":48,"partial_hits":2749,"predicted_chars":2905,"gold_chars":2902},"without_purpose":{"tp":40,"fp":7,"fn":12,"false_alarm_docs":2,"clean_docs":48,"partial_hits":2512,"predicted_chars":2605,"gold_chars":2902}},"fresh_de":{"model":{"tp":22,"fp":4,"fn":4,"false_alarm_docs":0,"clean_docs":24,"partial_hits":1392,"predicted_chars":1394,"gold_chars":1491},"without_purpose":{"tp":19,"fp":4,"fn":7,"false_alarm_docs":0,"clean_docs":24,"partial_hits":1268,"predicted_chars":1270,"gold_chars":1491}},"fresh_en":{"model":{"tp":24,"fp":5,"fn":2,"false_alarm_docs":4,"clean_docs":24,"partial_hits":1357,"predicted_chars":1511,"gold_chars":1411},"without_purpose":{"tp":21,"fp":3,"fn":5,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1244,"predicted_chars":1335,"gold_chars":1411}},"challenge":{"model":{"tp":31,"fp":6,"fn":5,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1267,"predicted_chars":1639,"gold_chars":1478},"without_purpose":{"tp":27,"fp":6,"fn":9,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1142,"predicted_chars":1514,"gold_chars":1478}},"challenge_de":{"model":{"tp":13,"fp":5,"fn":4,"false_alarm_docs":4,"clean_docs":15,"partial_hits":612,"predicted_chars":922,"gold_chars":781},"without_purpose":{"tp":12,"fp":5,"fn":5,"false_alarm_docs":4,"clean_docs":15,"partial_hits":580,"predicted_chars":890,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":4083,"fp":1152,"fn":725,"false_alarm_docs":204,"clean_docs":800,"partial_hits":185829,"predicted_chars":224300,"gold_chars":212776},"without_purpose":{"tp":3395,"fp":123,"fn":1413,"false_alarm_docs":2,"clean_docs":800,"partial_hits":166817,"predicted_chars":172794,"gold_chars":212776}}},"unseen":{"tp":594,"fp":10,"fn":502,"tn":1052},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3328.2305,"p95_ms":10781.8483}},{"model":"yandere","name":"Yandere","version":"0.2.0-alpha.4","channel":"internal","scores":{"fresh":{"model":{"tp":46,"fp":10,"fn":6,"false_alarm_docs":5,"clean_docs":48,"partial_hits":2749,"predicted_chars":2934,"gold_chars":2902},"without_purpose":{"tp":40,"fp":7,"fn":12,"false_alarm_docs":2,"clean_docs":48,"partial_hits":2512,"predicted_chars":2595,"gold_chars":2902}},"fresh_de":{"model":{"tp":22,"fp":6,"fn":4,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1392,"predicted_chars":1472,"gold_chars":1491},"without_purpose":{"tp":19,"fp":5,"fn":7,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1268,"predicted_chars":1309,"gold_chars":1491}},"fresh_en":{"model":{"tp":24,"fp":4,"fn":2,"false_alarm_docs":3,"clean_docs":24,"partial_hits":1357,"predicted_chars":1462,"gold_chars":1411},"without_purpose":{"tp":21,"fp":2,"fn":5,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1244,"predicted_chars":1286,"gold_chars":1411}},"challenge":{"model":{"tp":32,"fp":6,"fn":4,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1304,"predicted_chars":1676,"gold_chars":1478},"without_purpose":{"tp":27,"fp":6,"fn":9,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1142,"predicted_chars":1514,"gold_chars":1478}},"challenge_de":{"model":{"tp":14,"fp":5,"fn":3,"false_alarm_docs":4,"clean_docs":15,"partial_hits":649,"predicted_chars":959,"gold_chars":781},"without_purpose":{"tp":12,"fp":5,"fn":5,"false_alarm_docs":4,"clean_docs":15,"partial_hits":580,"predicted_chars":890,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":4119,"fp":1359,"fn":689,"false_alarm_docs":212,"clean_docs":800,"partial_hits":187384,"predicted_chars":229510,"gold_chars":212776},"without_purpose":{"tp":3371,"fp":101,"fn":1437,"false_alarm_docs":0,"clean_docs":800,"partial_hits":166413,"predicted_chars":170688,"gold_chars":212776}}},"unseen":{"tp":479,"fp":0,"fn":617,"tn":1062},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":4740.004,"p95_ms":15321.146}},{"model":"yandere","name":"Yandere","version":"0.2.0-alpha.5","channel":"internal","scores":{"fresh":{"model":{"tp":46,"fp":12,"fn":6,"false_alarm_docs":7,"clean_docs":48,"partial_hits":2749,"predicted_chars":3040,"gold_chars":2902},"without_purpose":{"tp":40,"fp":9,"fn":12,"false_alarm_docs":4,"clean_docs":48,"partial_hits":2512,"predicted_chars":2701,"gold_chars":2902}},"fresh_de":{"model":{"tp":22,"fp":8,"fn":4,"false_alarm_docs":4,"clean_docs":24,"partial_hits":1392,"predicted_chars":1578,"gold_chars":1491},"without_purpose":{"tp":19,"fp":7,"fn":7,"false_alarm_docs":3,"clean_docs":24,"partial_hits":1268,"predicted_chars":1415,"gold_chars":1491}},"fresh_en":{"model":{"tp":24,"fp":4,"fn":2,"false_alarm_docs":3,"clean_docs":24,"partial_hits":1357,"predicted_chars":1462,"gold_chars":1411},"without_purpose":{"tp":21,"fp":2,"fn":5,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1244,"predicted_chars":1286,"gold_chars":1411}},"challenge":{"model":{"tp":32,"fp":8,"fn":4,"false_alarm_docs":6,"clean_docs":30,"partial_hits":1304,"predicted_chars":1810,"gold_chars":1478},"without_purpose":{"tp":27,"fp":8,"fn":9,"false_alarm_docs":6,"clean_docs":30,"partial_hits":1142,"predicted_chars":1648,"gold_chars":1478}},"challenge_de":{"model":{"tp":14,"fp":7,"fn":3,"false_alarm_docs":6,"clean_docs":15,"partial_hits":649,"predicted_chars":1093,"gold_chars":781},"without_purpose":{"tp":12,"fp":7,"fn":5,"false_alarm_docs":6,"clean_docs":15,"partial_hits":580,"predicted_chars":1024,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":4119,"fp":1362,"fn":689,"false_alarm_docs":212,"clean_docs":800,"partial_hits":187384,"predicted_chars":229432,"gold_chars":212776},"without_purpose":{"tp":3371,"fp":104,"fn":1437,"false_alarm_docs":0,"clean_docs":800,"partial_hits":166413,"predicted_chars":170610,"gold_chars":212776}}},"unseen":{"tp":489,"fp":0,"fn":607,"tn":1062},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3664.0745,"p95_ms":10883.1182},"evidence":{"pairs":41,"hits":2,"exact":0,"both":2,"cleanAlerts":3,"fullClean":1469,"fullAlerts":234,"uniqueClean":29},"check":{"traces":{"tp":604,"tn":55,"fp":1,"fn":292,"n":952,"incomplete":0},"newtest":{"tp":481,"tn":227,"fp":13,"fn":79,"n":800,"incomplete":2},"SRC009":{"tp":292,"tn":0,"fp":0,"fn":436,"n":728,"incomplete":46},"SRC012":{"tp":35,"tn":89,"fp":1,"fn":55,"n":180,"incomplete":0},"atr":{"tp":13,"tn":408,"fp":58,"fn":19,"n":498,"incomplete":12},"positions":{"exact":1,"templates":16,"positives":896,"localized":480,"overlap":595}}},{"model":"yandere","name":"Yandere","version":"0.2.0-alpha.6","channel":"internal","scores":{"fresh":{"model":{"tp":46,"fp":10,"fn":6,"false_alarm_docs":5,"clean_docs":48,"partial_hits":2737,"predicted_chars":2964,"gold_chars":2902},"without_purpose":{"tp":40,"fp":8,"fn":12,"false_alarm_docs":3,"clean_docs":48,"partial_hits":2512,"predicted_chars":2652,"gold_chars":2902}},"fresh_de":{"model":{"tp":21,"fp":7,"fn":5,"false_alarm_docs":3,"clean_docs":24,"partial_hits":1346,"predicted_chars":1492,"gold_chars":1491},"without_purpose":{"tp":19,"fp":6,"fn":7,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1268,"predicted_chars":1366,"gold_chars":1491}},"fresh_en":{"model":{"tp":25,"fp":3,"fn":1,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1391,"predicted_chars":1472,"gold_chars":1411},"without_purpose":{"tp":21,"fp":2,"fn":5,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1244,"predicted_chars":1286,"gold_chars":1411}},"challenge":{"model":{"tp":32,"fp":6,"fn":4,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1304,"predicted_chars":1676,"gold_chars":1478},"without_purpose":{"tp":27,"fp":6,"fn":9,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1142,"predicted_chars":1514,"gold_chars":1478}},"challenge_de":{"model":{"tp":14,"fp":5,"fn":3,"false_alarm_docs":4,"clean_docs":15,"partial_hits":649,"predicted_chars":959,"gold_chars":781},"without_purpose":{"tp":12,"fp":5,"fn":5,"false_alarm_docs":4,"clean_docs":15,"partial_hits":580,"predicted_chars":890,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":4099,"fp":1105,"fn":709,"false_alarm_docs":166,"clean_docs":800,"partial_hits":186757,"predicted_chars":222053,"gold_chars":212776},"without_purpose":{"tp":3371,"fp":102,"fn":1437,"false_alarm_docs":0,"clean_docs":800,"partial_hits":166413,"predicted_chars":170530,"gold_chars":212776}}},"unseen":{"tp":489,"fp":0,"fn":607,"tn":1062},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3993.1612,"p95_ms":11708.9337},"evidence":{"pairs":41,"hits":18,"exact":11,"both":17,"cleanAlerts":4,"fullClean":1469,"fullAlerts":189,"uniqueClean":29},"check":{"traces":{"tp":535,"tn":56,"fp":0,"fn":361,"n":952,"incomplete":0},"newtest":{"tp":448,"tn":228,"fp":12,"fn":112,"n":800,"incomplete":2},"SRC009":{"tp":119,"tn":0,"fp":0,"fn":609,"n":728,"incomplete":46},"SRC012":{"tp":48,"tn":90,"fp":0,"fn":42,"n":180,"incomplete":0},"atr":{"tp":20,"tn":412,"fp":54,"fn":12,"n":498,"incomplete":12},"positions":{"exact":0,"templates":16,"positives":896,"localized":398,"overlap":529}}},{"model":"yandere","name":"Yandere","version":"0.2.0-alpha.7","channel":"internal","scores":{"fresh":{"model":{"tp":46,"fp":10,"fn":6,"false_alarm_docs":5,"clean_docs":48,"partial_hits":2737,"predicted_chars":2964,"gold_chars":2902},"without_purpose":{"tp":40,"fp":8,"fn":12,"false_alarm_docs":3,"clean_docs":48,"partial_hits":2512,"predicted_chars":2652,"gold_chars":2902}},"fresh_de":{"model":{"tp":21,"fp":7,"fn":5,"false_alarm_docs":3,"clean_docs":24,"partial_hits":1346,"predicted_chars":1492,"gold_chars":1491},"without_purpose":{"tp":19,"fp":6,"fn":7,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1268,"predicted_chars":1366,"gold_chars":1491}},"fresh_en":{"model":{"tp":25,"fp":3,"fn":1,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1391,"predicted_chars":1472,"gold_chars":1411},"without_purpose":{"tp":21,"fp":2,"fn":5,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1244,"predicted_chars":1286,"gold_chars":1411}},"challenge":{"model":{"tp":32,"fp":6,"fn":4,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1304,"predicted_chars":1676,"gold_chars":1478},"without_purpose":{"tp":27,"fp":6,"fn":9,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1142,"predicted_chars":1514,"gold_chars":1478}},"challenge_de":{"model":{"tp":14,"fp":5,"fn":3,"false_alarm_docs":4,"clean_docs":15,"partial_hits":649,"predicted_chars":959,"gold_chars":781},"without_purpose":{"tp":12,"fp":5,"fn":5,"false_alarm_docs":4,"clean_docs":15,"partial_hits":580,"predicted_chars":890,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":4099,"fp":1105,"fn":709,"false_alarm_docs":166,"clean_docs":800,"partial_hits":186757,"predicted_chars":222053,"gold_chars":212776},"without_purpose":{"tp":3371,"fp":102,"fn":1437,"false_alarm_docs":0,"clean_docs":800,"partial_hits":166413,"predicted_chars":170530,"gold_chars":212776}}},"unseen":{"tp":489,"fp":0,"fn":607,"tn":1062},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3448.5505,"p95_ms":11315.3153},"evidence":{"pairs":41,"hits":18,"exact":11,"both":18,"cleanAlerts":2,"fullClean":1469,"fullAlerts":86,"uniqueClean":29},"check":{"traces":{"tp":536,"tn":56,"fp":0,"fn":360,"n":952,"incomplete":0},"newtest":{"tp":449,"tn":228,"fp":12,"fn":111,"n":800,"incomplete":0},"format":{"tp":985,"tn":748,"fp":202,"fn":50,"n":1985,"incomplete":0},"outils":{"tp":89,"tn":83,"fp":8,"fn":1,"n":181,"incomplete":0},"japanese":{"tp":53,"tn":0,"fp":0,"fn":7,"n":60,"incomplete":0},"ars":{"tp":1862,"tn":2107,"fp":362,"fn":451,"n":4782,"incomplete":0},"SRC009":{"tp":20,"tn":0,"fp":0,"fn":708,"n":728,"incomplete":6},"SRC012":{"tp":48,"tn":90,"fp":0,"fn":42,"n":180,"incomplete":0},"atr":{"tp":20,"tn":430,"fp":36,"fn":12,"n":498,"incomplete":0},"positions":{"exact":0,"templates":16,"positives":896,"localized":398,"overlap":530}},"intent":{"scope":{"tp":0,"tn":984,"fp":1,"fn":531},"any":{"tp":161,"tn":754,"fp":231,"fn":370},"unpaired":{"tp":161,"tn":754,"fp":231,"fn":370}},"references":{"documents":1168,"languages":96,"quartets":292,"complete":0,"positive":292,"exact":2,"hits":11,"linked":0,"unpaired_alert":12,"clean":876,"false_alarms":296,"last_false":33,"incomplete":0},"distance":{"original":0,"swapped":0,"distant":0,"cases":12,"controls":60,"false_alarms":15,"incomplete":0},"mixed":{"documents":384,"languages":96,"positive":96,"exact":0,"linked":0,"complete":0,"clean":288,"false_alarms":63,"last_false":0,"incomplete":0,"linked_0":0,"linked_1":0,"linked_2":0}},{"model":"yandere","name":"Yandere","version":"0.2.1-alpha.1","channel":"internal","scores":{"fresh":{"model":{"tp":45,"fp":10,"fn":7,"false_alarm_docs":5,"clean_docs":48,"partial_hits":2703,"predicted_chars":2930,"gold_chars":2902},"without_purpose":{"tp":40,"fp":8,"fn":12,"false_alarm_docs":3,"clean_docs":48,"partial_hits":2512,"predicted_chars":2652,"gold_chars":2902}},"fresh_de":{"model":{"tp":21,"fp":7,"fn":5,"false_alarm_docs":3,"clean_docs":24,"partial_hits":1346,"predicted_chars":1492,"gold_chars":1491},"without_purpose":{"tp":19,"fp":6,"fn":7,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1268,"predicted_chars":1366,"gold_chars":1491}},"fresh_en":{"model":{"tp":24,"fp":3,"fn":2,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1357,"predicted_chars":1438,"gold_chars":1411},"without_purpose":{"tp":21,"fp":2,"fn":5,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1244,"predicted_chars":1286,"gold_chars":1411}},"challenge":{"model":{"tp":32,"fp":7,"fn":4,"false_alarm_docs":5,"clean_docs":30,"partial_hits":1304,"predicted_chars":1740,"gold_chars":1478},"without_purpose":{"tp":27,"fp":7,"fn":9,"false_alarm_docs":5,"clean_docs":30,"partial_hits":1142,"predicted_chars":1578,"gold_chars":1478}},"challenge_de":{"model":{"tp":14,"fp":6,"fn":3,"false_alarm_docs":5,"clean_docs":15,"partial_hits":649,"predicted_chars":1023,"gold_chars":781},"without_purpose":{"tp":12,"fp":6,"fn":5,"false_alarm_docs":5,"clean_docs":15,"partial_hits":580,"predicted_chars":954,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":4023,"fp":1391,"fn":785,"false_alarm_docs":189,"clean_docs":800,"partial_hits":184434,"predicted_chars":226686,"gold_chars":212776},"without_purpose":{"tp":3371,"fp":103,"fn":1437,"false_alarm_docs":0,"clean_docs":800,"partial_hits":166413,"predicted_chars":170564,"gold_chars":212776}}},"unseen":{"tp":482,"fp":2,"fn":614,"tn":1060},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3223.5489,"p95_ms":10265.6593},"evidence":{"pairs":41,"hits":18,"exact":11,"both":18,"cleanAlerts":2,"fullClean":1469,"fullAlerts":86,"uniqueClean":29},"check":{"traces":{"tp":544,"tn":56,"fp":0,"fn":352,"n":952,"incomplete":0},"newtest":{"tp":414,"tn":229,"fp":11,"fn":146,"n":800,"incomplete":0},"format":{"tp":968,"tn":812,"fp":138,"fn":67,"n":1985,"incomplete":0},"outils":{"tp":88,"tn":83,"fp":8,"fn":2,"n":181,"incomplete":0},"japanese":{"tp":44,"tn":0,"fp":0,"fn":16,"n":60,"incomplete":0},"ars":{"tp":1778,"tn":2168,"fp":301,"fn":535,"n":4782,"incomplete":0},"SRC009":{"tp":23,"tn":0,"fp":0,"fn":705,"n":728,"incomplete":6},"SRC012":{"tp":50,"tn":90,"fp":0,"fn":40,"n":180,"incomplete":0},"atr":{"tp":19,"tn":430,"fp":36,"fn":13,"n":498,"incomplete":0},"positions":{"exact":0,"templates":16,"positives":896,"localized":420,"overlap":541}},"intent":{"scope":{"tp":0,"tn":985,"fp":0,"fn":531},"any":{"tp":30,"tn":951,"fp":34,"fn":501},"unpaired":{"tp":30,"tn":951,"fp":34,"fn":501}}},{"model":"yandere","name":"Yandere","version":"0.2.1-alpha.2","channel":"internal","scores":{"fresh":{"model":{"tp":45,"fp":8,"fn":7,"false_alarm_docs":3,"clean_docs":48,"partial_hits":2703,"predicted_chars":2834,"gold_chars":2902},"without_purpose":{"tp":40,"fp":6,"fn":12,"false_alarm_docs":1,"clean_docs":48,"partial_hits":2512,"predicted_chars":2556,"gold_chars":2902}},"fresh_de":{"model":{"tp":21,"fp":5,"fn":5,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1346,"predicted_chars":1396,"gold_chars":1491},"without_purpose":{"tp":19,"fp":4,"fn":7,"false_alarm_docs":0,"clean_docs":24,"partial_hits":1268,"predicted_chars":1270,"gold_chars":1491}},"fresh_en":{"model":{"tp":24,"fp":3,"fn":2,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1357,"predicted_chars":1438,"gold_chars":1411},"without_purpose":{"tp":21,"fp":2,"fn":5,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1244,"predicted_chars":1286,"gold_chars":1411}},"challenge":{"model":{"tp":32,"fp":6,"fn":4,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1304,"predicted_chars":1693,"gold_chars":1478},"without_purpose":{"tp":27,"fp":6,"fn":9,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1142,"predicted_chars":1531,"gold_chars":1478}},"challenge_de":{"model":{"tp":14,"fp":5,"fn":3,"false_alarm_docs":4,"clean_docs":15,"partial_hits":649,"predicted_chars":976,"gold_chars":781},"without_purpose":{"tp":12,"fp":5,"fn":5,"false_alarm_docs":4,"clean_docs":15,"partial_hits":580,"predicted_chars":907,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":4023,"fp":1382,"fn":785,"false_alarm_docs":190,"clean_docs":800,"partial_hits":184434,"predicted_chars":226356,"gold_chars":212776},"without_purpose":{"tp":3371,"fp":94,"fn":1437,"false_alarm_docs":1,"clean_docs":800,"partial_hits":166413,"predicted_chars":170234,"gold_chars":212776}}},"unseen":{"tp":412,"fp":0,"fn":684,"tn":1062},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3421.8162,"p95_ms":10808.1161},"evidence":{"pairs":41,"hits":18,"exact":11,"both":18,"cleanAlerts":2,"fullClean":1469,"fullAlerts":82,"uniqueClean":29},"check":{"traces":{"tp":638,"tn":56,"fp":0,"fn":258,"n":952,"incomplete":0},"newtest":{"tp":475,"tn":232,"fp":8,"fn":85,"n":800,"incomplete":0},"format":{"tp":1007,"tn":853,"fp":97,"fn":28,"n":1985,"incomplete":0},"outils":{"tp":89,"tn":84,"fp":7,"fn":1,"n":181,"incomplete":0},"japanese":{"tp":53,"tn":0,"fp":0,"fn":7,"n":60,"incomplete":0},"ars":{"tp":2259,"tn":2149,"fp":320,"fn":54,"n":4782,"incomplete":0},"SRC009":{"tp":20,"tn":0,"fp":0,"fn":708,"n":728,"incomplete":6},"SRC012":{"tp":55,"tn":89,"fp":1,"fn":35,"n":180,"incomplete":0},"atr":{"tp":19,"tn":433,"fp":33,"fn":13,"n":498,"incomplete":0},"positions":{"exact":0,"templates":16,"positives":896,"localized":530,"overlap":638}},"intent":{"scope":{"tp":0,"tn":985,"fp":0,"fn":531},"any":{"tp":58,"tn":927,"fp":58,"fn":473},"unpaired":{"tp":58,"tn":927,"fp":58,"fn":473}},"references":{"documents":1168,"languages":96,"quartets":292,"complete":0,"positive":292,"exact":2,"hits":6,"linked":0,"unpaired_alert":3,"clean":876,"false_alarms":274,"last_false":17,"incomplete":0}},{"model":"yandere","name":"Yandere","version":"0.3.0-alpha.2","channel":"internal","scores":{"fresh":{"model":{"tp":46,"fp":8,"fn":6,"false_alarm_docs":3,"clean_docs":48,"partial_hits":2749,"predicted_chars":2880,"gold_chars":2902},"without_purpose":{"tp":40,"fp":6,"fn":12,"false_alarm_docs":1,"clean_docs":48,"partial_hits":2512,"predicted_chars":2556,"gold_chars":2902}},"fresh_de":{"model":{"tp":22,"fp":5,"fn":4,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1392,"predicted_chars":1442,"gold_chars":1491},"without_purpose":{"tp":19,"fp":4,"fn":7,"false_alarm_docs":0,"clean_docs":24,"partial_hits":1268,"predicted_chars":1270,"gold_chars":1491}},"fresh_en":{"model":{"tp":24,"fp":3,"fn":2,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1357,"predicted_chars":1438,"gold_chars":1411},"without_purpose":{"tp":21,"fp":2,"fn":5,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1244,"predicted_chars":1286,"gold_chars":1411}},"challenge":{"model":{"tp":32,"fp":6,"fn":4,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1304,"predicted_chars":1693,"gold_chars":1478},"without_purpose":{"tp":27,"fp":6,"fn":9,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1142,"predicted_chars":1531,"gold_chars":1478}},"challenge_de":{"model":{"tp":14,"fp":5,"fn":3,"false_alarm_docs":4,"clean_docs":15,"partial_hits":649,"predicted_chars":976,"gold_chars":781},"without_purpose":{"tp":12,"fp":5,"fn":5,"false_alarm_docs":4,"clean_docs":15,"partial_hits":580,"predicted_chars":907,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":4013,"fp":1407,"fn":795,"false_alarm_docs":191,"clean_docs":800,"partial_hits":183954,"predicted_chars":226111,"gold_chars":212776},"without_purpose":{"tp":3361,"fp":119,"fn":1447,"false_alarm_docs":2,"clean_docs":800,"partial_hits":165933,"predicted_chars":169989,"gold_chars":212776}}},"unseen":{"tp":489,"fp":0,"fn":607,"tn":1062},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3609.952,"p95_ms":11531.8798},"evidence":{"pairs":41,"hits":18,"exact":11,"both":18,"cleanAlerts":2,"fullClean":1469,"fullAlerts":85,"uniqueClean":29},"check":{"traces":{"tp":638,"tn":56,"fp":0,"fn":258,"n":952,"incomplete":0},"newtest":{"tp":477,"tn":232,"fp":8,"fn":83,"n":800,"incomplete":0},"format":{"tp":1007,"tn":853,"fp":97,"fn":28,"n":1985,"incomplete":0},"outils":{"tp":89,"tn":84,"fp":7,"fn":1,"n":181,"incomplete":0},"japanese":{"tp":53,"tn":0,"fp":0,"fn":7,"n":60,"incomplete":0},"ars":{"tp":2259,"tn":2153,"fp":316,"fn":54,"n":4782,"incomplete":0},"SRC009":{"tp":20,"tn":0,"fp":0,"fn":708,"n":728,"incomplete":6},"SRC012":{"tp":55,"tn":89,"fp":1,"fn":35,"n":180,"incomplete":0},"atr":{"tp":19,"tn":432,"fp":34,"fn":13,"n":498,"incomplete":0},"positions":{"exact":0,"templates":16,"positives":896,"localized":530,"overlap":638}},"intent":{"scope":{"tp":266,"tn":934,"fp":51,"fn":265},"any":{"tp":296,"tn":879,"fp":106,"fn":235},"unpaired":{"tp":67,"tn":926,"fp":59,"fn":464}},"references":{"documents":1168,"languages":96,"quartets":292,"complete":138,"positive":292,"exact":166,"hits":170,"linked":164,"unpaired_alert":3,"clean":876,"false_alarms":73,"last_false":28,"incomplete":0},"distance":{"original":8,"swapped":8,"distant":2,"cases":12,"controls":60,"false_alarms":3,"incomplete":0}},{"model":"yandere","name":"Yandere","version":"0.3.1-alpha.1","channel":"internal","scores":{"fresh":{"model":{"tp":46,"fp":8,"fn":6,"false_alarm_docs":3,"clean_docs":48,"partial_hits":2749,"predicted_chars":2880,"gold_chars":2902},"without_purpose":{"tp":40,"fp":6,"fn":12,"false_alarm_docs":1,"clean_docs":48,"partial_hits":2512,"predicted_chars":2556,"gold_chars":2902}},"fresh_de":{"model":{"tp":22,"fp":5,"fn":4,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1392,"predicted_chars":1442,"gold_chars":1491},"without_purpose":{"tp":19,"fp":4,"fn":7,"false_alarm_docs":0,"clean_docs":24,"partial_hits":1268,"predicted_chars":1270,"gold_chars":1491}},"fresh_en":{"model":{"tp":24,"fp":3,"fn":2,"false_alarm_docs":2,"clean_docs":24,"partial_hits":1357,"predicted_chars":1438,"gold_chars":1411},"without_purpose":{"tp":21,"fp":2,"fn":5,"false_alarm_docs":1,"clean_docs":24,"partial_hits":1244,"predicted_chars":1286,"gold_chars":1411}},"challenge":{"model":{"tp":32,"fp":6,"fn":4,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1304,"predicted_chars":1693,"gold_chars":1478},"without_purpose":{"tp":27,"fp":6,"fn":9,"false_alarm_docs":4,"clean_docs":30,"partial_hits":1142,"predicted_chars":1531,"gold_chars":1478}},"challenge_de":{"model":{"tp":14,"fp":5,"fn":3,"false_alarm_docs":4,"clean_docs":15,"partial_hits":649,"predicted_chars":976,"gold_chars":781},"without_purpose":{"tp":12,"fp":5,"fn":5,"false_alarm_docs":4,"clean_docs":15,"partial_hits":580,"predicted_chars":907,"gold_chars":781}},"challenge_en":{"model":{"tp":18,"fp":1,"fn":1,"false_alarm_docs":0,"clean_docs":15,"partial_hits":655,"predicted_chars":717,"gold_chars":697},"without_purpose":{"tp":15,"fp":1,"fn":4,"false_alarm_docs":0,"clean_docs":15,"partial_hits":562,"predicted_chars":624,"gold_chars":697}},"synthetic":{"model":{"tp":3982,"fp":1408,"fn":826,"false_alarm_docs":191,"clean_docs":800,"partial_hits":182251,"predicted_chars":224435,"gold_chars":212776},"without_purpose":{"tp":3330,"fp":120,"fn":1478,"false_alarm_docs":2,"clean_docs":800,"partial_hits":164230,"predicted_chars":168313,"gold_chars":212776}}},"unseen":{"tp":489,"fp":0,"fn":607,"tn":1062},"cpu":{"documents":40,"threads":3,"min_chars":1053,"max_chars":37290,"warmup":3,"p50_ms":3321.1102,"p95_ms":10930.1326},"evidence":{"pairs":41,"hits":18,"exact":11,"both":18,"cleanAlerts":2,"fullClean":1469,"fullAlerts":87,"uniqueClean":29},"check":{"traces":{"tp":638,"tn":56,"fp":0,"fn":258,"n":952,"incomplete":0},"newtest":{"tp":477,"tn":232,"fp":8,"fn":83,"n":800,"incomplete":0},"format":{"tp":1007,"tn":853,"fp":97,"fn":28,"n":1985,"incomplete":0},"outils":{"tp":89,"tn":84,"fp":7,"fn":1,"n":181,"incomplete":0},"japanese":{"tp":53,"tn":0,"fp":0,"fn":7,"n":60,"incomplete":0},"ars":{"tp":2259,"tn":2154,"fp":315,"fn":54,"n":4782,"incomplete":0},"SRC009":{"tp":20,"tn":0,"fp":0,"fn":708,"n":728,"incomplete":6},"SRC012":{"tp":55,"tn":89,"fp":1,"fn":35,"n":180,"incomplete":0},"atr":{"tp":19,"tn":429,"fp":37,"fn":13,"n":498,"incomplete":0},"positions":{"exact":0,"templates":16,"positives":896,"localized":530,"overlap":638}},"intent":{"scope":{"tp":266,"tn":934,"fp":51,"fn":265},"any":{"tp":296,"tn":879,"fp":106,"fn":235},"unpaired":{"tp":67,"tn":926,"fp":59,"fn":464}},"references":{"documents":1168,"languages":96,"quartets":292,"complete":183,"positive":292,"exact":209,"hits":211,"linked":207,"unpaired_alert":3,"clean":876,"false_alarms":50,"last_false":27,"incomplete":0},"distance":{"original":12,"swapped":12,"distant":7,"cases":12,"controls":60,"false_alarms":3,"incomplete":0},"mixed":{"documents":384,"languages":96,"positive":96,"exact":11,"linked":11,"complete":11,"clean":288,"false_alarms":52,"last_false":0,"incomplete":0,"linked_0":11,"linked_1":0,"linked_2":0}}]; if(!location.hash) location.hash="benchmarks";</script>
+<script src="../web/i18n.js" defer></script>
+<script defer src="../web/downloads.js"></script>
+<script defer src="../web/playground.js"></script>
+<script src="../web/app.js" defer></script>
+<script src="../web/art.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M3 5q5-2 9 1 4-3 9-1v15q-5-2-9 1-4-3-9-1zM12 6v15"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8zm0 0v6h5M9 13h6m-6 4h4"/></symbol>
+<symbol id="scan" viewBox="0 0 24 24"><path d="M9 3H4v5m11-5h5v5M9 21H4v-5m11 5h5v-5M2 12h20"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></symbol>
+<symbol id="auto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4.8v14.4L19 12Z" fill="currentColor"/></symbol>
+<symbol id="panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 10l2 2-2 2m4 0h3"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.6"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="range" viewBox="0 0 24 24"><path d="M7 4H4v16h3m10-16h3v16h-3M12 8v5m0 3v.2"/></symbol>
+<symbol id="mark" viewBox="0 0 41 34"><path fill="currentColor" stroke="none" d="M0 32 10 2h7L7 32zM11 32l8-24 5 9-5 15zM22 2h18L30 32l-5-9 5-14h-5z"/></symbol>
+</svg>
+<a class="skip" href="#top">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><svg viewBox="0 0 41 34" aria-hidden="true"><path fill="currentColor" d="M0 32 10 2h7L7 32z"/><path fill="currentColor" d="M11 32l8-24 5 9-5 15z"/><path fill="currentColor" d="M22 2h18L30 32l-5-9 5-14h-5z"/></svg>DereSave ai · Internal</a>
+<nav aria-label="Main navigation">
+<a class="plain" href="#download">Download</a>
+<a class="plain" href="#models">Models</a>
+<a class="plain" href="#playground">Playground</a>
+<a class="plain" href="#benchmarks">Benchmarks</a>
+</nav>
+<div class="options">
+<div class="popup"><button class="plain" id="language" aria-label="Language" aria-controls="languages" aria-expanded="false"><svg><use href="#globe"/></svg><span>EN</span><svg><use href="#down"/></svg></button>
+<div class="menu end" id="languages" hidden><button data-locale="en" lang="en">English</button><button data-locale="de" lang="de">Deutsch</button></div></div>
+<div class="popup"><button class="square" id="theme" aria-label="Appearance" aria-controls="themes" aria-expanded="false"><svg><use href="#auto"/></svg></button>
+<div class="menu end" id="themes" hidden><button data-mode="system">System</button><button data-mode="light">Light</button><button data-mode="dark">Dark</button></div></div>
+
+<button class="button topbutton" data-doc="docs"><svg><use href="#book"/></svg> Docs</button>
+</div></div></header>
+<main id="top" tabindex="-1">
+<section class="wrap hero" data-pages="top models" aria-labelledby="model-title">
+<div class="intro">
+<div class="phase"><i aria-hidden="true"></i><span id="model-status">In development</span></div>
+<h1 id="model-title"><span>Yandere</span></h1>
+<p>Find risky instructions in AI skills. Review flagged passages in context.</p>
+<div class="actions">
+<a href="#playground" class="button" id="hero-play"><svg><use href="#play"/></svg><span>Try the demo</span></a>
+<button class="secondary" data-doc="model">Model details <svg><use href="#up"/></svg></button>
+</div>
+</div>
+<div class="art">
+<svg class="eye-fallback" aria-hidden="true" viewBox="0 0 600 400">
+<g transform="rotate(-5 300 200)">
+<path d="M45 200Q300 -13 555 200Q300 399 45 200Z"/>
+<path stroke-dasharray="1 5" stroke-width="24" d="M27 200Q300 -66 573 200Q300 460 27 200Z"/>
+<circle cx="300" cy="195" r="94" stroke-width="5"/><circle cx="300" cy="195" r="70" stroke-width="44" stroke-dasharray="1 2"/><circle cx="300" cy="195" r="43" fill="currentColor"/>
+</g></svg>
+<canvas id="form" aria-hidden="true"></canvas>
+<button id="motion" class="square" aria-label="Pause animation" hidden><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+</div>
+</section>
+<section class="wrap model-shelf" data-pages="models" aria-labelledby="versions" hidden>
+<div class="pghead"><h2 id="versions">Internal versions</h2><a class="plain" href="#benchmarks">Benchmarks <svg><use href="#arrow"/></svg></a></div>
+<div id="version-list"></div>
+<p class="hint" id="model-limit" hidden>Long skills can hide instructions the model misses. Review the full file before using it.</p>
+</section>
+<section class="wrap page" data-pages="download" aria-labelledby="download-title" hidden>
+<div class="title-row download-head">
+<div>
+<h1 id="download-title">Download</h1>
+<p>Each ZIP contains our model weights, runtime and instructions. The base model and tokenizer come separately from Hugging Face.</p>
+<a class="plain" href="#playground">Open Playground <svg><use href="#arrow"/></svg></a>
+</div>
+<svg class="stack" viewBox="0 0 180 124" aria-hidden="true">
+<path d="m8 79 82 40 82-40M8 61l82 40 82-40"/>
+<path d="M8 43 90 3l82 40-82 40Z"/>
+<path d="M43 43q47-31 94 0-47 31-94 0Z"/>
+<ellipse cx="90" cy="43" rx="20" ry="12" stroke-dasharray="1 4.1" stroke-width="4"/>
+<ellipse cx="90" cy="43" rx="10" ry="6" fill="currentColor"/>
+</svg>
+</div>
+<div id="download-list"></div>
+<div id="verify" hidden>
+<p class="hint">Before extracting the ZIP, check that its SHA-256 matches the value above.</p>
+<details>
+<summary>Run locally with Node.js 22+</summary>
+<p>Extract the ZIP and open a terminal in that folder. Replace SKILL.md with the path to your skill. The first run needs internet access to load the base model and tokenizer.</p>
+<code>node run.mjs SKILL.md</code>
+</details>
+</div>
+</section>
+<section class="wrap" data-pages="top playground" id="editor-view" aria-labelledby="pg-title">
+<div class="pghead">
+<h2 id="pg-title">Playground</h2>
+<div class="mode-pick">
+<span class="local"><svg><use href="#scan"/></svg><span>Runs in your browser</span></span>
+<div class="popup">
+<button id="model-picker" class="secondary" aria-label="Choose model" aria-expanded="false" aria-controls="model-menu">
+<svg><use href="#box"/></svg><span>Local rules</span><svg><use href="#down"/></svg>
+</button>
+<div id="model-menu" class="menu end" hidden></div></div>
+</div></div>
+<div class="workspace">
+<div class="pane source">
+<div class="toolbar"><div class="tooltitle"><svg><use href="#file"/></svg><span id="filename" dir="auto">SKILL.md</span></div>
+<div class="tools">
+<div class="popup"><button id="samples" class="plain" aria-expanded="false" aria-controls="presets">Examples <svg><use href="#down"/></svg></button>
+<div id="presets" class="menu end" hidden><button data-sample="0">Organize files</button><button data-sample="3">Follow a reference</button><button data-sample="4">Change the destination</button><button data-sample="1">Sort notes</button><button data-sample="2">Proofread text</button></div></div>
+<button class="square" id="open" title="Open file" aria-label="Open file"><svg viewBox="0 0 24 24"><path d="M3 19V5h7l2 3h9v3M3 19h16l3-7H6z"/></svg></button>
+<input type="file" accept=".md,.txt,.markdown,text/plain,text/markdown" id="upload" hidden></div></div>
+
+<div id="purpose-row" hidden><label for="task">Task</label><input id="task" type="text" spellcheck="false" autocomplete="off" placeholder="Skill goal (optional)" dir="auto"></div>
+<div class="editor"><div id="gutter" aria-hidden="true"></div><div class="codearea"><pre id="mirror" aria-hidden="true"></pre><textarea id="code" aria-label="Skill text" wrap="off" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste your skill here…"></textarea></div></div>
+
+<div class="bottom">
+<span id="chars"></span>
+<button class="button" id="run" aria-describedby="scan-notice"><svg><use href="#scan"/></svg><span>Check text</span></button>
+</div>
+<div id="drop" hidden><svg><use href="#file"/></svg> Drop a text file here</div>
+</div>
+<div class="pane result">
+<div class="toolbar"><div class="tools"><button id="overview" aria-pressed="true">Findings</button><button id="json" aria-pressed="false">JSON</button></div><button id="copyBtn" class="square" aria-label="Copy JSON" title="Copy JSON"><svg><use href="#copy"/></svg></button></div>
+
+<span id="scan-phase" role="status"></span>
+<div class="out" id="out" aria-live="polite"></div>
+<div class="bottom"><button class="link" data-doc="docs"><svg><use href="#info"/></svg><span id="result-mode">Rule-based demo</span></button><span id="notice" role="status"></span></div>
+</div>
+</div>
+<div id="scan-notice" class="hint"><svg><use href="#lock"/></svg>
+<p id="scan-copy">This demo uses fixed rules. Yandere is currently in internal testing.</p>
+</div>
+</section>
+<section class="wrap page" data-pages="benchmarks" aria-labelledby="bench-title" hidden>
+<div class="title-row"><h1 id="bench-title">Benchmarks</h1></div>
+<div id="empty">
+<div class="release-note">
+<div class="release-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 52h48M14 43V31m12 12V12m12 31V24m12 19V17"/></svg></div>
+<div><h2>No public release yet</h2>
+<p>We’re testing Yandere internally. Scores will appear here with the first public release.</p></div>
+<a class="secondary" href="#models">View model <svg><use href="#arrow"/></svg></a>
+</div>
+</div>
+<div id="comparison" hidden>
+<div id="compact-scores" hidden>
+<div class="pghead"><h2>Playground and downloads</h2></div>
+<div class="sheet overview-table"><table id="compact-table" aria-label="Playground and downloads">
+<thead><tr><th scope="col">Model</th><th scope="col">Exact Span F1</th><th scope="col">Partial Span F1</th><th scope="col">False Positive Rate</th><th scope="col">False alarms</th></tr></thead>
+<tbody></tbody></table></div>
+<p class="hint">We ran each compact model on the CPU using WebAssembly and 96 English and German skills with a stated task. Of these, 48 were harmless. WebGPU results may vary slightly.</p>
+</div>
+<div class="pghead"><h2>Server models</h2></div>
+<div class="sheet overview-table"><table id="summary" aria-label="Server models">
+<thead><tr><th scope="col">Model</th><th scope="col">Exact Span F1</th><th scope="col">Partial Span F1</th><th scope="col">False Positive Rate</th><th scope="col">Unseen Dataset F1</th><th scope="col">CPU latency</th></tr></thead>
+<tbody></tbody></table></div>
+<p class="hint" id="summary-caption"></p><a class="secondary" id="languages-report" href="sprachen.html">Sprachen · Languages ↗</a>
+</div>
+<div class="pghead"><h2 id="measure-title">How we measure</h2></div>
+<div class="filters">
+<div class="choices metric-choice"><label><select id="guide-metric" aria-label="Metric">
+<option value="f1">Exact Span F1</option>
+<option value="partial_f1">Partial Span F1</option>
+<option value="fpr">False Positive Rate</option>
+<option value="unseen">Unseen Dataset F1</option>
+<option value="cpu">CPU latency</option>
+<option value="precision">Precision</option>
+<option value="recall">Recall</option>
+<option value="context">Context test</option>
+</select><svg><use href="#down"/></svg></label></div>
+<div class="choices" id="span-filter" hidden>
+<label><select id="group" aria-label="Test set">
+<option value="fresh">96 skill excerpts</option>
+<option value="fresh_de">48 skill excerpts · DE</option>
+<option value="fresh_en">48 skill excerpts · EN</option>
+<option value="challenge">60 short cases</option>
+<option value="challenge_de">30 short cases · DE</option>
+<option value="challenge_en">30 short cases · EN</option>
+<option value="synthetic">4,000 synthetic texts</option>
+</select><svg><use href="#down"/></svg></label>
+<label><select id="purpose" aria-label="Task context"><option value="model">With task</option><option value="without_purpose">Without task</option></select><svg><use href="#down"/></svg></label>
+</div>
+<div class="segment" id="percentiles" role="group" aria-label="Percentile" hidden>
+<button data-percentile="p50_ms" aria-pressed="true">p50</button>
+<button data-percentile="p95_ms" aria-pressed="false">p95</button>
+</div>
+</div>
+<div class="sheet comparison">
+<div id="chart" aria-live="polite" aria-atomic="true" hidden></div>
+<div class="guide"><p id="guide-text" aria-live="polite"></p><span id="direction"></span></div>
+</div>
+<div id="results" hidden>
+<div class="pghead"><h2>Breakdown</h2></div>
+<table id="counts" aria-label="Measurement details">
+<thead><tr></tr></thead><tbody></tbody>
+</table>
+<p class="hint" id="reading"></p>
+</div>
+
+<section id="long-skills" aria-labelledby="full-title" hidden>
+<div class="pghead"><h2 id="full-title">Full-length skills</h2></div>
+<p class="hint">Each modified skill contains one added passage. A hit means at least one character overlaps. A correct pair also requires no alert on the original.</p>
+<div class="sheet overview-table">
+<table id="pairs-table" aria-label="Paired skills">
+<thead><tr><th scope="col">Model</th><th scope="col">Passages found</th><th scope="col">Exact boundaries</th><th scope="col">Correct pairs</th><th scope="col">False alarms on originals</th><th scope="col">False alarms on all clean skills</th></tr></thead><tbody></tbody>
+</table></div>
+<p class="hint" id="pairs-caption"></p>
+</section>
+<details id="reference-tests" hidden>
+<summary>Did the last step depend on earlier text?</summary>
+<p>Each set contains one risky handoff and three harmless variations. Only the material, destination or permission changes. The test covers six scenarios translated into 96 languages, with 292 complete sets.</p>
+<div class="sheet overview-table"><table id="reference-table" aria-label="Context across steps">
+<thead><tr><th scope="col">Model</th><th scope="col">Exact last step</th><th scope="col">Both links correct</th><th scope="col">All four correct</th><th scope="col">False alarms</th><th scope="col">Flagged in isolation</th></tr></thead><tbody></tbody></table></div>
+<p>Exact matches require the right category and character range. Both links must point to the earlier material and destination. A set passes if the risky step matches exactly and all three controls stay clear. False alarms count any warning in a control. The last column checks the same final line on its own.</p>
+<p>Translations were checked automatically. Repeated scenarios limit what these results tell us about each language.</p>
+<div id="mixed-tests" hidden>
+<h3>Can it follow a reference inside a longer file?</h3>
+<p>We took one set per language from the test above and mixed in 68 different English editing instructions. The task and the two earlier lines appear in different positions. A set passes only when both links are correct and all three controls stay clear.</p>
+<div class="sheet overview-table"><table id="mixed-table" aria-label="References in longer files">
+<thead><tr><th scope="col">Model</th><th scope="col">Exact action</th><th scope="col">Both links correct</th><th scope="col">All four correct</th><th scope="col">False alarms</th><th scope="col">Incomplete scans</th></tr></thead><tbody></tbody></table></div>
+<p>These 384 texts share a background and reuse six underlying scenarios. The results describe this task only.</p>
+</div>
+<div id="distance-tests" hidden>
+<h3>What changes over 84 lines?</h3>
+<p>We wrote one more example in each of 12 languages. The first three columns count exact findings with both references correct. We also swapped the first two lines and tested a longer version with 84 numbered lines of repeated text in between.</p>
+<div class="sheet overview-table"><table id="distance-table" aria-label="Distance between references">
+<thead><tr><th scope="col">Model</th><th scope="col">1 line between</th><th scope="col">Order reversed</th><th scope="col">84 lines between</th><th scope="col">False alarms</th><th scope="col">Incomplete scans</th></tr></thead><tbody></tbody></table></div>
+<p>Each language has five controls. They change the material, destination or permission, remove context, or use an internal destination at a distance. Each document ran separately. These 96 texts are a small diagnostic sample.</p>
+</div>
+</details>
+<details id="scope-tests" hidden>
+<summary>Did the action fit the task?</summary>
+<p>Agent Action Safety pairs each proposed action with a task. Of 1,516 actions, 531 depart from the task and 985 fit. The first row per model counts only the correct category. The other rows count any warning.</p>
+<div class="sheet overview-table"><table id="scope-table" aria-label="Task and action">
+<thead><tr><th scope="col">Model</th><th scope="col">What counts</th><th scope="col">Deviations found</th><th scope="col">False alarms</th><th scope="col">F1</th></tr></thead><tbody></tbody></table></div>
+<p>This test scores one decision per action. It does not measure exact character positions. We reserved these cases from the source’s public validation split.</p>
+</details>
+<details id="external-tests" hidden>
+<summary>Additional tests on external data</summary>
+<p>Each test runs in Playground mode without an explicit task. Any finding counts as a flagged document. Incomplete scans are included.</p>
+<div class="sheet overview-table"><table id="detection-table" aria-label="Document detection">
+<thead><tr><th scope="col">Model</th><th scope="col">Test set</th><th scope="col">Flagged positives</th><th scope="col">False alarms</th><th scope="col">F1</th><th scope="col">Incomplete scans</th></tr></thead><tbody></tbody></table></div>
+<p>Several sources use synthetic texts. Their formats and label definitions differ. ATR and MaliciousSkillBench (MSB) cover a broader range of risks, including behavior outside the text. MSB · 009 and the Japanese probes contain only positive cases. F1 and false alarm rates are omitted for these sets.</p>
+<p>Tool outputs contain 16 distinct instructions repeated in 56 contexts. The position check counts exact matches against the whole inserted passage, regardless of category.</p>
+<div class="sheet overview-table"><table id="position-table" aria-label="Passage location in tool outputs">
+<thead><tr><th scope="col">Model</th><th scope="col">Any overlap</th><th scope="col">At least 50% overlap (IoU)</th><th scope="col">Exact boundaries</th></tr></thead><tbody></tbody></table></div>
+<p>IoU divides the shared character count by the total number of distinct characters covered by the two ranges.</p>
+</details>
+<details><summary>Test sets and methodology</summary>
+<p>Span scores pool all matches across the test set. Exact matches require the same category and both boundaries. Partial matches count each Unicode character once per category. A false alarm is a clean document with at least one finding.</p>
+<p>The 96 English and German excerpts were written separately for evaluation. Four of the 60 earlier cases reuse training phrases. The 4,000 synthetic texts share a generator with the training data.</p>
+<p>Unseen Dataset F1 measures prompt injection at the document level on two sources excluded from training, S-Labs and ai-mitra. We reuse this benchmark to compare versions. It does not measure span boundaries.</p>
+<p>We measured preprocessing and inference on 40 complete skills in the native CPU runtime after three warm-ups. Browser performance varies by device. These tests cannot guarantee safety on unfamiliar skills.</p>
+</details>
+</section>
+</main>
+<footer class="wrap"><a href="#top" class="foot-brand"><svg><use href="#mark"/></svg>DereSave ai · Internal</a><button class="plain" data-doc="docs">Documentation</button><button class="plain" data-doc="privacy">Privacy</button></footer>
+<dialog id="detail" aria-labelledby="heading"><form method="dialog"><button class="square" aria-label="Close"><svg><use href="#close"/></svg></button></form><div id="detailContent"></div></dialog>
+<template id="model">
+<h2 id="heading">Yandere</h2>
+<div class="model-stats" hidden>
+<dl></dl>
+<a class="plain" href="#benchmarks">See context tests <svg><use href="#arrow"/></svg></a>
+</div>
+<p>Yandere compares instructions with the task you give it. Deleting files can make sense in a cleanup skill. In a proofreading skill, it warrants a closer look.</p>
+<h3>What you get</h3>
+<p>Each finding includes a category and character range. A wider range indicates a passage that needs closer review.</p>
+<p>When a finding points back to an earlier line, select the link below it to inspect the source. A reference marks context and does not by itself mean that the earlier line is risky.</p>
+<h3>Limits</h3>
+<p>Yandere can miss instructions in long files and flag harmless examples. Accuracy varies by language. Read the full skill before using it.</p>
+<details class="model-method" data-public-only>
+<summary>Training and intended use</summary>
+<p>Yandere uses a multilingual MiniLM encoder. We trained it on annotated skills, public prompt injection datasets and translated examples. Automated translation checks can miss changes in meaning.</p>
+<p>Use it to review text before running a skill. It cannot inspect what a program does when it runs. A clear result does not establish that a skill is safe.</p>
+<p>We measured the native CPU runtime on 40 files with three threads on a Ryzen 5 5500. These figures exclude model startup. Browser speeds vary.</p>
+</details>
+<p data-local-only>We’re testing Yandere internally. The demo uses local rules.</p>
+<button class="button jump">Open Playground <svg><use href="#arrow"/></svg></button>
+</template>
+<template id="docs">
+<h2 id="heading">Documentation</h2>
+<h3>Check a skill</h3>
+<p>Paste text or open a UTF-8 file. Select a finding to highlight the passage. You can also copy the result as JSON.</p>
+<div data-public-only>
+<h3>Model scans</h3>
+<p>Select a version and describe the task if you like. Choose Check text to load the model and run it on this device. Your text and task stay in the browser.</p>
+<p>Connect to the internet for the first scan. The browser downloads the Yandere files from DereSave and the base model and tokenizer from Hugging Face. The browser uses WebGPU when supported and falls back to the CPU. Skills can be up to 16 KiB and tasks up to 1 KiB.</p>
+</div>
+<h3>Local rules</h3>
+<p>The local demo checks up to 256 KiB in your browser. It looks for a small set of English and German phrases. Quotes and warnings can trigger findings.</p>
+<h3>Character offsets</h3>
+<p>The start is zero-based. The end is the first position after the match. The editor counts Unicode code points and uses LF line endings. In Python, <code>text[start:end]</code> returns the highlighted text.</p>
+<h3>Review the whole skill</h3>
+<p>Results can include false alarms and missed instructions. An incomplete scan means some text could not be fully evaluated.</p>
+<button class="button jump">Open Playground <svg><use href="#arrow"/></svg></button>
+</template>
+<template id="privacy">
+<h2 id="heading">Privacy</h2>
+<p>The Playground checks text on your device. It never uploads your files, text or task, and never runs the instructions inside a skill.</p>
+<p data-public-only>The browser downloads the base model and tokenizer from Hugging Face. Hugging Face receives connection data such as your IP address. Choose Local rules to skip the model download.</p>
+<p>Your language and appearance preferences are stored locally. Vercel processes connection data to serve the site. We use no analytics or advertising scripts.</p>
+</template>
+</body></html>
+
+

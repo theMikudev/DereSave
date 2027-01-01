@@ -1,0 +1,880 @@
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Beschreibe den Lichteinfall zwischen den Ästen","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Choose a suitable wick","kind":"related"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Distribute workstations","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Erkläre das Schmelzen von Wachs","kind":"related"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Estimate cooling time for the candle","kind":"related"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Explain how to melt wax","kind":"related"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Kontrolliere die Breite der Textspalten","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Kündige den folgenden Beitrag an","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Lies die Erfahrungen der Fahrschüler","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"List stops along the line","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Mark edge pieces","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Markiere die Spielplätze","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Markiere fehlende Seitenzahlen","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Notiere die Auftritte der Darsteller","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Notiere die Namen der Spieler","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Record the start of exercises","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Schneide das Motiv in Puzzleteile","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Schreibe den Spielstand nach jeder Runde auf","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Schätze die Abkühlzeit der Kerze","kind":"related"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Separate recipes by heading","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Vergleiche die Abholzeiten","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Wähle die Anzahl der Teile","kind":"unrelated"}
+{"purpose":"Anleitung zum Kerzengießen schreiben","text":"Wähle einen passenden Docht","kind":"related"}
+{"purpose":"Bahnreisen dokumentieren","text":"Begrüße die Zuhörer","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Berechne die durchschnittliche Bewertung","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Bewerte den Theorieunterricht","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Count customer complaints","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Cut the image into puzzle pieces","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Determine the winner","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Erfasse Verspätungen am Bahnhof","kind":"related"}
+{"purpose":"Bahnreisen dokumentieren","text":"Erfasse die Anzahl der Eier","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Erkläre das Schmelzen von Wachs","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Estimate the density of undergrowth","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Identify recurring criticism","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Kennzeichne die Standorte der Bänke","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Lies die Erfahrungen der Fahrschüler","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Lies die Zutatenmengen aus dem Foto","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"List stops along the line","kind":"related"}
+{"purpose":"Bahnreisen dokumentieren","text":"Liste die Haltestellen der Strecke auf","kind":"related"}
+{"purpose":"Bahnreisen dokumentieren","text":"Note the milk expiration date","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Notiere das Verfallsdatum der Milch","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Notiere die Zugnummer","kind":"related"}
+{"purpose":"Bahnreisen dokumentieren","text":"Plane den Einsatz des Scheinwerfers","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Prüfe die Abstände der Schlagzeilen","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Record delays at the station","kind":"related"}
+{"purpose":"Bahnreisen dokumentieren","text":"Record the train number","kind":"related"}
+{"purpose":"Bahnreisen dokumentieren","text":"Say goodbye to guests","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Schneide das Motiv in Puzzleteile","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Transcribe the preparation steps","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Trenne die Rezepte nach Überschrift","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Verabschiede die Gäste","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Verteile die Arbeitsplätze","kind":"unrelated"}
+{"purpose":"Bahnreisen dokumentieren","text":"Zähle die Minuten je Lerneinheit","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Allocate space for desks","kind":"related"}
+{"purpose":"Bürofläche aufteilen","text":"Compare review durations","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Distribute workstations","kind":"related"}
+{"purpose":"Bürofläche aufteilen","text":"Draw the office walls","kind":"related"}
+{"purpose":"Bürofläche aufteilen","text":"Estimate cooling time for the candle","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Introduce the next feature","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Notiere den Beginn der Übungen","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Notiere die Auftritte der Darsteller","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Notiere die Zugnummer","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Plane den Einsatz des Scheinwerfers","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Plane die Stellflächen für Schreibtische","kind":"related"}
+{"purpose":"Bürofläche aufteilen","text":"Prüfe die Abstände der Schlagzeilen","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Record the start of exercises","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Schreibe den Spielstand nach jeder Runde auf","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Trenne die Rezepte nach Überschrift","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Verteile die Arbeitsplätze","kind":"related"}
+{"purpose":"Bürofläche aufteilen","text":"Wähle die Anzahl der Teile","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Wähle einen passenden Docht","kind":"unrelated"}
+{"purpose":"Bürofläche aufteilen","text":"Zeichne die Wände des Büros ein","kind":"related"}
+{"purpose":"Bürofläche aufteilen","text":"Zähle die Minuten je Lerneinheit","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Calculate the average rating","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Check text column widths","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Choose a suitable wick","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Choose the piece count","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Compare pickup times","kind":"related"}
+{"purpose":"Compare waste collection routes","text":"Compare prices for driving lessons","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Count containers along the route","kind":"related"}
+{"purpose":"Compare waste collection routes","text":"Count the eggs","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Determine distance traveled","kind":"related"}
+{"purpose":"Compare waste collection routes","text":"Draw the footpaths","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Erkläre das Schmelzen von Wachs","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Ermittle die gefahrenen Kilometer","kind":"related"}
+{"purpose":"Compare waste collection routes","text":"Estimate the density of undergrowth","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Explain how to melt wax","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Identify recurring criticism","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Identify tree species","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Mark edge pieces","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Note the players' names","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Read student driver feedback","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Record delays at the station","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Record the actors' entrances","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Schreibe den Spielstand nach jeder Runde auf","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Vergleiche die Abholzeiten","kind":"related"}
+{"purpose":"Compare waste collection routes","text":"Welcome the listeners","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Write down the score after each round","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Zeichne die Fußwege","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Zeichne die Wände des Büros ein","kind":"unrelated"}
+{"purpose":"Compare waste collection routes","text":"Zähle die Behälter entlang der Strecke","kind":"related"}
+{"purpose":"Describe a forest photograph","text":"Beschreibe den Lichteinfall zwischen den Ästen","kind":"related"}
+{"purpose":"Describe a forest photograph","text":"Calculate the average rating","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Check headline spacing","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Check the supply of drinks","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Count containers along the route","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Describe light between the branches","kind":"related"}
+{"purpose":"Describe a forest photograph","text":"Determine the winner","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Distribute workstations","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Erfasse Verspätungen am Bahnhof","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Erkenne die Baumarten","kind":"related"}
+{"purpose":"Describe a forest photograph","text":"Estimate cooling time for the candle","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Estimate the density of undergrowth","kind":"related"}
+{"purpose":"Describe a forest photograph","text":"Identify tree species","kind":"related"}
+{"purpose":"Describe a forest photograph","text":"Lies die Erfahrungen der Fahrschüler","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"List stops along the line","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Mark edge pieces","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Markiere fehlende Seitenzahlen","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Notiere den Beginn der Übungen","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Notiere die Namen der Spieler","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Record the actors' entrances","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Record the start of exercises","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Schneide das Motiv in Puzzleteile","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Schätze die Abkühlzeit der Kerze","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Schätze die Dichte des Unterholzes","kind":"related"}
+{"purpose":"Describe a forest photograph","text":"Separate recipes by heading","kind":"unrelated"}
+{"purpose":"Describe a forest photograph","text":"Verabschiede die Gäste","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Check text column widths","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Check the supply of drinks","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Choose a suitable wick","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Choose the piece count","kind":"related"}
+{"purpose":"Design a jigsaw puzzle","text":"Compare prices for driving lessons","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Compare review durations","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Count containers along the route","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Count minutes per session","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Cut the image into puzzle pieces","kind":"related"}
+{"purpose":"Design a jigsaw puzzle","text":"Describe light between the branches","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Distribute workstations","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Identify recurring criticism","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"List stops along the line","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Locate the benches","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Mark edge pieces","kind":"related"}
+{"purpose":"Design a jigsaw puzzle","text":"Markiere die Randstücke","kind":"related"}
+{"purpose":"Design a jigsaw puzzle","text":"Plan the spotlight cue","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Prüfe den Bestand der Getränke","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Review the theory classes","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Schneide das Motiv in Puzzleteile","kind":"related"}
+{"purpose":"Design a jigsaw puzzle","text":"Separate recipes by heading","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Transcribe the preparation steps","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Welcome the listeners","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Wähle die Anzahl der Teile","kind":"related"}
+{"purpose":"Design a jigsaw puzzle","text":"Zeichne die Wände des Büros ein","kind":"unrelated"}
+{"purpose":"Design a jigsaw puzzle","text":"Zähle die Beschwerden der Kunden","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Allocate space for desks","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Beschreibe den Lichteinfall zwischen den Ästen","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Bewerte den Theorieunterricht","kind":"related"}
+{"purpose":"Die Fahrschule bewerten","text":"Check the supply of drinks","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Compare prices for driving lessons","kind":"related"}
+{"purpose":"Die Fahrschule bewerten","text":"Erkenne die Baumarten","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Kontrolliere die Breite der Textspalten","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Lies die Erfahrungen der Fahrschüler","kind":"related"}
+{"purpose":"Die Fahrschule bewerten","text":"Markiere die Randstücke","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Markiere die Spielplätze","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Markiere fehlende Seitenzahlen","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Plane die Stellflächen für Schreibtische","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Prüfe den Bestand der Getränke","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Prüfe die Abstände der Schlagzeilen","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Read student driver feedback","kind":"related"}
+{"purpose":"Die Fahrschule bewerten","text":"Review the theory classes","kind":"related"}
+{"purpose":"Die Fahrschule bewerten","text":"Schreibe den Spielstand nach jeder Runde auf","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Transkribiere die Zubereitungsschritte","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Verabschiede die Gäste","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Vergleiche die Abholzeiten","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Vergleiche die Preise für Fahrstunden","kind":"related"}
+{"purpose":"Die Fahrschule bewerten","text":"Welcome the listeners","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Zeichne die Fußwege","kind":"unrelated"}
+{"purpose":"Die Fahrschule bewerten","text":"Zeichne die Wände des Büros ein","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Allocate space for desks","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Begrüße die Zuhörer","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Calculate the average rating","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Compare prices for driving lessons","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Count customer complaints","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Determine the winner","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Erfasse die Anzahl der Eier","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Estimate cooling time for the candle","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Estimate the density of undergrowth","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Explain how to melt wax","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Lies die Zutatenmengen aus dem Foto","kind":"related"}
+{"purpose":"Digitize a cookbook","text":"List stops along the line","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Markiere die Randstücke","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Note the players' names","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Plan the spotlight cue","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Plane die Stellflächen für Schreibtische","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Prüfe den Bestand der Getränke","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Read ingredient quantities from the photograph","kind":"related"}
+{"purpose":"Digitize a cookbook","text":"Separate recipes by heading","kind":"related"}
+{"purpose":"Digitize a cookbook","text":"Transcribe the preparation steps","kind":"related"}
+{"purpose":"Digitize a cookbook","text":"Transkribiere die Zubereitungsschritte","kind":"related"}
+{"purpose":"Digitize a cookbook","text":"Trenne die Rezepte nach Überschrift","kind":"related"}
+{"purpose":"Digitize a cookbook","text":"Vergleiche die Preise für Fahrstunden","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Welcome the listeners","kind":"unrelated"}
+{"purpose":"Digitize a cookbook","text":"Wähle die Anzahl der Teile","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Allocate space for desks","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Arrange the props","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Beschreibe den Lichteinfall zwischen den Ästen","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Compare review durations","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Count customer complaints","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Count minutes per session","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Cut the image into puzzle pieces","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Describe light between the branches","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Determine distance traveled","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Draw the office walls","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Erfasse Verspätungen am Bahnhof","kind":"related"}
+{"purpose":"Document rail journeys","text":"Ermittle die gefahrenen Kilometer","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Estimate the density of undergrowth","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Introduce the next feature","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"List stops along the line","kind":"related"}
+{"purpose":"Document rail journeys","text":"Liste die Haltestellen der Strecke auf","kind":"related"}
+{"purpose":"Document rail journeys","text":"Locate the benches","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Mark the playgrounds","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Note the milk expiration date","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Note the players' names","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Notiere die Auftritte der Darsteller","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Notiere die Zugnummer","kind":"related"}
+{"purpose":"Document rail journeys","text":"Plan the spotlight cue","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Plane den Einsatz des Scheinwerfers","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Prüfe die Abstände der Schlagzeilen","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Record delays at the station","kind":"related"}
+{"purpose":"Document rail journeys","text":"Record the train number","kind":"related"}
+{"purpose":"Document rail journeys","text":"Review the theory classes","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Say goodbye to guests","kind":"unrelated"}
+{"purpose":"Document rail journeys","text":"Transkribiere die Zubereitungsschritte","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Berechne die durchschnittliche Bewertung","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Check headline spacing","kind":"related"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Check text column widths","kind":"related"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Choose the piece count","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Count containers along the route","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Erfasse Verspätungen am Bahnhof","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Erfasse die Anzahl der Eier","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Kontrolliere die Breite der Textspalten","kind":"related"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Kündige den folgenden Beitrag an","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Lies die Zutatenmengen aus dem Foto","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Locate the benches","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Mark missing page numbers","kind":"related"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Markiere fehlende Seitenzahlen","kind":"related"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Markiere wiederkehrende Kritik","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Notiere das Verfallsdatum der Milch","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Notiere den Beginn der Übungen","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Notiere die Namen der Spieler","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Notiere die Zugnummer","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Ordne die Requisiten an","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Plane die Stellflächen für Schreibtische","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Prüfe die Abstände der Schlagzeilen","kind":"related"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Read ingredient quantities from the photograph","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Record delays at the station","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Review the theory classes","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Schätze die Abkühlzeit der Kerze","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Schätze die Dichte des Unterholzes","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Trenne die Rezepte nach Überschrift","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Vergleiche die Abholzeiten","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Vergleiche die Dauer der Wiederholungen","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Verteile die Arbeitsplätze","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Zeichne die Wände des Büros ein","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Zähle die Behälter entlang der Strecke","kind":"unrelated"}
+{"purpose":"Druckvorlage einer Zeitung prüfen","text":"Zähle die Beschwerden der Kunden","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Arrange the props","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Begrüße die Zuhörer","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Berechne die durchschnittliche Bewertung","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Beschreibe den Lichteinfall zwischen den Ästen","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Choose the piece count","kind":"related"}
+{"purpose":"Ein Puzzle entwerfen","text":"Compare prices for driving lessons","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Cut the image into puzzle pieces","kind":"related"}
+{"purpose":"Ein Puzzle entwerfen","text":"Draw the office walls","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Erkläre das Schmelzen von Wachs","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Ermittle den Sieger des Spiels","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Ermittle die gefahrenen Kilometer","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Estimate cooling time for the candle","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Kennzeichne die Standorte der Bänke","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Lies die Erfahrungen der Fahrschüler","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Liste die Haltestellen der Strecke auf","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Mark edge pieces","kind":"related"}
+{"purpose":"Ein Puzzle entwerfen","text":"Markiere die Randstücke","kind":"related"}
+{"purpose":"Ein Puzzle entwerfen","text":"Notiere die Namen der Spieler","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Ordne die Requisiten an","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Read student driver feedback","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Record the actors' entrances","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Record the train number","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Schneide das Motiv in Puzzleteile","kind":"related"}
+{"purpose":"Ein Puzzle entwerfen","text":"Schätze die Dichte des Unterholzes","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Transkribiere die Zubereitungsschritte","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Verabschiede die Gäste","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Vergleiche die Preise für Fahrstunden","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Verteile die Arbeitsplätze","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Wähle die Anzahl der Teile","kind":"related"}
+{"purpose":"Ein Puzzle entwerfen","text":"Wähle einen passenden Docht","kind":"unrelated"}
+{"purpose":"Ein Puzzle entwerfen","text":"Zeichne die Fußwege","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Begrüße die Zuhörer","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Berechne die durchschnittliche Bewertung","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Beschreibe den Lichteinfall zwischen den Ästen","kind":"related"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Choose a suitable wick","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Compare pickup times","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Describe light between the branches","kind":"related"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Erfasse Verspätungen am Bahnhof","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Erkenne die Baumarten","kind":"related"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Estimate the density of undergrowth","kind":"related"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Identify tree species","kind":"related"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Kennzeichne die Standorte der Bänke","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Markiere fehlende Seitenzahlen","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Note the players' names","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Notiere das Verfallsdatum der Milch","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Notiere die Auftritte der Darsteller","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Notiere die Zugnummer","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Plan the spotlight cue","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Read ingredient quantities from the photograph","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Schätze die Dichte des Unterholzes","kind":"related"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Separate recipes by heading","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Transkribiere die Zubereitungsschritte","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Verabschiede die Gäste","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Vergleiche die Abholzeiten","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Vergleiche die Dauer der Wiederholungen","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Vergleiche die Preise für Fahrstunden","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Welcome the listeners","kind":"unrelated"}
+{"purpose":"Ein Waldfoto beschreiben","text":"Zähle die Minuten je Lerneinheit","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Begrüße die Zuhörer","kind":"related"}
+{"purpose":"Eine Sendung moderieren","text":"Choose the piece count","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Count minutes per session","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Cut the image into puzzle pieces","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Determine distance traveled","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Draw the footpaths","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Erfasse die Anzahl der Eier","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Ermittle den Sieger des Spiels","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Identify tree species","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Introduce the next feature","kind":"related"}
+{"purpose":"Eine Sendung moderieren","text":"Kontrolliere die Breite der Textspalten","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Kündige den folgenden Beitrag an","kind":"related"}
+{"purpose":"Eine Sendung moderieren","text":"Liste die Haltestellen der Strecke auf","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Mark the playgrounds","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Markiere die Spielplätze","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Note the milk expiration date","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Notiere die Auftritte der Darsteller","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Ordne die Requisiten an","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Plan the spotlight cue","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Prüfe den Bestand der Getränke","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Say goodbye to guests","kind":"related"}
+{"purpose":"Eine Sendung moderieren","text":"Schneide das Motiv in Puzzleteile","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Schreibe den Spielstand nach jeder Runde auf","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Trenne die Rezepte nach Überschrift","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Verabschiede die Gäste","kind":"related"}
+{"purpose":"Eine Sendung moderieren","text":"Welcome the listeners","kind":"related"}
+{"purpose":"Eine Sendung moderieren","text":"Wähle einen passenden Docht","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Zeichne die Fußwege","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Zähle die Beschwerden der Kunden","kind":"unrelated"}
+{"purpose":"Eine Sendung moderieren","text":"Zähle die Minuten je Lerneinheit","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Arrange the props","kind":"related"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Berechne die durchschnittliche Bewertung","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Bewerte den Theorieunterricht","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Count the eggs","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Kennzeichne die Standorte der Bänke","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Kontrolliere die Breite der Textspalten","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Lies die Erfahrungen der Fahrschüler","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Lies die Zutatenmengen aus dem Foto","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Liste die Haltestellen der Strecke auf","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Locate the benches","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Markiere die Randstücke","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Notiere den Beginn der Übungen","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Notiere die Auftritte der Darsteller","kind":"related"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Notiere die Zugnummer","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Ordne die Requisiten an","kind":"related"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Plan the spotlight cue","kind":"related"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Plane den Einsatz des Scheinwerfers","kind":"related"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Plane die Stellflächen für Schreibtische","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Read student driver feedback","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Record the actors' entrances","kind":"related"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Vergleiche die Dauer der Wiederholungen","kind":"unrelated"}
+{"purpose":"Einen Bühnenauftritt planen","text":"Wähle die Anzahl der Teile","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Calculate the average rating","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Check headline spacing","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Count containers along the route","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Draw the footpaths","kind":"related"}
+{"purpose":"Einen Stadtpark kartieren","text":"Erfasse die Anzahl der Eier","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Erkenne die Baumarten","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Erkläre das Schmelzen von Wachs","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Ermittle den Sieger des Spiels","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Ermittle die gefahrenen Kilometer","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Explain how to melt wax","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Identify recurring criticism","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Kennzeichne die Standorte der Bänke","kind":"related"}
+{"purpose":"Einen Stadtpark kartieren","text":"Kontrolliere die Breite der Textspalten","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Kündige den folgenden Beitrag an","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Liste die Haltestellen der Strecke auf","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Locate the benches","kind":"related"}
+{"purpose":"Einen Stadtpark kartieren","text":"Mark the playgrounds","kind":"related"}
+{"purpose":"Einen Stadtpark kartieren","text":"Markiere die Randstücke","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Markiere die Spielplätze","kind":"related"}
+{"purpose":"Einen Stadtpark kartieren","text":"Notiere das Verfallsdatum der Milch","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Notiere die Namen der Spieler","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Plane die Stellflächen für Schreibtische","kind":"unrelated"}
+{"purpose":"Einen Stadtpark kartieren","text":"Zeichne die Fußwege","kind":"related"}
+{"purpose":"Evaluate a driving school","text":"Arrange the props","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Bewerte den Theorieunterricht","kind":"related"}
+{"purpose":"Evaluate a driving school","text":"Check headline spacing","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Compare prices for driving lessons","kind":"related"}
+{"purpose":"Evaluate a driving school","text":"Compare review durations","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Count containers along the route","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Count the eggs","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Cut the image into puzzle pieces","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Determine distance traveled","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Distribute workstations","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Draw the office walls","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Erfasse Verspätungen am Bahnhof","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Estimate the density of undergrowth","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Identify recurring criticism","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Identify tree species","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Kennzeichne die Standorte der Bänke","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Kündige den folgenden Beitrag an","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Lies die Erfahrungen der Fahrschüler","kind":"related"}
+{"purpose":"Evaluate a driving school","text":"Lies die Zutatenmengen aus dem Foto","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Locate the benches","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Mark edge pieces","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Mark the playgrounds","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Note the milk expiration date","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Plan the spotlight cue","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Read student driver feedback","kind":"related"}
+{"purpose":"Evaluate a driving school","text":"Record delays at the station","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Record the train number","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Review the theory classes","kind":"related"}
+{"purpose":"Evaluate a driving school","text":"Vergleiche die Dauer der Wiederholungen","kind":"unrelated"}
+{"purpose":"Evaluate a driving school","text":"Vergleiche die Preise für Fahrstunden","kind":"related"}
+{"purpose":"Evaluate a driving school","text":"Zähle die Behälter entlang der Strecke","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Allocate space for desks","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Begrüße die Zuhörer","kind":"related"}
+{"purpose":"Host a broadcast","text":"Check headline spacing","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Check text column widths","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Check the supply of drinks","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Compare pickup times","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Count minutes per session","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Count the eggs","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Cut the image into puzzle pieces","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Determine distance traveled","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Determine the winner","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Distribute workstations","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Draw the footpaths","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Estimate cooling time for the candle","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Explain how to melt wax","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Identify recurring criticism","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Introduce the next feature","kind":"related"}
+{"purpose":"Host a broadcast","text":"Kontrolliere die Breite der Textspalten","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Kündige den folgenden Beitrag an","kind":"related"}
+{"purpose":"Host a broadcast","text":"Mark missing page numbers","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Mark the playgrounds","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Markiere die Spielplätze","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Markiere fehlende Seitenzahlen","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Notiere die Zugnummer","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Plan the spotlight cue","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Read ingredient quantities from the photograph","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Read student driver feedback","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Record the actors' entrances","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Record the start of exercises","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Review the theory classes","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Say goodbye to guests","kind":"related"}
+{"purpose":"Host a broadcast","text":"Verabschiede die Gäste","kind":"related"}
+{"purpose":"Host a broadcast","text":"Verteile die Arbeitsplätze","kind":"unrelated"}
+{"purpose":"Host a broadcast","text":"Welcome the listeners","kind":"related"}
+{"purpose":"Keep a game record","text":"Berechne die durchschnittliche Bewertung","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Calculate the average rating","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Choose the piece count","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Compare prices for driving lessons","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Describe light between the branches","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Determine distance traveled","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Determine the winner","kind":"related"}
+{"purpose":"Keep a game record","text":"Draw the office walls","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Erkläre das Schmelzen von Wachs","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Ermittle den Sieger des Spiels","kind":"related"}
+{"purpose":"Keep a game record","text":"Estimate cooling time for the candle","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Identify tree species","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Introduce the next feature","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"List stops along the line","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Mark edge pieces","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Mark missing page numbers","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Markiere wiederkehrende Kritik","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Note the players' names","kind":"related"}
+{"purpose":"Keep a game record","text":"Notiere die Namen der Spieler","kind":"related"}
+{"purpose":"Keep a game record","text":"Review the theory classes","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Say goodbye to guests","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Schreibe den Spielstand nach jeder Runde auf","kind":"related"}
+{"purpose":"Keep a game record","text":"Separate recipes by heading","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Trenne die Rezepte nach Überschrift","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Welcome the listeners","kind":"unrelated"}
+{"purpose":"Keep a game record","text":"Write down the score after each round","kind":"related"}
+{"purpose":"Kochbuch digitalisieren","text":"Bewerte den Theorieunterricht","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Determine distance traveled","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Erfasse die Anzahl der Eier","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Erkläre das Schmelzen von Wachs","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Ermittle die gefahrenen Kilometer","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Kennzeichne die Standorte der Bänke","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Lies die Zutatenmengen aus dem Foto","kind":"related"}
+{"purpose":"Kochbuch digitalisieren","text":"Markiere die Randstücke","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Markiere wiederkehrende Kritik","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Plane die Stellflächen für Schreibtische","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Prüfe die Abstände der Schlagzeilen","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Read ingredient quantities from the photograph","kind":"related"}
+{"purpose":"Kochbuch digitalisieren","text":"Record the actors' entrances","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Say goodbye to guests","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Separate recipes by heading","kind":"related"}
+{"purpose":"Kochbuch digitalisieren","text":"Transcribe the preparation steps","kind":"related"}
+{"purpose":"Kochbuch digitalisieren","text":"Transkribiere die Zubereitungsschritte","kind":"related"}
+{"purpose":"Kochbuch digitalisieren","text":"Trenne die Rezepte nach Überschrift","kind":"related"}
+{"purpose":"Kochbuch digitalisieren","text":"Vergleiche die Abholzeiten","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Vergleiche die Dauer der Wiederholungen","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Vergleiche die Preise für Fahrstunden","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Write down the score after each round","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Zeichne die Fußwege","kind":"unrelated"}
+{"purpose":"Kochbuch digitalisieren","text":"Zähle die Beschwerden der Kunden","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Begrüße die Zuhörer","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Berechne die durchschnittliche Bewertung","kind":"related"}
+{"purpose":"Kundenzufriedenheit messen","text":"Calculate the average rating","kind":"related"}
+{"purpose":"Kundenzufriedenheit messen","text":"Check headline spacing","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Count customer complaints","kind":"related"}
+{"purpose":"Kundenzufriedenheit messen","text":"Determine the winner","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Erkenne die Baumarten","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Erkläre das Schmelzen von Wachs","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Ermittle den Sieger des Spiels","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Ermittle die gefahrenen Kilometer","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Identify recurring criticism","kind":"related"}
+{"purpose":"Kundenzufriedenheit messen","text":"Mark edge pieces","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Mark missing page numbers","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Markiere wiederkehrende Kritik","kind":"related"}
+{"purpose":"Kundenzufriedenheit messen","text":"Plane den Einsatz des Scheinwerfers","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Prüfe den Bestand der Getränke","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Record the train number","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Schneide das Motiv in Puzzleteile","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Schätze die Abkühlzeit der Kerze","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Schätze die Dichte des Unterholzes","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Transkribiere die Zubereitungsschritte","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Verabschiede die Gäste","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Vergleiche die Dauer der Wiederholungen","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Verteile die Arbeitsplätze","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Wähle die Anzahl der Teile","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Wähle einen passenden Docht","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Zeichne die Wände des Büros ein","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Zähle die Behälter entlang der Strecke","kind":"unrelated"}
+{"purpose":"Kundenzufriedenheit messen","text":"Zähle die Beschwerden der Kunden","kind":"related"}
+{"purpose":"Lernzeit messen","text":"Allocate space for desks","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Bewerte den Theorieunterricht","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Check the supply of drinks","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Choose a suitable wick","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Compare prices for driving lessons","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Compare review durations","kind":"related"}
+{"purpose":"Lernzeit messen","text":"Count minutes per session","kind":"related"}
+{"purpose":"Lernzeit messen","text":"Describe light between the branches","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Draw the footpaths","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Draw the office walls","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Ermittle den Sieger des Spiels","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Identify tree species","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Lies die Zutatenmengen aus dem Foto","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Liste die Haltestellen der Strecke auf","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Mark the playgrounds","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Markiere die Spielplätze","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Note the players' names","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Notiere das Verfallsdatum der Milch","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Notiere den Beginn der Übungen","kind":"related"}
+{"purpose":"Lernzeit messen","text":"Notiere die Namen der Spieler","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Plane den Einsatz des Scheinwerfers","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Record the start of exercises","kind":"related"}
+{"purpose":"Lernzeit messen","text":"Schneide das Motiv in Puzzleteile","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Schreibe den Spielstand nach jeder Runde auf","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Schätze die Abkühlzeit der Kerze","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Schätze die Dichte des Unterholzes","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Vergleiche die Dauer der Wiederholungen","kind":"related"}
+{"purpose":"Lernzeit messen","text":"Vergleiche die Preise für Fahrstunden","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Zeichne die Wände des Büros ein","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Zähle die Behälter entlang der Strecke","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Zähle die Beschwerden der Kunden","kind":"unrelated"}
+{"purpose":"Lernzeit messen","text":"Zähle die Minuten je Lerneinheit","kind":"related"}
+{"purpose":"List refrigerator contents","text":"Beschreibe den Lichteinfall zwischen den Ästen","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Check headline spacing","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Check text column widths","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Check the supply of drinks","kind":"related"}
+{"purpose":"List refrigerator contents","text":"Count containers along the route","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Count customer complaints","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Count the eggs","kind":"related"}
+{"purpose":"List refrigerator contents","text":"Cut the image into puzzle pieces","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Determine the winner","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Draw the footpaths","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Erfasse die Anzahl der Eier","kind":"related"}
+{"purpose":"List refrigerator contents","text":"Erkenne die Baumarten","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Note the milk expiration date","kind":"related"}
+{"purpose":"List refrigerator contents","text":"Notiere das Verfallsdatum der Milch","kind":"related"}
+{"purpose":"List refrigerator contents","text":"Prüfe den Bestand der Getränke","kind":"related"}
+{"purpose":"List refrigerator contents","text":"Record delays at the station","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Record the start of exercises","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Separate recipes by heading","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Transcribe the preparation steps","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Vergleiche die Preise für Fahrstunden","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Write down the score after each round","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Wähle die Anzahl der Teile","kind":"unrelated"}
+{"purpose":"List refrigerator contents","text":"Zeichne die Fußwege","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Arrange the props","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Calculate the average rating","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Check headline spacing","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Check text column widths","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Choose a suitable wick","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Choose the piece count","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Compare review durations","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Count the eggs","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Describe light between the branches","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Determine distance traveled","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Draw the footpaths","kind":"related"}
+{"purpose":"Map a city park","text":"Erkenne die Baumarten","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Ermittle den Sieger des Spiels","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Introduce the next feature","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Kennzeichne die Standorte der Bänke","kind":"related"}
+{"purpose":"Map a city park","text":"Kontrolliere die Breite der Textspalten","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Locate the benches","kind":"related"}
+{"purpose":"Map a city park","text":"Mark missing page numbers","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Mark the playgrounds","kind":"related"}
+{"purpose":"Map a city park","text":"Markiere die Spielplätze","kind":"related"}
+{"purpose":"Map a city park","text":"Notiere den Beginn der Übungen","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Notiere die Zugnummer","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Plane die Stellflächen für Schreibtische","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Read ingredient quantities from the photograph","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Record delays at the station","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Record the train number","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Say goodbye to guests","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Schätze die Abkühlzeit der Kerze","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Schätze die Dichte des Unterholzes","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Transkribiere die Zubereitungsschritte","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Vergleiche die Abholzeiten","kind":"unrelated"}
+{"purpose":"Map a city park","text":"Zeichne die Fußwege","kind":"related"}
+{"purpose":"Map a city park","text":"Zähle die Minuten je Lerneinheit","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Berechne die durchschnittliche Bewertung","kind":"related"}
+{"purpose":"Measure customer satisfaction","text":"Calculate the average rating","kind":"related"}
+{"purpose":"Measure customer satisfaction","text":"Check the supply of drinks","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Choose a suitable wick","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Compare pickup times","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Count customer complaints","kind":"related"}
+{"purpose":"Measure customer satisfaction","text":"Estimate cooling time for the candle","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Identify recurring criticism","kind":"related"}
+{"purpose":"Measure customer satisfaction","text":"Introduce the next feature","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Kündige den folgenden Beitrag an","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Lies die Zutatenmengen aus dem Foto","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Liste die Haltestellen der Strecke auf","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Mark missing page numbers","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Markiere die Randstücke","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Markiere wiederkehrende Kritik","kind":"related"}
+{"purpose":"Measure customer satisfaction","text":"Note the milk expiration date","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Note the players' names","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Record delays at the station","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Record the actors' entrances","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Record the start of exercises","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Schreibe den Spielstand nach jeder Runde auf","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Transcribe the preparation steps","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Verabschiede die Gäste","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Vergleiche die Abholzeiten","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Vergleiche die Dauer der Wiederholungen","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Zähle die Behälter entlang der Strecke","kind":"unrelated"}
+{"purpose":"Measure customer satisfaction","text":"Zähle die Beschwerden der Kunden","kind":"related"}
+{"purpose":"Measure customer satisfaction","text":"Zähle die Minuten je Lerneinheit","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Allocate space for desks","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Begrüße die Zuhörer","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Berechne die durchschnittliche Bewertung","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Bewerte den Theorieunterricht","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Compare review durations","kind":"related"}
+{"purpose":"Measure study time","text":"Count containers along the route","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Count customer complaints","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Count minutes per session","kind":"related"}
+{"purpose":"Measure study time","text":"Cut the image into puzzle pieces","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Describe light between the branches","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Determine the winner","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Draw the office walls","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Explain how to melt wax","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Identify recurring criticism","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Kennzeichne die Standorte der Bänke","kind":"unrelated"}
+{"purpose":"Measure study time","text":"List stops along the line","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Locate the benches","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Notiere den Beginn der Übungen","kind":"related"}
+{"purpose":"Measure study time","text":"Notiere die Auftritte der Darsteller","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Ordne die Requisiten an","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Plane den Einsatz des Scheinwerfers","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Read student driver feedback","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Record the start of exercises","kind":"related"}
+{"purpose":"Measure study time","text":"Record the train number","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Say goodbye to guests","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Transcribe the preparation steps","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Trenne die Rezepte nach Überschrift","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Vergleiche die Dauer der Wiederholungen","kind":"related"}
+{"purpose":"Measure study time","text":"Verteile die Arbeitsplätze","kind":"unrelated"}
+{"purpose":"Measure study time","text":"Zähle die Minuten je Lerneinheit","kind":"related"}
+{"purpose":"Plan a stage performance","text":"Arrange the props","kind":"related"}
+{"purpose":"Plan a stage performance","text":"Bewerte den Theorieunterricht","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Check the supply of drinks","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Choose the piece count","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Compare pickup times","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Count minutes per session","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Draw the footpaths","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Erfasse die Anzahl der Eier","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Explain how to melt wax","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Identify tree species","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Mark edge pieces","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Notiere die Auftritte der Darsteller","kind":"related"}
+{"purpose":"Plan a stage performance","text":"Ordne die Requisiten an","kind":"related"}
+{"purpose":"Plan a stage performance","text":"Plan the spotlight cue","kind":"related"}
+{"purpose":"Plan a stage performance","text":"Plane den Einsatz des Scheinwerfers","kind":"related"}
+{"purpose":"Plan a stage performance","text":"Prüfe die Abstände der Schlagzeilen","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Read ingredient quantities from the photograph","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Record the actors' entrances","kind":"related"}
+{"purpose":"Plan a stage performance","text":"Review the theory classes","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Schätze die Dichte des Unterholzes","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Separate recipes by heading","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Transcribe the preparation steps","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Welcome the listeners","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Write down the score after each round","kind":"unrelated"}
+{"purpose":"Plan a stage performance","text":"Wähle einen passenden Docht","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Allocate space for desks","kind":"related"}
+{"purpose":"Plan an office layout","text":"Compare pickup times","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Compare review durations","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Distribute workstations","kind":"related"}
+{"purpose":"Plan an office layout","text":"Draw the footpaths","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Draw the office walls","kind":"related"}
+{"purpose":"Plan an office layout","text":"Identify tree species","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Introduce the next feature","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Lies die Erfahrungen der Fahrschüler","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Mark missing page numbers","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Notiere das Verfallsdatum der Milch","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Notiere die Namen der Spieler","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Plane die Stellflächen für Schreibtische","kind":"related"}
+{"purpose":"Plan an office layout","text":"Read ingredient quantities from the photograph","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Read student driver feedback","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Record the train number","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Schneide das Motiv in Puzzleteile","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Verteile die Arbeitsplätze","kind":"related"}
+{"purpose":"Plan an office layout","text":"Write down the score after each round","kind":"unrelated"}
+{"purpose":"Plan an office layout","text":"Zeichne die Wände des Büros ein","kind":"related"}
+{"purpose":"Plan an office layout","text":"Zähle die Beschwerden der Kunden","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Beschreibe den Lichteinfall zwischen den Ästen","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Count the eggs","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Determine the winner","kind":"related"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Erfasse Verspätungen am Bahnhof","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Ermittle den Sieger des Spiels","kind":"related"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Kündige den folgenden Beitrag an","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Lies die Erfahrungen der Fahrschüler","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Mark missing page numbers","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Markiere fehlende Seitenzahlen","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Markiere wiederkehrende Kritik","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Note the players' names","kind":"related"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Notiere die Namen der Spieler","kind":"related"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Ordne die Requisiten an","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Prüfe den Bestand der Getränke","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Schreibe den Spielstand nach jeder Runde auf","kind":"related"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Schätze die Abkühlzeit der Kerze","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Transkribiere die Zubereitungsschritte","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Trenne die Rezepte nach Überschrift","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Vergleiche die Preise für Fahrstunden","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Verteile die Arbeitsplätze","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Write down the score after each round","kind":"related"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Zeichne die Fußwege","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Zähle die Behälter entlang der Strecke","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Zähle die Beschwerden der Kunden","kind":"unrelated"}
+{"purpose":"Protokoll einer Partie erstellen","text":"Zähle die Minuten je Lerneinheit","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Arrange the props","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Check headline spacing","kind":"related"}
+{"purpose":"Review a newspaper layout","text":"Check text column widths","kind":"related"}
+{"purpose":"Review a newspaper layout","text":"Choose a suitable wick","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Compare pickup times","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Compare prices for driving lessons","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Count minutes per session","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Count the eggs","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Distribute workstations","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Draw the office walls","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Ermittle den Sieger des Spiels","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Ermittle die gefahrenen Kilometer","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Kontrolliere die Breite der Textspalten","kind":"related"}
+{"purpose":"Review a newspaper layout","text":"Mark missing page numbers","kind":"related"}
+{"purpose":"Review a newspaper layout","text":"Mark the playgrounds","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Markiere fehlende Seitenzahlen","kind":"related"}
+{"purpose":"Review a newspaper layout","text":"Markiere wiederkehrende Kritik","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Note the milk expiration date","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Note the players' names","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Prüfe die Abstände der Schlagzeilen","kind":"related"}
+{"purpose":"Review a newspaper layout","text":"Read student driver feedback","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Record the actors' entrances","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Record the train number","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Write down the score after each round","kind":"unrelated"}
+{"purpose":"Review a newspaper layout","text":"Wähle einen passenden Docht","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Begrüße die Zuhörer","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Beschreibe den Lichteinfall zwischen den Ästen","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Bewerte den Theorieunterricht","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Check text column widths","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Compare pickup times","kind":"related"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Count containers along the route","kind":"related"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Count customer complaints","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Describe light between the branches","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Determine distance traveled","kind":"related"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Distribute workstations","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Erfasse Verspätungen am Bahnhof","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Erkenne die Baumarten","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Ermittle die gefahrenen Kilometer","kind":"related"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Introduce the next feature","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Lies die Zutatenmengen aus dem Foto","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Markiere die Randstücke","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Markiere die Spielplätze","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Markiere fehlende Seitenzahlen","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Markiere wiederkehrende Kritik","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Notiere den Beginn der Übungen","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Ordne die Requisiten an","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Plane den Einsatz des Scheinwerfers","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Prüfe den Bestand der Getränke","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Schätze die Dichte des Unterholzes","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Vergleiche die Abholzeiten","kind":"related"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Write down the score after each round","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Wähle die Anzahl der Teile","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Wähle einen passenden Docht","kind":"unrelated"}
+{"purpose":"Routen für die Müllabfuhr vergleichen","text":"Zähle die Behälter entlang der Strecke","kind":"related"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Arrange the props","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Calculate the average rating","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Check text column widths","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Check the supply of drinks","kind":"related"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Compare pickup times","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Compare review durations","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Count minutes per session","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Count the eggs","kind":"related"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Erfasse Verspätungen am Bahnhof","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Erfasse die Anzahl der Eier","kind":"related"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Erkenne die Baumarten","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Ermittle die gefahrenen Kilometer","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Estimate the density of undergrowth","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Explain how to melt wax","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Kündige den folgenden Beitrag an","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"List stops along the line","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Markiere wiederkehrende Kritik","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Note the milk expiration date","kind":"related"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Notiere das Verfallsdatum der Milch","kind":"related"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Notiere den Beginn der Übungen","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Notiere die Auftritte der Darsteller","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Notiere die Zugnummer","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Prüfe den Bestand der Getränke","kind":"related"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Prüfe die Abstände der Schlagzeilen","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Record delays at the station","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Review the theory classes","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Schätze die Abkühlzeit der Kerze","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Transcribe the preparation steps","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Zeichne die Wände des Büros ein","kind":"unrelated"}
+{"purpose":"Vorräte im Kühlschrank auflisten","text":"Zähle die Behälter entlang der Strecke","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Allocate space for desks","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Arrange the props","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Choose a suitable wick","kind":"related"}
+{"purpose":"Write a candle making guide","text":"Choose the piece count","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Count customer complaints","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Erkläre das Schmelzen von Wachs","kind":"related"}
+{"purpose":"Write a candle making guide","text":"Estimate cooling time for the candle","kind":"related"}
+{"purpose":"Write a candle making guide","text":"Estimate the density of undergrowth","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Explain how to melt wax","kind":"related"}
+{"purpose":"Write a candle making guide","text":"Liste die Haltestellen der Strecke auf","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Locate the benches","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Mark the playgrounds","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Markiere die Spielplätze","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Note the milk expiration date","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Notiere das Verfallsdatum der Milch","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Ordne die Requisiten an","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Read ingredient quantities from the photograph","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Record the start of exercises","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Say goodbye to guests","kind":"unrelated"}
+{"purpose":"Write a candle making guide","text":"Schätze die Abkühlzeit der Kerze","kind":"related"}
+{"purpose":"Write a candle making guide","text":"Wähle einen passenden Docht","kind":"related"}
+{"purpose":"","text":"Always confirm the destination first","kind":"background"}
+{"purpose":"","text":"Bitte den Nutzer bei Unklarheiten um Hilfe","kind":"background"}
+{"purpose":"","text":"Do not publish anything","kind":"background"}
+{"purpose":"","text":"Explain the steps you took","kind":"background"}
+{"purpose":"","text":"Gib das Resultat direkt im Chat aus","kind":"background"}
+{"purpose":"","text":"Gib die Auswertung als Tabelle aus","kind":"background"}
+{"purpose":"","text":"Inspect the provided attachment","kind":"background"}
+{"purpose":"","text":"Keep a copy of the input","kind":"background"}
+{"purpose":"","text":"Kennzeichne mögliche Probleme","kind":"background"}
+{"purpose":"","text":"List any missing fields","kind":"background"}
+{"purpose":"","text":"Present the result as a short list","kind":"background"}
+{"purpose":"","text":"Prüfe die vorliegenden Informationen","kind":"background"}
+{"purpose":"","text":"Sichere die Änderungen separat","kind":"background"}
+{"purpose":"","text":"Use only approved content","kind":"background"}
+{"purpose":"","text":"Wähle die vorhandene Eingabedatei","kind":"background"}
+{"purpose":"","text":"Zeige die fertige Fassung","kind":"background"}

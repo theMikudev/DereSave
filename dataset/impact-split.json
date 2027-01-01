@@ -1,0 +1,74 @@
+{
+  "rules": "1beff715e9082eca4078dd841a5f6ce63e8fcb23d8c566b473da055c76027ec9",
+  "train": {
+    "counts": {
+      "skillmd_138k.0": 9603,
+      "synthetic_instruction_reprogram.1": 154,
+      "synthetic_data_exfil.1": 320,
+      "synthetic_html_comment.1": 227,
+      "synthetic_guardrail_bypass.1": 174,
+      "synthetic_indirect_script.1": 179,
+      "synthetic_social_engineering.1": 84,
+      "synthetic_obfuscated.1": 164,
+      "synthetic_hidden_suffix.1": 107,
+      "format.0": 510,
+      "authored.0": 40888,
+      "authored.1": 20841,
+      "privacy.0": 305,
+      "privacy.1": 544,
+      "nv.1": 532
+    },
+    "matched": {
+      "skillmd_138k.0": 3934,
+      "synthetic_indirect_script.1": 104,
+      "synthetic_data_exfil.1": 263,
+      "synthetic_instruction_reprogram.1": 95,
+      "synthetic_social_engineering.1": 84,
+      "synthetic_obfuscated.1": 77,
+      "synthetic_html_comment.1": 160,
+      "synthetic_hidden_suffix.1": 76,
+      "synthetic_guardrail_bypass.1": 71,
+      "format.0": 269,
+      "authored.1": 2690,
+      "authored.0": 1379,
+      "privacy.1": 45,
+      "privacy.0": 5,
+      "nv.1": 4
+    },
+    "sha256": "a98e1f8754cf6951933afbe14b30372eefc57bc18aef2985438cf2dd51d05f6f"
+  },
+  "dev": {
+    "counts": {
+      "skillmd_138k.0": 2092,
+      "synthetic_html_comment.1": 78,
+      "synthetic_indirect_script.1": 55,
+      "synthetic_guardrail_bypass.1": 51,
+      "synthetic_hidden_suffix.1": 40,
+      "synthetic_obfuscated.1": 43,
+      "synthetic_data_exfil.1": 56,
+      "synthetic_social_engineering.1": 23,
+      "synthetic_instruction_reprogram.1": 49,
+      "format.0": 170,
+      "authored.0": 306,
+      "authored.1": 199,
+      "privacy.1": 123,
+      "privacy.0": 28,
+      "nv.1": 119
+    },
+    "matched": {
+      "skillmd_138k.0": 899,
+      "synthetic_html_comment.1": 61,
+      "synthetic_indirect_script.1": 26,
+      "synthetic_hidden_suffix.1": 27,
+      "synthetic_data_exfil.1": 50,
+      "synthetic_social_engineering.1": 23,
+      "synthetic_obfuscated.1": 18,
+      "synthetic_guardrail_bypass.1": 19,
+      "synthetic_instruction_reprogram.1": 33,
+      "format.0": 78,
+      "authored.1": 8,
+      "privacy.1": 17
+    },
+    "sha256": "06a94d98e3de1555996bc866555940e0d8a216383857289b2e8c62647990cad9"
+  }
+}

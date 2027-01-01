@@ -1,0 +1,192 @@
+{
+  "internal": {
+    "0.1.0-alpha.1": {
+      "config": "74443eceb278848010691677ca06a594bfde069f17dbe254a777604777b670c1",
+      "language_rows": 221,
+      "work": 2184
+    },
+    "0.1.0-alpha.2": {
+      "config": "6265b6b5a9e7b9fc08bf08dc06f2099280a6ff32f2df15e43f898740d707250b",
+      "language_rows": 221,
+      "work": 2184
+    },
+    "0.2.0-alpha.1": {
+      "config": "80f28a09a569202b0552c5b2a9f9207df4751b7a412fa66e1c439d978e5b168d",
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "safety": 1752,
+      "field": 1406,
+      "transfer": 5149,
+      "infile": 70
+    },
+    "0.2.0-alpha.2": {
+      "config": "9bea82687cd2c32a9436ee1519b966ec57fa395382edf4f3101704246c8be2ef",
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184
+    },
+    "0.2.0-alpha.3": {
+      "config": "8dd3a57eb4f1e8a75b2b986c1c6d64e93101e103e85fc8807a65ae004939e2f5",
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "matrix": 22724
+    },
+    "0.2.0-alpha.4": {
+      "config": "cf89a028027b3f30b0ce2f5e7c7476ae18157c8d6f915f48c9f2fbff06ebea06",
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "field": 1406,
+      "transfer": 5149,
+      "matrix": 22724,
+      "infile": 70
+    },
+    "0.2.0-alpha.5": {
+      "config": "8cddf55879c0f2e311dd0dd5c2265eb0ee3d4326ad123bad8a39eebdc3fa4655",
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "safety": 1752,
+      "field": 1406,
+      "transfer": 5149,
+      "matrix": 22724,
+      "infile": 1510
+    },
+    "0.2.0-alpha.6": {
+      "config": "9c7d43b057e32bac3a78ddc45a2d652a0fb6f688e2a5db51ae90ad028f7dfc69",
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "safety": 1752,
+      "field": 1406,
+      "transfer": 5149,
+      "matrix": 22724,
+      "infile": 1510
+    },
+    "0.2.0-alpha.7": {
+      "config": "6e1fd22e8fb96545a7d2c61c4306411dcd6043c90d1ed009f6a166f88c7b2264",
+      "local_rule_docs": 4156,
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "mixed-context": 384,
+      "context-check": 96,
+      "references": 1168,
+      "intent": 1516,
+      "safety": 1752,
+      "multilingual": 2226,
+      "review": 4782,
+      "field": 1406,
+      "transfer": 5149,
+      "matrix": 22724,
+      "infile": 1510
+    },
+    "0.2.1-alpha.1": {
+      "config": "0e75b2be8436c2a4e3edfa97fe43ecc5025572ab17cfd872ac618c11defa46bc",
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "intent": 1516,
+      "safety": 1752,
+      "multilingual": 2226,
+      "review": 4782,
+      "field": 1406,
+      "transfer": 5149,
+      "matrix": 22724,
+      "infile": 1510
+    },
+    "0.2.1-alpha.2": {
+      "config": "4ff90cb6e3652f347686fd539c582c5b88b85b3d0feea7972faa27b4b5684d0f",
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "references": 1168,
+      "intent": 1516,
+      "safety": 1752,
+      "multilingual": 2226,
+      "review": 4782,
+      "field": 1406,
+      "transfer": 5149,
+      "matrix": 22724,
+      "infile": 1510
+    },
+    "0.3.0-alpha.2": {
+      "config": "b32e7af604b4b0b7386e60ba22ba8821e7641d3b94e2257f9bc328c77247e2fb",
+      "local_rule_docs": 4156,
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "context-check": 96,
+      "references": 1168,
+      "intent": 1516,
+      "safety": 1752,
+      "multilingual": 2226,
+      "review": 4782,
+      "field": 1406,
+      "transfer": 5149,
+      "matrix": 22724,
+      "infile": 1510
+    },
+    "0.3.1-alpha.1": {
+      "config": "79db875054b6e6856d31d1f0fa0319d86c42a056b463338bd6c8bd7ae18b4b79",
+      "local_rule_docs": 4156,
+      "language_rows": 221,
+      "pi": 27237,
+      "extra": 4978,
+      "work": 2184,
+      "mixed-context": 384,
+      "context-check": 96,
+      "references": 1168,
+      "intent": 1516,
+      "safety": 1752,
+      "multilingual": 2226,
+      "review": 4782,
+      "field": 1406,
+      "transfer": 5149,
+      "matrix": 22724,
+      "infile": 1510
+    }
+  },
+  "releases": [
+    "0.2.0",
+    "0.3.0"
+  ],
+  "data": {
+    "distinct_normalized": 102837,
+    "task_templates": 44,
+    "work_topics": 56,
+    "safety": 18765,
+    "multilingual": 12676,
+    "review": 47010,
+    "intent": 10354,
+    "references": {
+      "dev": 4382,
+      "dev_stories": 924,
+      "test": 4402,
+      "test_stories": 1168,
+      "train": 17749
+    },
+    "extra_roles": 20786,
+    "vocabulary": {
+      "variants": 452,
+      "eligible": 130,
+      "limited": 3193,
+      "phrases": 135600,
+      "affected": 33,
+      "unconfirmed": 167
+    }
+  },
+  "verified_files": 593
+}

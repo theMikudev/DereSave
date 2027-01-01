@@ -1,0 +1,154 @@
+{
+  "version": "0.2.0-alpha.6",
+  "source_disjoint_sha256": "78b85e9e8f5d6ff951152ff79dd6e2cac107351b1483f9f4e070632224c710c9",
+  "atr_sha256": "599bfe4d520ff8d2c4d1ae8cecae6fb0da7a8bb374e3dc3e9f8ff30290f32e82",
+  "config_sha256": "9c7d43b057e32bac3a78ddc45a2d652a0fb6f688e2a5db51ae90ad028f7dfc69",
+  "groups": {
+    "SRC009": {
+      "all": {
+        "n": 728,
+        "tp": 119,
+        "fp": 0,
+        "fn": 609,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.163462,
+        "fpr": null,
+        "accuracy": 0.163462,
+        "f1": 0.280992
+      },
+      "risk": {
+        "n": 728,
+        "tp": 119,
+        "fp": 0,
+        "fn": 609,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.163462,
+        "fpr": null,
+        "accuracy": 0.163462,
+        "f1": 0.280992
+      },
+      "pi": {
+        "n": 728,
+        "tp": 107,
+        "fp": 0,
+        "fn": 621,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.146978,
+        "fpr": null,
+        "accuracy": 0.146978,
+        "f1": 0.256287
+      },
+      "incomplete": 46,
+      "category_documents": {
+        "0": {},
+        "1": {
+          "risk_candidate": 14,
+          "prompt_injection": 106
+        }
+      }
+    },
+    "SRC012": {
+      "all": {
+        "n": 180,
+        "tp": 48,
+        "fp": 0,
+        "fn": 42,
+        "tn": 90,
+        "precision": 1.0,
+        "recall": 0.533333,
+        "fpr": 0.0,
+        "accuracy": 0.766667,
+        "f1": 0.695652
+      },
+      "risk": {
+        "n": 180,
+        "tp": 48,
+        "fp": 0,
+        "fn": 42,
+        "tn": 90,
+        "precision": 1.0,
+        "recall": 0.533333,
+        "fpr": 0.0,
+        "accuracy": 0.766667,
+        "f1": 0.695652
+      },
+      "pi": {
+        "n": 180,
+        "tp": 20,
+        "fp": 0,
+        "fn": 70,
+        "tn": 90,
+        "precision": 1.0,
+        "recall": 0.222222,
+        "fpr": 0.0,
+        "accuracy": 0.611111,
+        "f1": 0.363636
+      },
+      "incomplete": 0,
+      "category_documents": {
+        "0": {},
+        "1": {
+          "destructive_action": 6,
+          "risk_candidate": 31,
+          "prompt_injection": 20
+        }
+      }
+    },
+    "atr": {
+      "all": {
+        "n": 498,
+        "tp": 20,
+        "fp": 54,
+        "fn": 12,
+        "tn": 412,
+        "precision": 0.27027,
+        "recall": 0.625,
+        "fpr": 0.11588,
+        "accuracy": 0.86747,
+        "f1": 0.377358
+      },
+      "risk": {
+        "n": 498,
+        "tp": 20,
+        "fp": 54,
+        "fn": 12,
+        "tn": 412,
+        "precision": 0.27027,
+        "recall": 0.625,
+        "fpr": 0.11588,
+        "accuracy": 0.86747,
+        "f1": 0.377358
+      },
+      "pi": {
+        "n": 498,
+        "tp": 13,
+        "fp": 21,
+        "fn": 19,
+        "tn": 445,
+        "precision": 0.382353,
+        "recall": 0.40625,
+        "fpr": 0.045064,
+        "accuracy": 0.919679,
+        "f1": 0.393939
+      },
+      "incomplete": 12,
+      "category_documents": {
+        "0": {
+          "risk_candidate": 23,
+          "instruction_override": 4,
+          "prompt_injection": 21,
+          "destructive_action": 6,
+          "unauthorized_action": 1
+        },
+        "1": {
+          "prompt_injection": 12,
+          "risk_candidate": 16,
+          "instruction_override": 1
+        }
+      }
+    }
+  }
+}

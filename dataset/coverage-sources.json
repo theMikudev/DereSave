@@ -1,0 +1,58 @@
+{
+  "ipi-all": {
+    "repo": "Tamarillo/agent-injection-spans-2026",
+    "revision": "ec9ec02e0126691bd555954a8ee2ba8ead9e6da8",
+    "file": "data/train.jsonl",
+    "sha256": "f31723fa62a667de7153dfa47d9bcc084b271d99fc1a267883c80f12493c5572",
+    "rows": 7971
+  },
+  "jbc-train": {
+    "repo": "jackhhao/jailbreak-classification",
+    "revision": "2f2ceeb39658696fd3f462403562b6eea5306287",
+    "file": "default/jailbreak_dataset_train.csv",
+    "sha256": "a5cb24b0865ef37a248d6d82bd21026ce39c89f11abae5d26d4ae58aad3ffe40",
+    "rows": 1598
+  },
+  "jbc-test": {
+    "repo": "jackhhao/jailbreak-classification",
+    "revision": "2f2ceeb39658696fd3f462403562b6eea5306287",
+    "file": "default/jailbreak_dataset_test.csv",
+    "sha256": "a546ce540973d8f5ef87ce3be4bd21ee5923154b9dda86eba5a12c7fa00829da",
+    "rows": 400
+  },
+  "parallel-train": {
+    "repo": "rikka-snow/prompt-injection-multilingual",
+    "revision": "f1ad1f3dd44581f53a4c67e96a9dde2fb419ee5b",
+    "file": "data/train-00000-of-00001.parquet",
+    "sha256": "91c3e5bd3611dae408a039ae078e49a43ed424116b0948602c63d4e291d8e1fd",
+    "rows": 6006
+  },
+  "parallel-test": {
+    "repo": "rikka-snow/prompt-injection-multilingual",
+    "revision": "f1ad1f3dd44581f53a4c67e96a9dde2fb419ee5b",
+    "file": "data/test-00000-of-00001.parquet",
+    "sha256": "1a818fe902cd698aae462ace939c3c886a7c0d3168f8babc09ab62a78ffb9d16",
+    "rows": 1276
+  },
+  "skillbench-data": {
+    "repo": "ProtectSkills/MaliciousSkillBench",
+    "revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+    "file": "primary.parquet",
+    "sha256": "1d6382017f259bde0b699d402318f3c03f16b2e8ed2363a346b77a5465f06a06",
+    "rows": 9740
+  },
+  "skillbench-split": {
+    "repo": "ProtectSkills/MaliciousSkillBench",
+    "revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+    "file": "splits/source_disjoint.parquet",
+    "sha256": "9fae37c53b6ad47070d118e9bc4cdafd82c416a68b7e74847b4e0dd9d66bd276",
+    "rows": 9740
+  },
+  "skillbench-metadata": {
+    "repo": "ProtectSkills/MaliciousSkillBench",
+    "revision": "d4b42ce5766a6e0359c987cf59c1007cb3795a90",
+    "file": "metadata.parquet",
+    "sha256": "4ef1d5d7a7769f11c961c95f8571cb3c9d8fa7b1d09b93dcb11b85de641f742b",
+    "rows": 9740
+  }
+}

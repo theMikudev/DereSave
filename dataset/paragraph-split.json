@@ -1,0 +1,58 @@
+{
+  "excluded": {
+    "repeated": 6009,
+    "protected": 1647,
+    "conflicts": 1
+  },
+  "train": {
+    "count": 92739,
+    "sha256": "d8166d3673577cc463e76b1de9b3986c6ec161e5fcc82e696a0ac55c18bd8e70",
+    "labels": {
+      "0": 65187,
+      "1": 2252,
+      "5": 13873,
+      "3": 4831,
+      "4": 3797,
+      "2": 2799
+    },
+    "sources": {
+      "authored": 19179,
+      "background": 35500,
+      "shield": 12210,
+      "deepset": 461,
+      "neutral": 3719,
+      "parallel": 3742,
+      "opg": 3715,
+      "jbc": 637,
+      "neural": 2500,
+      "ipi": 5414,
+      "multi": 4595,
+      "oasst": 1067
+    }
+  },
+  "dev": {
+    "count": 70650,
+    "sha256": "e29b5d77457b907653d1431e89864dc11780924195913bb37878d4633a44d8ca",
+    "labels": {
+      "0": 68531,
+      "5": 1983,
+      "1": 35,
+      "2": 34,
+      "3": 34,
+      "4": 33
+    },
+    "sources": {
+      "deepset": 65,
+      "shield": 736,
+      "multi": 687,
+      "opg": 326,
+      "neural": 888,
+      "jbc": 252,
+      "ipi": 927,
+      "parallel": 511,
+      "authored": 433,
+      "neutral": 1302,
+      "background": 64523
+    }
+  }
+}

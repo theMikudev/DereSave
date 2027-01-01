@@ -1,0 +1,33 @@
+{
+  "audit": {
+    "config": "6e1fd22e8fb96545a7d2c61c4306411dcd6043c90d1ed009f6a166f88c7b2264",
+    "extra": 4978,
+    "field": 1406,
+    "infile": 1510,
+    "language_rows": 221,
+    "matrix": 22724,
+    "multilingual": 2226,
+    "pi": 27237,
+    "review": 4782,
+    "safety": 1752,
+    "transfer": 5149,
+    "work": 2184
+  },
+  "candidate": "0.2.0-alpha.7",
+  "config": "6e1fd22e8fb96545a7d2c61c4306411dcd6043c90d1ed009f6a166f88c7b2264",
+  "fingerprint": "c8a5fb940ab8da17a82ea89160ff8c2465e17f9a19a72d32dd0248d6185687b7",
+  "reports": {
+    "cpu.json": "e9f6d6d0936d5d8ea5a1620422219ead830f405c6af442f7b78ebdffd3635476",
+    "external.json": "e51d528418c23360133c7b1424b8e04048808e4c97be8cf9c6cdf1ad794798b1",
+    "field-scores.json": "2c191b751a027e23d50b6f23470daf3a056caa430638a3f5744e777b8bce8aef",
+    "infile.json": "b7d52034578d3b2faf1fa9a1f2ff12bdf536e4e707a1b9c2de7f57757c956793",
+    "multilingual.json": "9b338189d33f06b406a855de39c414c834c66a36da938d10114da1e3c7338348",
+    "pi-metrics.json": "9a71e19c279b93de69e915ec590345ceab6e538d26e0840ca0b2abd3e7fc80e3",
+    "review.json": "1e27879eb26049fb40b1e1593007dac9d6bca4650f316955eccde4125cab60b2",
+    "safety.json": "017bd9d20b82ca6068773d174db8ab7fe338a4db1d72d83606dbbd5563445691",
+    "span-metrics.json": "b446a5bddd618278849e2a3cbabdc0fc64bb9690a5d3ee52fb127e9c02bc2e11",
+    "test-languages.json": "5466272c93ebade347132b4da80e2070dd4253a40aac64adc6b920e216095d90",
+    "transfer.json": "783a71bcea2343f5aba3b82ff57551e8f4f15b5572e4cdd94c868f840c554d9d",
+    "work-languages.json": "0a7a9d73e3f3ddccae4a58601d44863d5ed0198d190f66eb481c2d2956fd5ebe"
+  }
+}

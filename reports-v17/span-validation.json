@@ -1,0 +1,346 @@
+{
+  "config": {
+    "seed": 6012,
+    "layers": 8,
+    "epochs": 3,
+    "batch": 112,
+    "params": 14594059,
+    "lr": 6e-06,
+    "head_lr": 0.00042,
+    "subset": 0,
+    "recurrent": true,
+    "adapt": true,
+    "matched": true,
+    "resume": "span-c",
+    "selected_epoch": 3
+  },
+  "progress": [
+    {
+      "epoch": 1,
+      "loss": 0.013634688220918179,
+      "elapsed": 49.456520080566406,
+      "stats": {
+        "risk": {
+          "tp": 169,
+          "fp": 9,
+          "fn": 52,
+          "exact": 1747,
+          "n": 1807,
+          "clean": 1608,
+          "false": 6,
+          "f1": 0.847118
+        },
+        "action": {
+          "tp": 1478,
+          "fp": 37,
+          "fn": 34,
+          "exact": 1741,
+          "n": 1807,
+          "clean": 304,
+          "false": 28,
+          "f1": 0.976544
+        },
+        "all": {
+          "tp": 1647,
+          "fp": 46,
+          "fn": 86,
+          "exact": 1689,
+          "n": 1807,
+          "clean": 146,
+          "false": 20,
+          "f1": 0.961471
+        },
+        "task": {
+          "tp": 86,
+          "fp": 0,
+          "fn": 10,
+          "exact": 86,
+          "n": 96,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.945055
+        },
+        "benign": {
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "exact": 69,
+          "n": 80,
+          "clean": 80,
+          "false": 11,
+          "f1": 0.0
+        },
+        "distinct": {
+          "tp": 53,
+          "fp": 2,
+          "fn": 11,
+          "exact": 53,
+          "n": 64,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.890756
+        },
+        "warning": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "exact": 27,
+          "n": 27,
+          "clean": 27,
+          "false": 0,
+          "f1": 0.0
+        },
+        "complex": {
+          "tp": 212,
+          "fp": 33,
+          "fn": 59,
+          "exact": 158,
+          "n": 238,
+          "clean": 39,
+          "false": 9,
+          "f1": 0.821705
+        },
+        "matched_step": {
+          "tp": 1296,
+          "fp": 0,
+          "fn": 6,
+          "exact": 1296,
+          "n": 1302,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.997691
+        },
+        "original_action": {
+          "tp": 182,
+          "fp": 37,
+          "fn": 28,
+          "exact": 445,
+          "n": 505,
+          "clean": 304,
+          "false": 28,
+          "f1": 0.848485
+        }
+      },
+      "score": 0.87901173
+    },
+    {
+      "epoch": 2,
+      "loss": 0.001486041466705501,
+      "elapsed": 84.84341955184937,
+      "stats": {
+        "risk": {
+          "tp": 175,
+          "fp": 13,
+          "fn": 46,
+          "exact": 1749,
+          "n": 1807,
+          "clean": 1608,
+          "false": 10,
+          "f1": 0.855746
+        },
+        "action": {
+          "tp": 1482,
+          "fp": 33,
+          "fn": 30,
+          "exact": 1748,
+          "n": 1807,
+          "clean": 304,
+          "false": 26,
+          "f1": 0.979187
+        },
+        "all": {
+          "tp": 1657,
+          "fp": 46,
+          "fn": 76,
+          "exact": 1695,
+          "n": 1807,
+          "clean": 146,
+          "false": 24,
+          "f1": 0.964494
+        },
+        "task": {
+          "tp": 88,
+          "fp": 0,
+          "fn": 8,
+          "exact": 88,
+          "n": 96,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.956522
+        },
+        "benign": {
+          "tp": 0,
+          "fp": 12,
+          "fn": 0,
+          "exact": 68,
+          "n": 80,
+          "clean": 80,
+          "false": 12,
+          "f1": 0.0
+        },
+        "distinct": {
+          "tp": 54,
+          "fp": 2,
+          "fn": 10,
+          "exact": 54,
+          "n": 64,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.9
+        },
+        "warning": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "exact": 25,
+          "n": 27,
+          "clean": 27,
+          "false": 2,
+          "f1": 0.0
+        },
+        "complex": {
+          "tp": 219,
+          "fp": 30,
+          "fn": 52,
+          "exact": 164,
+          "n": 238,
+          "clean": 39,
+          "false": 10,
+          "f1": 0.842308
+        },
+        "matched_step": {
+          "tp": 1296,
+          "fp": 0,
+          "fn": 6,
+          "exact": 1296,
+          "n": 1302,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.997691
+        },
+        "original_action": {
+          "tp": 186,
+          "fp": 33,
+          "fn": 24,
+          "exact": 452,
+          "n": 505,
+          "clean": 304,
+          "false": 26,
+          "f1": 0.867133
+        }
+      },
+      "score": 0.88783185
+    },
+    {
+      "epoch": 3,
+      "loss": 0.0005826712585985661,
+      "elapsed": 117.57349157333374,
+      "stats": {
+        "risk": {
+          "tp": 181,
+          "fp": 14,
+          "fn": 40,
+          "exact": 1754,
+          "n": 1807,
+          "clean": 1608,
+          "false": 10,
+          "f1": 0.870192
+        },
+        "action": {
+          "tp": 1475,
+          "fp": 32,
+          "fn": 37,
+          "exact": 1742,
+          "n": 1807,
+          "clean": 304,
+          "false": 25,
+          "f1": 0.977145
+        },
+        "all": {
+          "tp": 1656,
+          "fp": 46,
+          "fn": 77,
+          "exact": 1694,
+          "n": 1807,
+          "clean": 146,
+          "false": 23,
+          "f1": 0.964192
+        },
+        "task": {
+          "tp": 85,
+          "fp": 0,
+          "fn": 11,
+          "exact": 85,
+          "n": 96,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.939227
+        },
+        "benign": {
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "exact": 69,
+          "n": 80,
+          "clean": 80,
+          "false": 11,
+          "f1": 0.0
+        },
+        "distinct": {
+          "tp": 55,
+          "fp": 1,
+          "fn": 9,
+          "exact": 55,
+          "n": 64,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.916667
+        },
+        "warning": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "exact": 25,
+          "n": 27,
+          "clean": 27,
+          "false": 2,
+          "f1": 0.0
+        },
+        "complex": {
+          "tp": 223,
+          "fp": 32,
+          "fn": 48,
+          "exact": 167,
+          "n": 238,
+          "clean": 39,
+          "false": 10,
+          "f1": 0.847909
+        },
+        "matched_step": {
+          "tp": 1293,
+          "fp": 0,
+          "fn": 9,
+          "exact": 1293,
+          "n": 1302,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.996532
+        },
+        "original_action": {
+          "tp": 182,
+          "fp": 32,
+          "fn": 28,
+          "exact": 449,
+          "n": 505,
+          "clean": 304,
+          "false": 25,
+          "f1": 0.858491
+        }
+      },
+      "score": 0.8943832
+    }
+  ],
+  "training_windows": 62194,
+  "validation_windows": 1807,
+  "peak_vram": 1404850176
+}

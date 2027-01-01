@@ -1,0 +1,7 @@
+{
+  "pairs": 41,
+  "unique_controls": 29,
+  "original": "7141181519513b4706ccdd3d812f26af8817b9d2d771191c19f7f08175cf1541",
+  "sha256": "ab71a0141ba863cd6eafa7afce0bafaa1b8d1f0f246d5d82fceb133bc1904332",
+  "basis": "single insertion with leading and trailing whitespace excluded"
+}

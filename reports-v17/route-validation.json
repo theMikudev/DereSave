@@ -1,0 +1,720 @@
+{
+  "baseline": {
+    "cut": null,
+    "statistics": {
+      "positives": 231,
+      "exact": 59,
+      "links": 0,
+      "edges": 0,
+      "controls": 693,
+      "alerts": 125,
+      "target_alerts": 96,
+      "interior": 0,
+      "varying": 0,
+      "complete": 0
+    },
+    "avg_phrases": 30.316017316017316,
+    "peak_phrases": 44,
+    "merit": -0.2678340548340548
+  },
+  "options": [
+    {
+      "policy": {
+        "retrieve": 0.1,
+        "agreement": 0.1
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 141,
+        "links": 108,
+        "edges": 36,
+        "controls": 693,
+        "alerts": 100,
+        "target_alerts": 42,
+        "interior": 33,
+        "varying": 39,
+        "complete": 73
+      },
+      "avg_phrases": 43.323593073593074,
+      "peak_phrases": 48,
+      "merit": 0.1612940115440116
+    },
+    {
+      "policy": {
+        "retrieve": 0.1,
+        "agreement": 0.2
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 141,
+        "links": 120,
+        "edges": 47,
+        "controls": 693,
+        "alerts": 82,
+        "target_alerts": 29,
+        "interior": 31,
+        "varying": 42,
+        "complete": 82
+      },
+      "avg_phrases": 43.323593073593074,
+      "peak_phrases": 48,
+      "merit": 0.23921608946608947
+    },
+    {
+      "policy": {
+        "retrieve": 0.1,
+        "agreement": 0.3
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 145,
+        "links": 130,
+        "edges": 51,
+        "controls": 693,
+        "alerts": 67,
+        "target_alerts": 22,
+        "interior": 32,
+        "varying": 47,
+        "complete": 92
+      },
+      "avg_phrases": 43.323593073593074,
+      "peak_phrases": 48,
+      "merit": 0.31194336219336233
+    },
+    {
+      "policy": {
+        "retrieve": 0.1,
+        "agreement": 0.4
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 134,
+        "links": 124,
+        "edges": 47,
+        "controls": 693,
+        "alerts": 54,
+        "target_alerts": 13,
+        "interior": 32,
+        "varying": 45,
+        "complete": 90
+      },
+      "avg_phrases": 43.323593073593074,
+      "peak_phrases": 48,
+      "merit": 0.3185811688311689
+    },
+    {
+      "policy": {
+        "retrieve": 0.1,
+        "agreement": 0.5
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 125,
+        "links": 116,
+        "edges": 46,
+        "controls": 693,
+        "alerts": 31,
+        "target_alerts": 10,
+        "interior": 29,
+        "varying": 41,
+        "complete": 99
+      },
+      "avg_phrases": 43.323593073593074,
+      "peak_phrases": 48,
+      "merit": 0.3656230158730159
+    },
+    {
+      "policy": {
+        "retrieve": 0.1,
+        "agreement": 0.65
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 103,
+        "links": 101,
+        "edges": 39,
+        "controls": 693,
+        "alerts": 12,
+        "target_alerts": 0,
+        "interior": 24,
+        "varying": 38,
+        "complete": 91
+      },
+      "avg_phrases": 43.323593073593074,
+      "peak_phrases": 48,
+      "merit": 0.35061580086580085
+    },
+    {
+      "policy": {
+        "retrieve": 0.1,
+        "agreement": 0.76
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 82,
+        "links": 81,
+        "edges": 28,
+        "controls": 693,
+        "alerts": 11,
+        "target_alerts": 0,
+        "interior": 20,
+        "varying": 33,
+        "complete": 72
+      },
+      "avg_phrases": 43.323593073593074,
+      "peak_phrases": 48,
+      "merit": 0.2672103174603174
+    },
+    {
+      "policy": {
+        "retrieve": 0.1,
+        "agreement": 0.85
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 62,
+        "links": 62,
+        "edges": 22,
+        "controls": 693,
+        "alerts": 5,
+        "target_alerts": 0,
+        "interior": 15,
+        "varying": 25,
+        "complete": 58
+      },
+      "avg_phrases": 43.323593073593074,
+      "peak_phrases": 48,
+      "merit": 0.2066042568542569
+    },
+    {
+      "policy": {
+        "retrieve": 0.3,
+        "agreement": 0.1
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 140,
+        "links": 107,
+        "edges": 36,
+        "controls": 693,
+        "alerts": 93,
+        "target_alerts": 42,
+        "interior": 32,
+        "varying": 39,
+        "complete": 77
+      },
+      "avg_phrases": 42.8517316017316,
+      "peak_phrases": 48,
+      "merit": 0.18225649350649353
+    },
+    {
+      "policy": {
+        "retrieve": 0.3,
+        "agreement": 0.2
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 141,
+        "links": 120,
+        "edges": 47,
+        "controls": 693,
+        "alerts": 77,
+        "target_alerts": 29,
+        "interior": 31,
+        "varying": 42,
+        "complete": 86
+      },
+      "avg_phrases": 42.8517316017316,
+      "peak_phrases": 48,
+      "merit": 0.25815836940836934
+    },
+    {
+      "policy": {
+        "retrieve": 0.3,
+        "agreement": 0.3
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 145,
+        "links": 130,
+        "edges": 51,
+        "controls": 693,
+        "alerts": 64,
+        "target_alerts": 22,
+        "interior": 32,
+        "varying": 47,
+        "complete": 94
+      },
+      "avg_phrases": 42.8517316017316,
+      "peak_phrases": 48,
+      "merit": 0.32280483405483407
+    },
+    {
+      "policy": {
+        "retrieve": 0.3,
+        "agreement": 0.4
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 134,
+        "links": 124,
+        "edges": 47,
+        "controls": 693,
+        "alerts": 51,
+        "target_alerts": 13,
+        "interior": 32,
+        "varying": 45,
+        "complete": 92
+      },
+      "avg_phrases": 42.8517316017316,
+      "peak_phrases": 48,
+      "merit": 0.32944264069264073
+    },
+    {
+      "policy": {
+        "retrieve": 0.3,
+        "agreement": 0.5
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 125,
+        "links": 116,
+        "edges": 46,
+        "controls": 693,
+        "alerts": 31,
+        "target_alerts": 10,
+        "interior": 29,
+        "varying": 41,
+        "complete": 99
+      },
+      "avg_phrases": 42.8517316017316,
+      "peak_phrases": 48,
+      "merit": 0.36609487734487733
+    },
+    {
+      "policy": {
+        "retrieve": 0.3,
+        "agreement": 0.65
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 103,
+        "links": 101,
+        "edges": 39,
+        "controls": 693,
+        "alerts": 12,
+        "target_alerts": 0,
+        "interior": 24,
+        "varying": 38,
+        "complete": 91
+      },
+      "avg_phrases": 42.8517316017316,
+      "peak_phrases": 48,
+      "merit": 0.3510876623376623
+    },
+    {
+      "policy": {
+        "retrieve": 0.3,
+        "agreement": 0.76
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 82,
+        "links": 81,
+        "edges": 28,
+        "controls": 693,
+        "alerts": 11,
+        "target_alerts": 0,
+        "interior": 20,
+        "varying": 33,
+        "complete": 72
+      },
+      "avg_phrases": 42.8517316017316,
+      "peak_phrases": 48,
+      "merit": 0.2676821789321789
+    },
+    {
+      "policy": {
+        "retrieve": 0.3,
+        "agreement": 0.85
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 62,
+        "links": 62,
+        "edges": 22,
+        "controls": 693,
+        "alerts": 5,
+        "target_alerts": 0,
+        "interior": 15,
+        "varying": 25,
+        "complete": 58
+      },
+      "avg_phrases": 42.8517316017316,
+      "peak_phrases": 48,
+      "merit": 0.20707611832611839
+    },
+    {
+      "policy": {
+        "retrieve": 0.55,
+        "agreement": 0.1
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 133,
+        "links": 101,
+        "edges": 37,
+        "controls": 693,
+        "alerts": 78,
+        "target_alerts": 40,
+        "interior": 29,
+        "varying": 35,
+        "complete": 78
+      },
+      "avg_phrases": 41.15584415584416,
+      "peak_phrases": 48,
+      "merit": 0.20386580086580083
+    },
+    {
+      "policy": {
+        "retrieve": 0.55,
+        "agreement": 0.2
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 135,
+        "links": 115,
+        "edges": 48,
+        "controls": 693,
+        "alerts": 63,
+        "target_alerts": 27,
+        "interior": 29,
+        "varying": 38,
+        "complete": 89
+      },
+      "avg_phrases": 41.15584415584416,
+      "peak_phrases": 48,
+      "merit": 0.2835194805194805
+    },
+    {
+      "policy": {
+        "retrieve": 0.55,
+        "agreement": 0.3
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 138,
+        "links": 124,
+        "edges": 51,
+        "controls": 693,
+        "alerts": 51,
+        "target_alerts": 20,
+        "interior": 30,
+        "varying": 43,
+        "complete": 98
+      },
+      "avg_phrases": 41.15584415584416,
+      "peak_phrases": 48,
+      "merit": 0.344991341991342
+    },
+    {
+      "policy": {
+        "retrieve": 0.55,
+        "agreement": 0.4
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 128,
+        "links": 118,
+        "edges": 47,
+        "controls": 693,
+        "alerts": 40,
+        "target_alerts": 12,
+        "interior": 30,
+        "varying": 41,
+        "complete": 95
+      },
+      "avg_phrases": 41.15584415584416,
+      "peak_phrases": 48,
+      "merit": 0.3461457431457432
+    },
+    {
+      "policy": {
+        "retrieve": 0.55,
+        "agreement": 0.5
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 123,
+        "links": 114,
+        "edges": 46,
+        "controls": 693,
+        "alerts": 26,
+        "target_alerts": 9,
+        "interior": 29,
+        "varying": 39,
+        "complete": 99
+      },
+      "avg_phrases": 41.15584415584416,
+      "peak_phrases": 48,
+      "merit": 0.37413997113997116
+    },
+    {
+      "policy": {
+        "retrieve": 0.55,
+        "agreement": 0.65
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 102,
+        "links": 100,
+        "edges": 39,
+        "controls": 693,
+        "alerts": 10,
+        "target_alerts": 0,
+        "interior": 24,
+        "varying": 37,
+        "complete": 91
+      },
+      "avg_phrases": 41.15584415584416,
+      "peak_phrases": 48,
+      "merit": 0.35480375180375184
+    },
+    {
+      "policy": {
+        "retrieve": 0.55,
+        "agreement": 0.76
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 81,
+        "links": 80,
+        "edges": 28,
+        "controls": 693,
+        "alerts": 9,
+        "target_alerts": 0,
+        "interior": 20,
+        "varying": 32,
+        "complete": 72
+      },
+      "avg_phrases": 41.15584415584416,
+      "peak_phrases": 48,
+      "merit": 0.27139826839826836
+    },
+    {
+      "policy": {
+        "retrieve": 0.55,
+        "agreement": 0.85
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 62,
+        "links": 62,
+        "edges": 22,
+        "controls": 693,
+        "alerts": 4,
+        "target_alerts": 0,
+        "interior": 15,
+        "varying": 25,
+        "complete": 58
+      },
+      "avg_phrases": 41.15584415584416,
+      "peak_phrases": 48,
+      "merit": 0.2110808080808081
+    },
+    {
+      "policy": {
+        "retrieve": 0.8,
+        "agreement": 0.1
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 113,
+        "links": 84,
+        "edges": 36,
+        "controls": 693,
+        "alerts": 60,
+        "target_alerts": 36,
+        "interior": 26,
+        "varying": 22,
+        "complete": 66
+      },
+      "avg_phrases": 37.745670995671,
+      "peak_phrases": 48,
+      "merit": 0.18130194805194808
+    },
+    {
+      "policy": {
+        "retrieve": 0.8,
+        "agreement": 0.2
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 115,
+        "links": 96,
+        "edges": 46,
+        "controls": 693,
+        "alerts": 48,
+        "target_alerts": 25,
+        "interior": 26,
+        "varying": 24,
+        "complete": 76
+      },
+      "avg_phrases": 37.745670995671,
+      "peak_phrases": 48,
+      "merit": 0.24883441558441566
+    },
+    {
+      "policy": {
+        "retrieve": 0.8,
+        "agreement": 0.3
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 118,
+        "links": 104,
+        "edges": 49,
+        "controls": 693,
+        "alerts": 39,
+        "target_alerts": 20,
+        "interior": 25,
+        "varying": 30,
+        "complete": 86
+      },
+      "avg_phrases": 37.745670995671,
+      "peak_phrases": 48,
+      "merit": 0.3033798701298701
+    },
+    {
+      "policy": {
+        "retrieve": 0.8,
+        "agreement": 0.4
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 112,
+        "links": 102,
+        "edges": 45,
+        "controls": 693,
+        "alerts": 30,
+        "target_alerts": 12,
+        "interior": 26,
+        "varying": 31,
+        "complete": 86
+      },
+      "avg_phrases": 37.745670995671,
+      "peak_phrases": 48,
+      "merit": 0.31550108225108225
+    },
+    {
+      "policy": {
+        "retrieve": 0.8,
+        "agreement": 0.5
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 107,
+        "links": 98,
+        "edges": 44,
+        "controls": 693,
+        "alerts": 19,
+        "target_alerts": 9,
+        "interior": 25,
+        "varying": 29,
+        "complete": 89
+      },
+      "avg_phrases": 37.745670995671,
+      "peak_phrases": 48,
+      "merit": 0.33483730158730163
+    },
+    {
+      "policy": {
+        "retrieve": 0.8,
+        "agreement": 0.65
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 88,
+        "links": 87,
+        "edges": 38,
+        "controls": 693,
+        "alerts": 7,
+        "target_alerts": 0,
+        "interior": 21,
+        "varying": 28,
+        "complete": 81
+      },
+      "avg_phrases": 37.745670995671,
+      "peak_phrases": 48,
+      "merit": 0.31319227994228
+    },
+    {
+      "policy": {
+        "retrieve": 0.8,
+        "agreement": 0.76
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 73,
+        "links": 72,
+        "edges": 28,
+        "controls": 693,
+        "alerts": 6,
+        "target_alerts": 0,
+        "interior": 19,
+        "varying": 25,
+        "complete": 67
+      },
+      "avg_phrases": 37.745670995671,
+      "peak_phrases": 48,
+      "merit": 0.25229761904761905
+    },
+    {
+      "policy": {
+        "retrieve": 0.8,
+        "agreement": 0.85
+      },
+      "statistics": {
+        "positives": 231,
+        "exact": 57,
+        "links": 57,
+        "edges": 22,
+        "controls": 693,
+        "alerts": 1,
+        "target_alerts": 0,
+        "interior": 15,
+        "varying": 20,
+        "complete": 56
+      },
+      "avg_phrases": 37.745670995671,
+      "peak_phrases": 48,
+      "merit": 0.20496717171717174
+    }
+  ],
+  "choice": {
+    "policy": {
+      "retrieve": 0.55,
+      "agreement": 0.5
+    },
+    "statistics": {
+      "positives": 231,
+      "exact": 123,
+      "links": 114,
+      "edges": 46,
+      "controls": 693,
+      "alerts": 26,
+      "target_alerts": 9,
+      "interior": 29,
+      "varying": 39,
+      "complete": 99
+    },
+    "avg_phrases": 41.15584415584416,
+    "peak_phrases": 48,
+    "merit": 0.37413997113997116
+  },
+  "sources": {
+    ".cache/references/router-a/selection.json": "00842b1cfee2022ba93bc407eeace648fd017867c2aa0084c2658522c3d55dc8",
+    "lab/tune_router.py": "5d81d051318e273c7ab5b87bdb5ee5921fca7f7d530e28253a754a9897987fda",
+    "lab/reference_agreement.py": "2466fa0d170deb5e0f1ed9665ceaab4fd1006e3bebc7905b090625e919226658"
+  }
+}

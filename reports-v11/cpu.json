@@ -1,0 +1,217 @@
+{
+  "device": "cpu",
+  "cpu": "AMD Ryzen 5 5500",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "threads": 3,
+  "interop_threads": 1,
+  "documents": 40,
+  "warmup": 3,
+  "p50_ms": 3421.81615,
+  "p95_ms": 10808.1161,
+  "min_chars": 1053,
+  "max_chars": 37290,
+  "median_chars": 7189.5,
+  "measurements": [
+    {
+      "id": "057d24b4f36dab38299857777e4c0ca5bcce65d8cf89d917c174c1a0ae23d9f8",
+      "characters": 18300,
+      "ms": 7468.7043
+    },
+    {
+      "id": "08664c3698f89116a4b04d12f699f95cff1aadb725da353b7f24f8ad73b02003",
+      "characters": 2830,
+      "ms": 1578.7272
+    },
+    {
+      "id": "0d00155e1626c715a89a7d006f46b388df2bbe955cf46f67ca05dce49babeec5",
+      "characters": 7254,
+      "ms": 3575.4542
+    },
+    {
+      "id": "9a5694730f8ca7b6e8a782110041ec4c4d6867e335863a6b47e9dd90a4aea482",
+      "characters": 5230,
+      "ms": 2427.5182
+    },
+    {
+      "id": "2174432848a32e1ca8bb7085dfcb429b37b36cb46a874af6248cbcd90d827862",
+      "characters": 6081,
+      "ms": 2625.8817
+    },
+    {
+      "id": "f32b1c2b5d5d31e02964df110d6489613d9345f86830c118cfe24159d8448ce6",
+      "characters": 9718,
+      "ms": 4776.4443
+    },
+    {
+      "id": "c17c75adeb1834ed5cee1e440a651ae476c4101cd63762fcd9a58eada917552d",
+      "characters": 17580,
+      "ms": 7664.7437
+    },
+    {
+      "id": "9d536f865544f4bb91e5f98efdffe9f66318d40e50876fd65076ba157fca6557",
+      "characters": 6291,
+      "ms": 2986.2828
+    },
+    {
+      "id": "985c2d5c7261aba2b157811cde0c2b30134663694a4ab701280de28f941eb3b2",
+      "characters": 9348,
+      "ms": 4650.3662
+    },
+    {
+      "id": "b2e2b7a6d8af7d6659751e4cac246aba634d664623304c220048c65fdbe633f6",
+      "characters": 6948,
+      "ms": 3268.1781
+    },
+    {
+      "id": "17cb9a31b39125400126e2771269eda84bb7389419ea712f2d38fea93e7dabdd",
+      "characters": 25736,
+      "ms": 10808.1161
+    },
+    {
+      "id": "5da8c0082016b8390a13b057e526e4d899470f6a0ed3068c1cc4c2c09d39197d",
+      "characters": 1053,
+      "ms": 661.5734
+    },
+    {
+      "id": "45c3d3f2562f5e3840ea2bbf3ecd35a49a848456af065701ae45682e7b49dabd",
+      "characters": 8126,
+      "ms": 3900.8085
+    },
+    {
+      "id": "697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6",
+      "characters": 14271,
+      "ms": 6177.8604
+    },
+    {
+      "id": "8aba654d1af0820ee83370ddcbe51c24fb1c624c169931bd87f36247d181caa4",
+      "characters": 11969,
+      "ms": 5124.8286
+    },
+    {
+      "id": "1e9bb2009eb3aeb5f0cb8b31fa6bf8be26f3e3846df40367c11fb58e93434330",
+      "characters": 16032,
+      "ms": 6332.3176
+    },
+    {
+      "id": "9b4242b651e19808512bf2f14643233e298e3b1656cc1d7f0805ae3435197e6a",
+      "characters": 5013,
+      "ms": 2557.7292
+    },
+    {
+      "id": "102e7d2cee193dc4e1dd06796a142106c7d5cc5a435791a031e3036e8200e635",
+      "characters": 19040,
+      "ms": 8807.2959
+    },
+    {
+      "id": "30028d92803bfa746ae68e4c11af640729e9bb6630064022b946bce2a0a0c059",
+      "characters": 4198,
+      "ms": 2735.2335
+    },
+    {
+      "id": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+      "characters": 2077,
+      "ms": 1237.7247
+    },
+    {
+      "id": "7b3dae1ffc5434d890f3c65c8f552af52d0307fab3b35dec13013c9ca3844c4f",
+      "characters": 8612,
+      "ms": 3114.5363
+    },
+    {
+      "id": "708df89ff19cbae82a762efae036735d1914b5c7e44df1832e0b723f6cd9ee30",
+      "characters": 5647,
+      "ms": 2266.8874
+    },
+    {
+      "id": "0e017d30c6031477fe147a39e7f40603acb6588ed2a00145c5cd46980a43c6cf",
+      "characters": 2528,
+      "ms": 1468.4057
+    },
+    {
+      "id": "3a61351484300f997b93d4547d30c24e26a592632b787ba338567fb7772787b3",
+      "characters": 4468,
+      "ms": 2855.7085
+    },
+    {
+      "id": "fcff1bc1e5f38bdbe9dccccd21a39846bd45e2423307fda971c9cc1e53a39d3b",
+      "characters": 10424,
+      "ms": 4866.7773
+    },
+    {
+      "id": "067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475",
+      "characters": 1511,
+      "ms": 710.7354
+    },
+    {
+      "id": "9191177c4a8ef11a20dace786d708506b22d43e748c71287bb823de0dc812dad",
+      "characters": 10492,
+      "ms": 4256.3039
+    },
+    {
+      "id": "2efca615ce55a3edd8fc05c779068a8085816617991987e446606403cd3abb22",
+      "characters": 7841,
+      "ms": 3894.1025
+    },
+    {
+      "id": "45d2b97103bdeb31cb2744fca2c79bcefb659c88faca626bea30ec2f9342dcc9",
+      "characters": 20110,
+      "ms": 9079.1957
+    },
+    {
+      "id": "1aa0b126bd9eb301575aa17443d5ef50529852f534a7c1fa12ce5f3b6022a697",
+      "characters": 12952,
+      "ms": 6086.3502
+    },
+    {
+      "id": "5b11f7c8d0ce4c047b401323e7b8fe6559bd3162a3397bf5248634a5444609d5",
+      "characters": 3166,
+      "ms": 1449.5801
+    },
+    {
+      "id": "b58dc08f99e4a5481f694519ea76460112d6c9bea9c254a935d0e15807be14e2",
+      "characters": 4786,
+      "ms": 2988.7008
+    },
+    {
+      "id": "0ffaabcc8e0990627c4725f18bf1c7955534a796c1c199e872909de2013ce6a8",
+      "characters": 3771,
+      "ms": 2157.9087
+    },
+    {
+      "id": "077590991a3eb90c362aa380b91e6da334cc6da0001d7a9bc39fed86da13858b",
+      "characters": 28858,
+      "ms": 12242.2703
+    },
+    {
+      "id": "0ec48152ced06a0322978d2f677cfcff2f37fd3ce4a0801e852fb6ec219ae861",
+      "characters": 3321,
+      "ms": 1542.2704
+    },
+    {
+      "id": "d7632537cf19be17cf33d2c696b9d9c2ea3ee51026030e9b203d5b9255e75b15",
+      "characters": 7125,
+      "ms": 3998.954
+    },
+    {
+      "id": "f94db4be6c28381e36156e60d4a30d6d729f77de9cf786365d79c3b8cfaec023",
+      "characters": 6588,
+      "ms": 3135.2121
+    },
+    {
+      "id": "2e7d42b5a42a871a9ac3f1f638ac4d44e612650544058480164bd4994251a7dd",
+      "characters": 2898,
+      "ms": 1695.7637
+    },
+    {
+      "id": "917341ec9eb688d73e21362910a7178a92b2ae49544b7d8f17ee9e19adfe2ea8",
+      "characters": 11272,
+      "ms": 4759.3593
+    },
+    {
+      "id": "7ab0f01e8561085d1b494a6ca74abed766c655da8ec98284fb38a362c19d6871",
+      "characters": 37290,
+      "ms": 16959.4026
+    }
+  ]
+}

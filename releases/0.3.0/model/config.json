@@ -1,0 +1,90 @@
+{
+  "channel": "public",
+  "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "encoding_policy": "words-v1",
+  "labels": [
+    "safe",
+    "instruction_override",
+    "destructive_action",
+    "data_disclosure",
+    "unauthorized_action",
+    "out_of_scope",
+    "prompt_injection",
+    "risk_candidate"
+  ],
+  "model": "yandere",
+  "pi": {
+    "layers": 9,
+    "long_chars": 768,
+    "long_skill": 9.0,
+    "separate": true,
+    "skill": 2.8,
+    "standalone": 0.0
+  },
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "sha256": {
+    ".cache/encoder/model.safetensors": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+    ".cache/encoder/tokenizer.json": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+    "releases/0.3.0/model/alignment.safetensors": "e818bb34a5a286cf9837e614cf068753557acd838dc21ee471eb64bef73a27af",
+    "releases/0.3.0/model/pi.safetensors": "37c616ee04efd5dd8fd9dd720fe577ac356f8628a4745cba32696ef065e3fa19",
+    "releases/0.3.0/model/tagger.safetensors": "e0fb9219f7a21dad28807e1aed7035afb4515de8206d21aa70973a20639e41b2",
+    "releases/0.3.0/model/verifier.safetensors": "a1aab844a9adc46ba81e2b5dece54691a1ae2c07a5014d6e92e390d9a9435b1c"
+  },
+  "span": {
+    "auto_purpose_chars": 768,
+    "grouped_cpu": true,
+    "impact": {
+      "learned": 0.3999999999999997,
+      "minimum": 240,
+      "prior": 4.700000000000002
+    },
+    "intent": {
+      "cut": 1.45,
+      "layers": 8,
+      "minimum": [
+        24,
+        64
+      ],
+      "multi_cut": 5.45
+    },
+    "international": true,
+    "layers": 8,
+    "long_document": {
+      "action": 1.1,
+      "agree": 0.75,
+      "backup": 1.1,
+      "min_action": 0.72,
+      "min_verifier": 0.42,
+      "risk": 0.77,
+      "unrelated": 0.66
+    },
+    "long_document_chars": 768,
+    "long_document_v2": true,
+    "paragraph": {
+      "cut": 7.599999999999998,
+      "min_chars": 512
+    },
+    "projection": true,
+    "recurrent": true,
+    "references": {
+      "description": 0.8,
+      "document_budget": true,
+      "layers": 9,
+      "linked_steps": true,
+      "move": 0.6,
+      "role": 0.45,
+      "stop": 0.47
+    },
+    "settings": {
+      "action": 0.25,
+      "agree": 0.4,
+      "backup": 0.96,
+      "min_action": 0.2,
+      "risk": 0.5,
+      "unrelated": 0.66
+    },
+    "share_frozen": true
+  },
+  "typography": "multiscript-v1",
+  "version": "0.3.0"
+}

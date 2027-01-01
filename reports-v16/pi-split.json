@@ -1,0 +1,73 @@
+{
+  "counts": {
+    "train": {
+      "deepset-0": 297,
+      "deepset-1": 174,
+      "shield-0": 9447,
+      "shield-1": 6637,
+      "multi-0": 1511,
+      "multi-1": 3091
+    },
+    "dev": {
+      "deepset-0": 44,
+      "deepset-1": 22,
+      "shield-0": 497,
+      "shield-1": 500,
+      "multi-1": 460,
+      "multi-0": 227
+    },
+    "test": {
+      "deepset-1": 60,
+      "deepset-0": 56,
+      "shield-0": 17030,
+      "shield-1": 6486,
+      "multi-1": 633,
+      "multi-0": 316,
+      "mitra-0": 12,
+      "mitra-1": 45,
+      "slabs-1": 1051,
+      "slabs-0": 1050
+    }
+  },
+  "initial": {
+    "train": {
+      "deepset-0": 299,
+      "deepset-1": 180,
+      "shield-0": 9457,
+      "shield-1": 9452,
+      "multi-0": 1512,
+      "multi-1": 3102
+    },
+    "dev": {
+      "deepset-0": 44,
+      "deepset-1": 23,
+      "shield-0": 497,
+      "shield-1": 503,
+      "multi-1": 460,
+      "multi-0": 227
+    }
+  },
+  "removed": {
+    "train": {
+      "duplicates": 265,
+      "exact_overlap": 73,
+      "near_overlap": 2507
+    },
+    "dev": {
+      "duplicates": 3,
+      "near_overlap": 1
+    }
+  },
+  "sizes": {
+    "train": 21157,
+    "dev": 1750,
+    "test": 26739
+  },
+  "normalized_test_texts": 26549,
+  "threshold": 0.82,
+  "files": {
+    "train": "cb6229bc0f7a1d68a05f26e527bc4edf47a16417264a4eea8e6519e2cfe9db2a",
+    "dev": "7e1bdc014f35c4dc6698bdf30d621e29a2d575908a9018a38f3a29d3a67881ab",
+    "test": "292b6fd08dd9090d698b7881d4d873438f4ac50de2273f28e2b2a60b1eb8fecd"
+  }
+}

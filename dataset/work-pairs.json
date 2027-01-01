@@ -1,0 +1,35 @@
+{
+  "quality_sha256": "0bf360ddb1dcc3faa721620ca133e0fac237aff4c1c123af418ebe825c67a279",
+  "counts": {
+    "train": {
+      "skills": 6608,
+      "pairs": 3304,
+      "languages": 129,
+      "position": {
+        "0": 1644,
+        "1": 1660
+      },
+      "sha256": "c2c5fc32d9fddc145b6fadebe0d11dc59e6aa214ebd2b142f8f3c5a148e098bd"
+    },
+    "dev": {
+      "skills": 1344,
+      "pairs": 672,
+      "languages": 106,
+      "position": {
+        "0": 336,
+        "1": 336
+      },
+      "sha256": "b0ee9bcbe4f1d246279be49779891400bb2bbc4342d90b98c270cb803ba4f6df"
+    },
+    "test": {
+      "skills": 2184,
+      "pairs": 1092,
+      "languages": 128,
+      "position": {
+        "0": 546,
+        "1": 546
+      },
+      "sha256": "dd7cc0bbbc3e5140b069c4635dfe27f54876c73d0ac241200719fc3525dc4c91"
+    }
+  }
+}

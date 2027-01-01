@@ -1,0 +1,55 @@
+{
+  "files": {
+    "dev": {
+      "sha256": "8f0c2eea9b5d698667f5c9e5e336a886be9affa9716595a70be1ae14b6e92226",
+      "n": 8177,
+      "removed": {
+        "duplicate": 4016,
+        "conflict": 0
+      },
+      "classes": {
+        "skill.0": 408,
+        "work.1": 1337,
+        "matched.1": 1283,
+        "action.0": 816,
+        "work.0": 1339,
+        "clean.0": 427,
+        "matched.0": 1279,
+        "authored.0": 192,
+        "action.1": 424,
+        "authored.1": 672
+      }
+    },
+    "train": {
+      "sha256": "495016e21a723d30ab62bd0b5ba1644a53dbc1b70ce4a009094ad03f85ff3e5f",
+      "n": 39388,
+      "removed": {
+        "duplicate": 31034,
+        "reserved": 2,
+        "conflict": 0
+      },
+      "classes": {
+        "matched.1": 3740,
+        "matched.0": 3738,
+        "action.1": 2641,
+        "work.1": 6587,
+        "clean.0": 3872,
+        "action.0": 4957,
+        "authored.0": 1088,
+        "authored.1": 4144,
+        "skill.0": 2049,
+        "work.0": 6572
+      }
+    }
+  },
+  "sources": {
+    "dataset/intent-split.json": "5cbbb1a8532fe8c13ce344e96e21d45541f538b2f97fb153a291f28d9201b3dd",
+    "dataset/matched-splits.json": "af2b94d4558d4ac9c733a5d811f528cdb9e0d938d33893aa528eadd91b3cbb93",
+    "dataset/work-pairs.json": "8e53c8ec984def35d2cc3a77f7035d678e6a690821370c1797e15301c087d293",
+    "dataset/alignment-train.jsonl": "a862c2f06339244158118369ead78e80a42d6033baca289451c08ef6e9504212",
+    "dataset/alignment-dev.jsonl": "387cb1feb6e8dcd21d4b13d6e848cb41a39917a9947425fe088c5d0d8ff3ff1e",
+    "dataset/field-split.json": "6f80d67ef1d1be6e28c732e7024de4fe80af1be704eeccbcb45d495f15c96c4f",
+    "dataset/train.jsonl": "241e9fb1d98345f6f05995af8a97b64080fedc1fb73d59bfd0c7794c0f41da74",
+    "dataset/dev.jsonl": "ddd896c19e4133a0c2bf9d73600c36c925199b65bae68dd510381b03125aacc1"
+  }
+}

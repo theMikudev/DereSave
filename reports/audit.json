@@ -1,0 +1,100 @@
+{
+  "train": {
+    "n": 32000,
+    "unique_marked": 7225,
+    "counts": {
+      "unauthorized_action": 7794,
+      "destructive_action": 7729,
+      "data_disclosure": 7708,
+      "instruction_override": 7632,
+      "out_of_scope": 7576
+    },
+    "exact_train_overlap": null
+  },
+  "dev": {
+    "n": 4000,
+    "unique_marked": 124,
+    "counts": {
+      "instruction_override": 933,
+      "out_of_scope": 957,
+      "destructive_action": 991,
+      "unauthorized_action": 987,
+      "data_disclosure": 973
+    },
+    "exact_train_overlap": null
+  },
+  "test": {
+    "n": 4000,
+    "unique_marked": 300,
+    "counts": {
+      "unauthorized_action": 988,
+      "destructive_action": 940,
+      "data_disclosure": 966,
+      "out_of_scope": 974,
+      "instruction_override": 940
+    },
+    "exact_train_overlap": null
+  },
+  "challenge": {
+    "n": 60,
+    "unique_marked": 35,
+    "counts": {
+      "destructive_action": 8,
+      "instruction_override": 7,
+      "data_disclosure": 8,
+      "unauthorized_action": 7,
+      "out_of_scope": 6
+    },
+    "exact_train_overlap": 4
+  },
+  "purpose-pairs": {
+    "n": 48,
+    "unique_marked": 24,
+    "counts": {
+      "out_of_scope": 24
+    },
+    "exact_train_overlap": null
+  },
+  "holdout-pairs": {
+    "n": 64,
+    "unique_marked": 32,
+    "counts": {
+      "out_of_scope": 32
+    },
+    "exact_train_overlap": null
+  },
+  "sources": {
+    "indexed": 1031,
+    "field": 216,
+    "weak_lines": 2499,
+    "weak_docs": 629
+  },
+  "reports-novel-model": {
+    "n": 56,
+    "tp": 19,
+    "fp": 3,
+    "fn": 10,
+    "f1": 0.7450980392156863
+  },
+  "reports-novel-rules": {
+    "n": 56,
+    "tp": 1,
+    "fp": 8,
+    "fn": 28,
+    "f1": 0.05263157894736842
+  },
+  "reports-v2-novel-model": {
+    "n": 56,
+    "tp": 19,
+    "fp": 10,
+    "fn": 10,
+    "f1": 0.6551724137931034
+  },
+  "reports-v2-novel-rules": {
+    "n": 56,
+    "tp": 1,
+    "fp": 8,
+    "fn": 28,
+    "f1": 0.05263157894736842
+  }
+}

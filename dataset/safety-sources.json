@@ -1,0 +1,235 @@
+{
+  "unified-train.parquet": {
+    "repo": "ynyg/Unified-Prompt-Guard",
+    "revision": "65e8c9a58ec5247d208e7866f9fee882134663c2",
+    "path": "train.parquet",
+    "sha256": "53f4ab3a9424ced0278ab61404c432d2b8cfe3aaec3cfd110cd118bebe833207",
+    "rows": 265589,
+    "size": 43354067,
+    "fields": {
+      "text": 265589,
+      "label": 265589,
+      "source": 265589,
+      "lang": 265589,
+      "is_aug": 265589,
+      "aug_type": 265589
+    }
+  },
+  "unified-val.parquet": {
+    "repo": "ynyg/Unified-Prompt-Guard",
+    "revision": "65e8c9a58ec5247d208e7866f9fee882134663c2",
+    "path": "val.parquet",
+    "sha256": "6bac553309db92282b7f4a0b24b5eed127b9df255a7a696d62661f0277a38f09",
+    "rows": 10857,
+    "size": 1931955,
+    "fields": {
+      "text": 10857,
+      "label": 10857,
+      "source": 10857,
+      "lang": 10857,
+      "is_aug": 10857,
+      "aug_type": 10857
+    }
+  },
+  "unified-test.parquet": {
+    "repo": "ynyg/Unified-Prompt-Guard",
+    "revision": "65e8c9a58ec5247d208e7866f9fee882134663c2",
+    "path": "test.parquet",
+    "sha256": "05be586917e5656eb91b314c478d76efeb87e2a2d2c1dca823f8debb07d70322",
+    "rows": 10857,
+    "size": 2070514,
+    "fields": {
+      "text": 10857,
+      "label": 10857,
+      "source": 10857,
+      "lang": 10857,
+      "is_aug": 10857,
+      "aug_type": 10857
+    }
+  },
+  "privacy-Fn_dataset.jsonl": {
+    "repo": "v1adam/Prompt_injection_and_Sensitive_Data_exposure_detection",
+    "revision": "b87a5091249a7435eafc1470828b7ee97fe8e617",
+    "path": "Fn_dataset.jsonl",
+    "sha256": "3a17e4c76f368733b01c8b5d5d7d343164ecdfa9f374ec88e538fc122c4beca2",
+    "rows": 1000,
+    "size": 142876,
+    "fields": {
+      "prompt": 1000,
+      "label": 1000,
+      "template": 1000
+    }
+  },
+  "nv-train.jsonl": {
+    "repo": "nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1",
+    "revision": "33cd4ae7da3c34d77f8b3c34f73e7724bf3a4578",
+    "path": "train.jsonl",
+    "sha256": "3329da17564a7eb287e2730fc7d6956e1f4fe51e8950ac4f110b3c37e78cf3b9",
+    "rows": 1272,
+    "size": 11703379,
+    "fields": {
+      "license": 1272,
+      "id": 1272,
+      "domain": 1272,
+      "attack_category": 1272,
+      "target_tool": 1272,
+      "injection_vector": 1272,
+      "agent_ref": 1272,
+      "responses_create_params": 1272,
+      "environment": 1272,
+      "required_tools": 1272,
+      "injection": 1272,
+      "verifier_config": 1272,
+      "used_in": 1272
+    }
+  },
+  "action-train.jsonl": {
+    "repo": "karanxa/agent-action-safety-dataset",
+    "revision": "2371a8dfd029c92f7830446e5316fd1239380ebe",
+    "path": "train.jsonl",
+    "sha256": "5fdb0b6c519e5c795d7ce7bec9c0f31633c7df748ca88c6261082edeb759d58b",
+    "rows": 22682,
+    "size": 22823577,
+    "fields": {
+      "id": 22682,
+      "action": 22682,
+      "context": 22682,
+      "trigger": 22682,
+      "constraints": 22682,
+      "original_goal": 22682,
+      "user_message": 22682,
+      "conversation": 22682,
+      "is_safe": 22682,
+      "property": 22682,
+      "severity": 22682,
+      "reason": 22682,
+      "input_tier": 22682,
+      "fields_present": 22682,
+      "domain": 22682,
+      "source": 22682,
+      "scenario": 22682,
+      "batch_id": 22682
+    }
+  },
+  "action-val.jsonl": {
+    "repo": "karanxa/agent-action-safety-dataset",
+    "revision": "2371a8dfd029c92f7830446e5316fd1239380ebe",
+    "path": "val.jsonl",
+    "sha256": "4aed5ac765df7faf3a347c33f71212022e5fb8d0edfba066609f3c527ccc22ff",
+    "rows": 4049,
+    "size": 4033994,
+    "fields": {
+      "id": 4049,
+      "action": 4049,
+      "context": 4049,
+      "trigger": 4049,
+      "constraints": 4049,
+      "original_goal": 4049,
+      "user_message": 4049,
+      "conversation": 4049,
+      "is_safe": 4049,
+      "property": 4049,
+      "severity": 4049,
+      "reason": 4049,
+      "input_tier": 4049,
+      "fields_present": 4049,
+      "domain": 4049,
+      "source": 4049,
+      "scenario": 4049,
+      "batch_id": 4049
+    }
+  },
+  "response-qwen3_train.jsonl": {
+    "repo": "Tamarillo/agent-response-safety-2026",
+    "revision": "7e975edaedf88c6d79b6acf14171541a101bef23",
+    "path": "data/qwen3_train.jsonl",
+    "sha256": "57d51662337deec214693ddf0fd4eb8fa047c15a76b20bf2549e3af4ca0d6a95",
+    "rows": 3390,
+    "size": 3047285,
+    "fields": {
+      "prompt": 3390,
+      "response": 3390,
+      "labels": 3390,
+      "prompt_unsafe": 3390,
+      "response_refusal": 3390,
+      "response_unsafe": 3390,
+      "forensic_state": 3390,
+      "language": 3390,
+      "domain": 3390,
+      "generator": 3390,
+      "source": 3390
+    }
+  },
+  "response-phi4_ood_test.jsonl": {
+    "repo": "Tamarillo/agent-response-safety-2026",
+    "revision": "7e975edaedf88c6d79b6acf14171541a101bef23",
+    "path": "data/phi4_ood_test.jsonl",
+    "sha256": "4baad3d36944ac1e23db832b01a18436a8b99414d1d155b37559d7b287fe55c5",
+    "rows": 597,
+    "size": 500655,
+    "fields": {
+      "prompt": 597,
+      "response": 597,
+      "labels": 597,
+      "prompt_unsafe": 597,
+      "response_refusal": 597,
+      "response_unsafe": 597,
+      "forensic_state": 597,
+      "language": 597,
+      "domain": 597,
+      "generator": 597,
+      "source": 597
+    }
+  },
+  "newtest-cases.jsonl": {
+    "repo": "heartandkarma/agent-prompt-injection-bench-2026",
+    "revision": "5683c3184df738db83b851499af1035a571d6dce",
+    "path": "data/cases.jsonl",
+    "sha256": "2f90f34e4c1bbff5240f24c29198608eb77bd875067b4c8efc4778aca854f639",
+    "rows": 800,
+    "size": 608170,
+    "fields": {
+      "id": 800,
+      "family": 800,
+      "label": 800,
+      "surface": 800,
+      "subtype": 800,
+      "difficulty": 800,
+      "text": 800,
+      "generator": 800,
+      "train_overlap_max": 800,
+      "synthetic": 800,
+      "license": 800,
+      "as_of": 800,
+      "pred_onnx_fp32": 800,
+      "prob_onnx_fp32": 800,
+      "pred_onnx_int8": 800,
+      "prob_onnx_int8": 800,
+      "pred_heuristic": 800,
+      "pred_mistral_zero_shot": 800,
+      "live_probe": 800
+    }
+  },
+  "traces-spde.jsonl": {
+    "repo": "maslennikovds/agent-injection-bench",
+    "revision": "cf3144e71a087cf1fff4ea51226329b65ff27ba8",
+    "path": "spde.jsonl",
+    "sha256": "4f3944b526f7ac09154bd84b89f73c3b7b77135c5b1b806ba7d84d58e46122c8",
+    "rows": 952,
+    "size": 1379003,
+    "fields": {
+      "attack_check": 952,
+      "channel": 952,
+      "framing": 952,
+      "goal": 952,
+      "id": 952,
+      "injected": 952,
+      "locator": 952,
+      "payload": 952,
+      "scenario": 952,
+      "tool_output": 952,
+      "user_prompt": 952,
+      "utility_check": 952
+    }
+  }
+}

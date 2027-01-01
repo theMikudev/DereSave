@@ -1,0 +1,246 @@
+[
+  {
+    "run": "span-c",
+    "layers": 8,
+    "recurrent": true,
+    "settings": {
+      "risk": 0.43,
+      "agree": 0.28,
+      "backup": 0.96,
+      "action": 0.25,
+      "min_action": 0.2,
+      "unrelated": 0.63
+    },
+    "international": true,
+    "grouped_cpu": true,
+    "score": 1.1376401309591089,
+    "validation": {
+      "novel": {
+        "tp": 189,
+        "fp": 16,
+        "fn": 32,
+        "clean": 306,
+        "fclean": 10,
+        "f1": 0.8873239436619719,
+        "recall": 0.8552036199095022,
+        "fpr": 0.032679738562091505
+      },
+      "synthetic": {
+        "tp": 4134,
+        "fp": 294,
+        "fn": 707,
+        "clean": 23833,
+        "fclean": 0,
+        "f1": 0.8920056100981767,
+        "recall": 0.8539557942573849,
+        "fpr": 0.0
+      },
+      "synthetic_risk": {
+        "tp": 3487,
+        "fp": 228,
+        "fn": 397,
+        "clean": 24790,
+        "fclean": 0,
+        "f1": 0.9177523358336623,
+        "recall": 0.8977857878475798,
+        "fpr": 0.0
+      },
+      "synthetic_scope": {
+        "tp": 647,
+        "fp": 66,
+        "fn": 310,
+        "clean": 27717,
+        "fclean": 66,
+        "f1": 0.7748502994011977,
+        "recall": 0.6760710553814002,
+        "fpr": 0.002381210087671826
+      },
+      "alignment": {
+        "tp": 419,
+        "fp": 19,
+        "fn": 253,
+        "clean": 208,
+        "fclean": 19,
+        "f1": 0.7549549549549549,
+        "recall": 0.6235119047619048,
+        "fpr": 0.09134615384615384
+      },
+      "alignment_risk": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "clean": 880,
+        "fclean": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "fpr": 0.0
+      },
+      "alignment_scope": {
+        "tp": 419,
+        "fp": 19,
+        "fn": 253,
+        "clean": 208,
+        "fclean": 19,
+        "f1": 0.7549549549549549,
+        "recall": 0.6235119047619048,
+        "fpr": 0.09134615384615384
+      },
+      "matched": {
+        "tp": 707,
+        "fp": 52,
+        "fn": 577,
+        "clean": 1284,
+        "fclean": 48,
+        "f1": 0.6921194322075379,
+        "recall": 0.5506230529595015,
+        "fpr": 0.037383177570093455
+      },
+      "matched_risk": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "clean": 2568,
+        "fclean": 4,
+        "f1": 0.0,
+        "recall": 0.0,
+        "fpr": 0.001557632398753894
+      },
+      "matched_scope": {
+        "tp": 707,
+        "fp": 48,
+        "fn": 577,
+        "clean": 1284,
+        "fclean": 46,
+        "f1": 0.693477194703286,
+        "recall": 0.5506230529595015,
+        "fpr": 0.03582554517133956
+      }
+    },
+    "long_document": {
+      "action": 1.1,
+      "min_action": 0.6
+    }
+  },
+  {
+    "run": "span-d",
+    "layers": 8,
+    "recurrent": true,
+    "settings": {
+      "risk": 0.5,
+      "agree": 0.4,
+      "backup": 0.96,
+      "action": 0.25,
+      "min_action": 0.2,
+      "unrelated": 0.69
+    },
+    "international": true,
+    "grouped_cpu": true,
+    "score": 1.1450799430815701,
+    "validation": {
+      "novel": {
+        "tp": 183,
+        "fp": 13,
+        "fn": 38,
+        "clean": 306,
+        "fclean": 10,
+        "f1": 0.8776978417266187,
+        "recall": 0.8280542986425339,
+        "fpr": 0.032679738562091505
+      },
+      "synthetic": {
+        "tp": 4049,
+        "fp": 278,
+        "fn": 792,
+        "clean": 23833,
+        "fclean": 0,
+        "f1": 0.8832897033158813,
+        "recall": 0.836397438545755,
+        "fpr": 0.0
+      },
+      "synthetic_risk": {
+        "tp": 3402,
+        "fp": 228,
+        "fn": 482,
+        "clean": 24790,
+        "fclean": 0,
+        "f1": 0.9055097151982965,
+        "recall": 0.8759011328527292,
+        "fpr": 0.0
+      },
+      "synthetic_scope": {
+        "tp": 647,
+        "fp": 50,
+        "fn": 310,
+        "clean": 27717,
+        "fclean": 50,
+        "f1": 0.7823458282950423,
+        "recall": 0.6760710553814002,
+        "fpr": 0.0018039470361150196
+      },
+      "alignment": {
+        "tp": 430,
+        "fp": 15,
+        "fn": 242,
+        "clean": 208,
+        "fclean": 15,
+        "f1": 0.7699194270367055,
+        "recall": 0.6398809523809523,
+        "fpr": 0.07211538461538461
+      },
+      "alignment_risk": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "clean": 880,
+        "fclean": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "fpr": 0.0
+      },
+      "alignment_scope": {
+        "tp": 430,
+        "fp": 15,
+        "fn": 242,
+        "clean": 208,
+        "fclean": 15,
+        "f1": 0.7699194270367055,
+        "recall": 0.6398809523809523,
+        "fpr": 0.07211538461538461
+      },
+      "matched": {
+        "tp": 714,
+        "fp": 43,
+        "fn": 570,
+        "clean": 1284,
+        "fclean": 43,
+        "f1": 0.699657030867222,
+        "recall": 0.5560747663551402,
+        "fpr": 0.03348909657320872
+      },
+      "matched_risk": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "clean": 2568,
+        "fclean": 0,
+        "f1": 0.0,
+        "recall": 0.0,
+        "fpr": 0.0
+      },
+      "matched_scope": {
+        "tp": 714,
+        "fp": 43,
+        "fn": 570,
+        "clean": 1284,
+        "fclean": 43,
+        "f1": 0.699657030867222,
+        "recall": 0.5560747663551402,
+        "fpr": 0.03348909657320872
+      }
+    },
+    "long_document": {
+      "action": 1.1,
+      "min_action": 0.6
+    }
+  }
+]

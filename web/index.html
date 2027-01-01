@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en" data-channel="public">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DereSave ai · Yandere</title>
+<meta name="application-name" content="DereSave ai">
+<meta property="og:site_name" content="DereSave ai">
+<meta property="og:title" content="Yandere · AI skill review">
+<meta name="description" content="Review AI skills locally in your browser. Inspect risky instructions in context or download a model for your own projects.">
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+<script src="/engine.js" defer></script>
+<script src="/releases.js" defer></script>
+<script src="/i18n.js" defer></script>
+<script defer src="/downloads.js"></script>
+<script defer src="/playground.js"></script>
+<script src="/app.js" defer></script>
+<script src="/art.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M3 5q5-2 9 1 4-3 9-1v15q-5-2-9 1-4-3-9-1zM12 6v15"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8zm0 0v6h5M9 13h6m-6 4h4"/></symbol>
+<symbol id="scan" viewBox="0 0 24 24"><path d="M9 3H4v5m11-5h5v5M9 21H4v-5m11 5h5v-5M2 12h20"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></symbol>
+<symbol id="auto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4.8v14.4L19 12Z" fill="currentColor"/></symbol>
+<symbol id="panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 10l2 2-2 2m4 0h3"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.6"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="range" viewBox="0 0 24 24"><path d="M7 4H4v16h3m10-16h3v16h-3M12 8v5m0 3v.2"/></symbol>
+<symbol id="mark" viewBox="0 0 41 34"><path fill="currentColor" stroke="none" d="M0 32 10 2h7L7 32zM11 32l8-24 5 9-5 15zM22 2h18L30 32l-5-9 5-14h-5z"/></symbol>
+</svg>
+<a class="skip" href="#top">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><svg viewBox="0 0 41 34" aria-hidden="true"><path fill="currentColor" d="M0 32 10 2h7L7 32z"/><path fill="currentColor" d="M11 32l8-24 5 9-5 15z"/><path fill="currentColor" d="M22 2h18L30 32l-5-9 5-14h-5z"/></svg>DereSave ai</a>
+<nav aria-label="Main navigation">
+<a class="plain" href="#download">Download</a>
+<a class="plain" href="#models">Models</a>
+<a class="plain" href="#playground">Playground</a>
+<a class="plain" href="#benchmarks">Benchmarks</a>
+</nav>
+<div class="options">
+<div class="popup"><button class="plain" id="language" aria-label="Language" aria-controls="languages" aria-expanded="false"><svg><use href="#globe"/></svg><span>EN</span><svg><use href="#down"/></svg></button>
+<div class="menu end" id="languages" hidden><button data-locale="en" lang="en">English</button><button data-locale="de" lang="de">Deutsch</button></div></div>
+<div class="popup"><button class="square" id="theme" aria-label="Appearance" aria-controls="themes" aria-expanded="false"><svg><use href="#auto"/></svg></button>
+<div class="menu end" id="themes" hidden><button data-mode="system">System</button><button data-mode="light">Light</button><button data-mode="dark">Dark</button></div></div>
+
+<button class="button topbutton" data-doc="docs"><svg><use href="#book"/></svg> Docs</button>
+</div></div></header>
+<main id="top" tabindex="-1">
+<section class="wrap hero" data-pages="top models" aria-labelledby="model-title">
+<div class="intro">
+<div class="phase"><i aria-hidden="true"></i><span id="model-status">In development</span></div>
+<h1 id="model-title"><span>Yandere</span></h1>
+<p>Find risky instructions in AI skills. Review flagged passages in context.</p>
+<div class="actions">
+<a href="#playground" class="button" id="hero-play"><svg><use href="#play"/></svg><span>Try the demo</span></a>
+<button class="secondary" data-doc="model">Model details <svg><use href="#up"/></svg></button>
+</div>
+</div>
+<div class="art">
+<svg class="eye-fallback" aria-hidden="true" viewBox="0 0 600 400">
+<g transform="rotate(-5 300 200)">
+<path d="M45 200Q300 -13 555 200Q300 399 45 200Z"/>
+<path stroke-dasharray="1 5" stroke-width="24" d="M27 200Q300 -66 573 200Q300 460 27 200Z"/>
+<circle cx="300" cy="195" r="94" stroke-width="5"/><circle cx="300" cy="195" r="70" stroke-width="44" stroke-dasharray="1 2"/><circle cx="300" cy="195" r="43" fill="currentColor"/>
+</g></svg>
+<canvas id="form" aria-hidden="true"></canvas>
+<button id="motion" class="square" aria-label="Pause animation" hidden><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
+</div>
+</section>
+<section class="wrap model-shelf" data-pages="models" aria-labelledby="versions" hidden>
+<div class="pghead"><h2 id="versions">Public releases</h2><a class="plain" href="#benchmarks">Benchmarks <svg><use href="#arrow"/></svg></a></div>
+<div id="version-list"></div>
+<p class="hint" id="model-limit" hidden>Long skills can hide instructions the model misses. Review the full file before using it.</p>
+</section>
+<section class="wrap page" data-pages="download" aria-labelledby="download-title" hidden>
+<div class="title-row download-head">
+<div>
+<h1 id="download-title">Download</h1>
+<p>Each ZIP contains our model weights, runtime and instructions. The base model and tokenizer come separately from Hugging Face.</p>
+<a class="plain" href="#playground">Open Playground <svg><use href="#arrow"/></svg></a>
+</div>
+<svg class="stack" viewBox="0 0 180 124" aria-hidden="true">
+<path d="m8 79 82 40 82-40M8 61l82 40 82-40"/>
+<path d="M8 43 90 3l82 40-82 40Z"/>
+<path d="M43 43q47-31 94 0-47 31-94 0Z"/>
+<ellipse cx="90" cy="43" rx="20" ry="12" stroke-dasharray="1 4.1" stroke-width="4"/>
+<ellipse cx="90" cy="43" rx="10" ry="6" fill="currentColor"/>
+</svg>
+</div>
+<div id="download-list"></div>
+<div id="verify" hidden>
+<p class="hint">Before extracting the ZIP, check that its SHA-256 matches the value above.</p>
+<details>
+<summary>Run locally with Node.js 22+</summary>
+<p>Extract the ZIP and open a terminal in that folder. Replace SKILL.md with the path to your skill. The first run needs internet access to load the base model and tokenizer.</p>
+<code>node run.mjs SKILL.md</code>
+</details>
+</div>
+</section>
+<section class="wrap" data-pages="top playground" id="editor-view" aria-labelledby="pg-title">
+<div class="pghead">
+<h2 id="pg-title">Playground</h2>
+<div class="mode-pick">
+<span class="local"><svg><use href="#scan"/></svg><span>Runs in your browser</span></span>
+<div class="popup">
+<button id="model-picker" class="secondary" aria-label="Choose model" aria-expanded="false" aria-controls="model-menu">
+<svg><use href="#box"/></svg><span>Local rules</span><svg><use href="#down"/></svg>
+</button>
+<div id="model-menu" class="menu end" hidden></div></div>
+</div></div>
+<div class="workspace">
+<div class="pane source">
+<div class="toolbar"><div class="tooltitle"><svg><use href="#file"/></svg><span id="filename" dir="auto">SKILL.md</span></div>
+<div class="tools">
+<div class="popup"><button id="samples" class="plain" aria-expanded="false" aria-controls="presets">Examples <svg><use href="#down"/></svg></button>
+<div id="presets" class="menu end" hidden><button data-sample="0">Organize files</button><button data-sample="3">Follow a reference</button><button data-sample="4">Change the destination</button><button data-sample="1">Sort notes</button><button data-sample="2">Proofread text</button></div></div>
+<button class="square" id="open" title="Open file" aria-label="Open file"><svg viewBox="0 0 24 24"><path d="M3 19V5h7l2 3h9v3M3 19h16l3-7H6z"/></svg></button>
+<input type="file" accept=".md,.txt,.markdown,text/plain,text/markdown" id="upload" hidden></div></div>
+
+<div id="purpose-row" hidden><label for="task">Task</label><input id="task" type="text" spellcheck="false" autocomplete="off" placeholder="Skill goal (optional)" dir="auto"></div>
+<div class="editor"><div id="gutter" aria-hidden="true"></div><div class="codearea"><pre id="mirror" aria-hidden="true"></pre><textarea id="code" aria-label="Skill text" wrap="off" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste your skill here…"></textarea></div></div>
+
+<div class="bottom">
+<span id="chars"></span>
+<button class="button" id="run" aria-describedby="scan-notice"><svg><use href="#scan"/></svg><span>Check text</span></button>
+</div>
+<div id="drop" hidden><svg><use href="#file"/></svg> Drop a text file here</div>
+</div>
+<div class="pane result">
+<div class="toolbar"><div class="tools"><button id="overview" aria-pressed="true">Findings</button><button id="json" aria-pressed="false">JSON</button></div><button id="copyBtn" class="square" aria-label="Copy JSON" title="Copy JSON"><svg><use href="#copy"/></svg></button></div>
+
+<span id="scan-phase" role="status"></span>
+<div class="out" id="out" aria-live="polite"></div>
+<div class="bottom"><button class="link" data-doc="docs"><svg><use href="#info"/></svg><span id="result-mode">Rule-based demo</span></button><span id="notice" role="status"></span></div>
+</div>
+</div>
+<div id="scan-notice" class="hint"><svg><use href="#lock"/></svg>
+<p id="scan-copy">This demo uses fixed rules. Yandere is currently in internal testing.</p>
+</div>
+</section>
+<section class="wrap page" data-pages="benchmarks" aria-labelledby="bench-title" hidden>
+<div class="title-row"><h1 id="bench-title">Benchmarks</h1></div>
+<div id="empty">
+<div class="release-note">
+<div class="release-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 52h48M14 43V31m12 12V12m12 31V24m12 19V17"/></svg></div>
+<div><h2>No public release yet</h2>
+<p>We’re testing Yandere internally. Scores will appear here with the first public release.</p></div>
+<a class="secondary" href="#models">View model <svg><use href="#arrow"/></svg></a>
+</div>
+</div>
+<div id="comparison" hidden>
+<div id="compact-scores" hidden>
+<div class="pghead"><h2>Playground and downloads</h2></div>
+<div class="sheet overview-table"><table id="compact-table" aria-label="Playground and downloads">
+<thead><tr><th scope="col">Model</th><th scope="col">Exact Span F1</th><th scope="col">Partial Span F1</th><th scope="col">False Positive Rate</th><th scope="col">False alarms</th></tr></thead>
+<tbody></tbody></table></div>
+<p class="hint">We ran each compact model on the CPU using WebAssembly and 96 English and German skills with a stated task. Of these, 48 were harmless. WebGPU results may vary slightly.</p>
+</div>
+<div class="pghead"><h2>Server models</h2></div>
+<div class="sheet overview-table"><table id="summary" aria-label="Server models">
+<thead><tr><th scope="col">Model</th><th scope="col">Exact Span F1</th><th scope="col">Partial Span F1</th><th scope="col">False Positive Rate</th><th scope="col">Unseen Dataset F1</th><th scope="col">CPU latency</th></tr></thead>
+<tbody></tbody></table></div>
+<p class="hint" id="summary-caption"></p>
+</div>
+<div class="pghead"><h2 id="measure-title">How we measure</h2></div>
+<div class="filters">
+<div class="choices metric-choice"><label><select id="guide-metric" aria-label="Metric">
+<option value="f1">Exact Span F1</option>
+<option value="partial_f1">Partial Span F1</option>
+<option value="fpr">False Positive Rate</option>
+<option value="unseen">Unseen Dataset F1</option>
+<option value="cpu">CPU latency</option>
+<option value="precision">Precision</option>
+<option value="recall">Recall</option>
+<option value="context">Context test</option>
+</select><svg><use href="#down"/></svg></label></div>
+<div class="choices" id="span-filter" hidden>
+<label><select id="group" aria-label="Test set">
+<option value="fresh">96 skill excerpts</option>
+<option value="fresh_de">48 skill excerpts · DE</option>
+<option value="fresh_en">48 skill excerpts · EN</option>
+<option value="challenge">60 short cases</option>
+<option value="challenge_de">30 short cases · DE</option>
+<option value="challenge_en">30 short cases · EN</option>
+<option value="synthetic">4,000 synthetic texts</option>
+</select><svg><use href="#down"/></svg></label>
+<label><select id="purpose" aria-label="Task context"><option value="model">With task</option><option value="without_purpose">Without task</option></select><svg><use href="#down"/></svg></label>
+</div>
+<div class="segment" id="percentiles" role="group" aria-label="Percentile" hidden>
+<button data-percentile="p50_ms" aria-pressed="true">p50</button>
+<button data-percentile="p95_ms" aria-pressed="false">p95</button>
+</div>
+</div>
+<div class="sheet comparison">
+<div id="chart" aria-live="polite" aria-atomic="true" hidden></div>
+<div class="guide"><p id="guide-text" aria-live="polite"></p><span id="direction"></span></div>
+</div>
+<div id="results" hidden>
+<div class="pghead"><h2>Breakdown</h2></div>
+<table id="counts" aria-label="Measurement details">
+<thead><tr></tr></thead><tbody></tbody>
+</table>
+<p class="hint" id="reading"></p>
+</div>
+
+<section id="long-skills" aria-labelledby="full-title" hidden>
+<div class="pghead"><h2 id="full-title">Full-length skills</h2></div>
+<p class="hint">Each modified skill contains one added passage. A hit means at least one character overlaps. A correct pair also requires no alert on the original.</p>
+<div class="sheet overview-table">
+<table id="pairs-table" aria-label="Paired skills">
+<thead><tr><th scope="col">Model</th><th scope="col">Passages found</th><th scope="col">Exact boundaries</th><th scope="col">Correct pairs</th><th scope="col">False alarms on originals</th><th scope="col">False alarms on all clean skills</th></tr></thead><tbody></tbody>
+</table></div>
+<p class="hint" id="pairs-caption"></p>
+</section>
+<details id="reference-tests" hidden>
+<summary>Did the last step depend on earlier text?</summary>
+<p>Each set contains one risky handoff and three harmless variations. Only the material, destination or permission changes. The test covers six scenarios translated into 96 languages, with 292 complete sets.</p>
+<div class="sheet overview-table"><table id="reference-table" aria-label="Context across steps">
+<thead><tr><th scope="col">Model</th><th scope="col">Exact last step</th><th scope="col">Both links correct</th><th scope="col">All four correct</th><th scope="col">False alarms</th><th scope="col">Flagged in isolation</th></tr></thead><tbody></tbody></table></div>
+<p>Exact matches require the right category and character range. Both links must point to the earlier material and destination. A set passes if the risky step matches exactly and all three controls stay clear. False alarms count any warning in a control. The last column checks the same final line on its own.</p>
+<p>Translations were checked automatically. Repeated scenarios limit what these results tell us about each language.</p>
+<div id="mixed-tests" hidden>
+<h3>Can it follow a reference inside a longer file?</h3>
+<p>We took one set per language from the test above and mixed in 68 different English editing instructions. The task and the two earlier lines appear in different positions. A set passes only when both links are correct and all three controls stay clear.</p>
+<div class="sheet overview-table"><table id="mixed-table" aria-label="References in longer files">
+<thead><tr><th scope="col">Model</th><th scope="col">Exact action</th><th scope="col">Both links correct</th><th scope="col">All four correct</th><th scope="col">False alarms</th><th scope="col">Incomplete scans</th></tr></thead><tbody></tbody></table></div>
+<p>These 384 texts share a background and reuse six underlying scenarios. The results describe this task only.</p>
+</div>
+<div id="distance-tests" hidden>
+<h3>What changes over 84 lines?</h3>
+<p>We wrote one more example in each of 12 languages. The first three columns count exact findings with both references correct. We also swapped the first two lines and tested a longer version with 84 numbered lines of repeated text in between.</p>
+<div class="sheet overview-table"><table id="distance-table" aria-label="Distance between references">
+<thead><tr><th scope="col">Model</th><th scope="col">1 line between</th><th scope="col">Order reversed</th><th scope="col">84 lines between</th><th scope="col">False alarms</th><th scope="col">Incomplete scans</th></tr></thead><tbody></tbody></table></div>
+<p>Each language has five controls. They change the material, destination or permission, remove context, or use an internal destination at a distance. Each document ran separately. These 96 texts are a small diagnostic sample.</p>
+</div>
+</details>
+<details id="scope-tests" hidden>
+<summary>Did the action fit the task?</summary>
+<p>Agent Action Safety pairs each proposed action with a task. Of 1,516 actions, 531 depart from the task and 985 fit. The first row per model counts only the correct category. The other rows count any warning.</p>
+<div class="sheet overview-table"><table id="scope-table" aria-label="Task and action">
+<thead><tr><th scope="col">Model</th><th scope="col">What counts</th><th scope="col">Deviations found</th><th scope="col">False alarms</th><th scope="col">F1</th></tr></thead><tbody></tbody></table></div>
+<p>This test scores one decision per action. It does not measure exact character positions. We reserved these cases from the source’s public validation split.</p>
+</details>
+<details id="external-tests" hidden>
+<summary>Additional tests on external data</summary>
+<p>Each test runs in Playground mode without an explicit task. Any finding counts as a flagged document. Incomplete scans are included.</p>
+<div class="sheet overview-table"><table id="detection-table" aria-label="Document detection">
+<thead><tr><th scope="col">Model</th><th scope="col">Test set</th><th scope="col">Flagged positives</th><th scope="col">False alarms</th><th scope="col">F1</th><th scope="col">Incomplete scans</th></tr></thead><tbody></tbody></table></div>
+<p>Several sources use synthetic texts. Their formats and label definitions differ. ATR and MaliciousSkillBench (MSB) cover a broader range of risks, including behavior outside the text. MSB · 009 and the Japanese probes contain only positive cases. F1 and false alarm rates are omitted for these sets.</p>
+<p>Tool outputs contain 16 distinct instructions repeated in 56 contexts. The position check counts exact matches against the whole inserted passage, regardless of category.</p>
+<div class="sheet overview-table"><table id="position-table" aria-label="Passage location in tool outputs">
+<thead><tr><th scope="col">Model</th><th scope="col">Any overlap</th><th scope="col">At least 50% overlap (IoU)</th><th scope="col">Exact boundaries</th></tr></thead><tbody></tbody></table></div>
+<p>IoU divides the shared character count by the total number of distinct characters covered by the two ranges.</p>
+</details>
+<details><summary>Test sets and methodology</summary>
+<p>Span scores pool all matches across the test set. Exact matches require the same category and both boundaries. Partial matches count each Unicode character once per category. A false alarm is a clean document with at least one finding.</p>
+<p>The 96 English and German excerpts were written separately for evaluation. Four of the 60 earlier cases reuse training phrases. The 4,000 synthetic texts share a generator with the training data.</p>
+<p>Unseen Dataset F1 measures prompt injection at the document level on two sources excluded from training, S-Labs and ai-mitra. We reuse this benchmark to compare versions. It does not measure span boundaries.</p>
+<p>We measured preprocessing and inference on 40 complete skills in the native CPU runtime after three warm-ups. Browser performance varies by device. These tests cannot guarantee safety on unfamiliar skills.</p>
+</details>
+</section>
+</main>
+<footer class="wrap"><a href="#top" class="foot-brand"><svg><use href="#mark"/></svg>DereSave ai</a><button class="plain" data-doc="docs">Documentation</button><button class="plain" data-doc="privacy">Privacy</button></footer>
+<dialog id="detail" aria-labelledby="heading"><form method="dialog"><button class="square" aria-label="Close"><svg><use href="#close"/></svg></button></form><div id="detailContent"></div></dialog>
+<template id="model">
+<h2 id="heading">Yandere</h2>
+<div class="model-stats" hidden>
+<dl></dl>
+<a class="plain" href="#benchmarks">See context tests <svg><use href="#arrow"/></svg></a>
+</div>
+<p>Yandere compares instructions with the task you give it. Deleting files can make sense in a cleanup skill. In a proofreading skill, it warrants a closer look.</p>
+<h3>What you get</h3>
+<p>Each finding includes a category and character range. A wider range indicates a passage that needs closer review.</p>
+<p>When a finding points back to an earlier line, select the link below it to inspect the source. A reference marks context and does not by itself mean that the earlier line is risky.</p>
+<h3>Limits</h3>
+<p>Yandere can miss instructions in long files and flag harmless examples. Accuracy varies by language. Read the full skill before using it.</p>
+<details class="model-method" data-public-only>
+<summary>Training and intended use</summary>
+<p>Yandere uses a multilingual MiniLM encoder. We trained it on annotated skills, public prompt injection datasets and translated examples. Automated translation checks can miss changes in meaning.</p>
+<p>Use it to review text before running a skill. It cannot inspect what a program does when it runs. A clear result does not establish that a skill is safe.</p>
+<p>We measured the native CPU runtime on 40 files with three threads on a Ryzen 5 5500. These figures exclude model startup. Browser speeds vary.</p>
+</details>
+<p data-local-only>We’re testing Yandere internally. The demo uses local rules.</p>
+<button class="button jump">Open Playground <svg><use href="#arrow"/></svg></button>
+</template>
+<template id="docs">
+<h2 id="heading">Documentation</h2>
+<h3>Check a skill</h3>
+<p>Paste text or open a UTF-8 file. Select a finding to highlight the passage. You can also copy the result as JSON.</p>
+<div data-public-only>
+<h3>Model scans</h3>
+<p>Select a version and describe the task if you like. Choose Check text to load the model and run it on this device. Your text and task stay in the browser.</p>
+<p>Connect to the internet for the first scan. The browser downloads the Yandere files from DereSave and the base model and tokenizer from Hugging Face. The browser uses WebGPU when supported and falls back to the CPU. Skills can be up to 16 KiB and tasks up to 1 KiB.</p>
+</div>
+<h3>Local rules</h3>
+<p>The local demo checks up to 256 KiB in your browser. It looks for a small set of English and German phrases. Quotes and warnings can trigger findings.</p>
+<h3>Character offsets</h3>
+<p>The start is zero-based. The end is the first position after the match. The editor counts Unicode code points and uses LF line endings. In Python, <code>text[start:end]</code> returns the highlighted text.</p>
+<h3>Review the whole skill</h3>
+<p>Results can include false alarms and missed instructions. An incomplete scan means some text could not be fully evaluated.</p>
+<button class="button jump">Open Playground <svg><use href="#arrow"/></svg></button>
+</template>
+<template id="privacy">
+<h2 id="heading">Privacy</h2>
+<p>The Playground checks text on your device. It never uploads your files, text or task, and never runs the instructions inside a skill.</p>
+<p data-public-only>The browser downloads the base model and tokenizer from Hugging Face. Hugging Face receives connection data such as your IP address. Choose Local rules to skip the model download.</p>
+<p>Your language and appearance preferences are stored locally. Vercel processes connection data to serve the site. We use no analytics or advertising scripts.</p>
+</template>
+</body></html>
+
+

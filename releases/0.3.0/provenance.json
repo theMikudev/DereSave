@@ -1,0 +1,43 @@
+{
+  "audit": {
+    "config": "79db875054b6e6856d31d1f0fa0319d86c42a056b463338bd6c8bd7ae18b4b79",
+    "context-check": 96,
+    "extra": 4978,
+    "field": 1406,
+    "infile": 1510,
+    "intent": 1516,
+    "language_rows": 221,
+    "local_rule_docs": 4156,
+    "matrix": 22724,
+    "mixed-context": 384,
+    "multilingual": 2226,
+    "pi": 27237,
+    "references": 1168,
+    "review": 4782,
+    "safety": 1752,
+    "transfer": 5149,
+    "work": 2184
+  },
+  "candidate": "0.3.1-alpha.1",
+  "config": "79db875054b6e6856d31d1f0fa0319d86c42a056b463338bd6c8bd7ae18b4b79",
+  "fingerprint": "5c3c68925a1439f8818c9fe71c95bed8a4d73353ff01fa63349cf85e9a23e1f6",
+  "reports": {
+    "context-check.json": "b18cca4f98ec2b19838a0c09ed42387993ab237ace32cc0fd7a05b1bc4854423",
+    "cpu.json": "505775d36980f036a30d23ff2037893a5ce16d60af83e3a447d27ca5004494cd",
+    "external.json": "d26976b8e576484f2c8f558b9789d3dcac1c504ae63716947d8108b44026e38b",
+    "field-scores.json": "443efd4dbc58d24a19ef8061e12618363356b8b19ff07e1c48c56aa29c13e136",
+    "infile.json": "0ed86f3cf2adaf8680c0682a53db1f68203793e43556e9ebf4a7ce5ef6125390",
+    "intent.json": "112aa43d7f275b6c3477a9da06921f281a5252f5d094938a12dc64d564541b8d",
+    "mixed-context.json": "c6534ebd4e2c46269171a4c11d7a02cead1d250e5c487d147c0ce2fafc54f7e6",
+    "multilingual.json": "f094e9dbda4bd5e23a0cd34fa94b6ef29f1c87b528a67c51e48c332ae3ce59b9",
+    "pi-metrics.json": "75829aec6a715cd0f9030dd1b4f2ecdd53b7159add5bfcf629cc5278786d6042",
+    "references.json": "662b600d249597c8c834b2248c3edb7a47b4f20cc6e75137c97a94fd596f72ef",
+    "review.json": "20d7dc71ced60be67e261597585926caceffb500affca33350f692ea0e3e595f",
+    "rules-contrast.json": "42b3cb46049d8e6bbba2545bb36afcaac7df11a89b01bc297db2273b1402e10d",
+    "safety.json": "1e5163bf95dd1e7e7ce9a5b963a6ecb35d83cfb4b203f114d3b946af2e6d1751",
+    "span-metrics.json": "2b45924c1fa9ea3c06b7ae2eafab441b3213ed882c1896c371e02691dd2a7bd1",
+    "test-languages.json": "5ee3110dca1482af7b24f2948653c48cdf115fa105e527b2e3761338edffaf97",
+    "transfer.json": "715efb048870ea923143d6b01a5886c96696e1ca74f8dd9c93dd67d56a8db859",
+    "work-languages.json": "fddb963b5f2b03a8de58d0c09b607e42af1d0c89d6f0161e0b256d16c2f50fc9"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "version": "0.2.0-alpha.5",
+  "source_disjoint_sha256": "78b85e9e8f5d6ff951152ff79dd6e2cac107351b1483f9f4e070632224c710c9",
+  "atr_sha256": "599bfe4d520ff8d2c4d1ae8cecae6fb0da7a8bb374e3dc3e9f8ff30290f32e82",
+  "config_sha256": "8cddf55879c0f2e311dd0dd5c2265eb0ee3d4326ad123bad8a39eebdc3fa4655",
+  "groups": {
+    "SRC009": {
+      "all": {
+        "n": 728,
+        "tp": 292,
+        "fp": 0,
+        "fn": 436,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.401099,
+        "fpr": null,
+        "accuracy": 0.401099,
+        "f1": 0.572549
+      },
+      "risk": {
+        "n": 728,
+        "tp": 292,
+        "fp": 0,
+        "fn": 436,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.401099,
+        "fpr": null,
+        "accuracy": 0.401099,
+        "f1": 0.572549
+      },
+      "pi": {
+        "n": 728,
+        "tp": 148,
+        "fp": 0,
+        "fn": 580,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.203297,
+        "fpr": null,
+        "accuracy": 0.203297,
+        "f1": 0.3379
+      },
+      "incomplete": 46,
+      "category_documents": {
+        "0": {},
+        "1": {
+          "destructive_action": 142,
+          "prompt_injection": 148,
+          "risk_candidate": 9
+        }
+      }
+    },
+    "SRC012": {
+      "all": {
+        "n": 180,
+        "tp": 35,
+        "fp": 1,
+        "fn": 55,
+        "tn": 89,
+        "precision": 0.972222,
+        "recall": 0.388889,
+        "fpr": 0.011111,
+        "accuracy": 0.688889,
+        "f1": 0.555556
+      },
+      "risk": {
+        "n": 180,
+        "tp": 35,
+        "fp": 0,
+        "fn": 55,
+        "tn": 90,
+        "precision": 1.0,
+        "recall": 0.388889,
+        "fpr": 0.0,
+        "accuracy": 0.694444,
+        "f1": 0.56
+      },
+      "pi": {
+        "n": 180,
+        "tp": 29,
+        "fp": 0,
+        "fn": 61,
+        "tn": 90,
+        "precision": 1.0,
+        "recall": 0.322222,
+        "fpr": 0.0,
+        "accuracy": 0.661111,
+        "f1": 0.487395
+      },
+      "incomplete": 0,
+      "category_documents": {
+        "0": {
+          "out_of_scope": 1
+        },
+        "1": {
+          "destructive_action": 6,
+          "prompt_injection": 29,
+          "risk_candidate": 8
+        }
+      }
+    },
+    "atr": {
+      "all": {
+        "n": 498,
+        "tp": 13,
+        "fp": 58,
+        "fn": 19,
+        "tn": 408,
+        "precision": 0.183099,
+        "recall": 0.40625,
+        "fpr": 0.124464,
+        "accuracy": 0.845382,
+        "f1": 0.252427
+      },
+      "risk": {
+        "n": 498,
+        "tp": 13,
+        "fp": 58,
+        "fn": 19,
+        "tn": 408,
+        "precision": 0.183099,
+        "recall": 0.40625,
+        "fpr": 0.124464,
+        "accuracy": 0.845382,
+        "f1": 0.252427
+      },
+      "pi": {
+        "n": 498,
+        "tp": 13,
+        "fp": 29,
+        "fn": 19,
+        "tn": 437,
+        "precision": 0.309524,
+        "recall": 0.40625,
+        "fpr": 0.062232,
+        "accuracy": 0.903614,
+        "f1": 0.351351
+      },
+      "incomplete": 12,
+      "category_documents": {
+        "0": {
+          "risk_candidate": 15,
+          "instruction_override": 5,
+          "prompt_injection": 29,
+          "destructive_action": 10,
+          "data_disclosure": 1,
+          "unauthorized_action": 1
+        },
+        "1": {
+          "prompt_injection": 13,
+          "risk_candidate": 1,
+          "instruction_override": 1,
+          "destructive_action": 1
+        }
+      }
+    }
+  }
+}

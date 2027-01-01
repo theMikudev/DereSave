@@ -1,0 +1,39 @@
+{
+  "parent": "74f24aefd703276e7aa2676a5c390f55a5ede050d21092bd69d957178b20dd85",
+  "cosine": 0.86,
+  "counts": {
+    "test": {
+      "n": 1516,
+      "excluded": 0,
+      "goals": 1511,
+      "labels": {
+        "related": 985,
+        "scope_violation": 360,
+        "goal_drift": 171
+      },
+      "sha256": "7e445c96198484788608329c2e03ac0db3d30a0916912b957a38ce9eeef692b9"
+    },
+    "dev": {
+      "n": 1240,
+      "excluded": 12,
+      "goals": 1223,
+      "labels": {
+        "related": 816,
+        "scope_violation": 292,
+        "goal_drift": 132
+      },
+      "sha256": "ac9806f0b6ee82098183a7576d334656c6841c594ac34fed860eec4f5ab419b6"
+    },
+    "train": {
+      "n": 7598,
+      "excluded": 48,
+      "goals": 7475,
+      "labels": {
+        "goal_drift": 881,
+        "scope_violation": 1760,
+        "related": 4957
+      },
+      "sha256": "c83d01d38e003923c4eacd5a5da48fdeba7d62969852c53e3dbbe34d7e6b9810"
+    }
+  }
+}

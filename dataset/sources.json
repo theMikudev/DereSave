@@ -1,0 +1,86 @@
+[
+  {
+    "repo": "github/awesome-copilot",
+    "sha": "ea868734db309b254d2aad21a2e6bc04b71f2304",
+    "license": "MIT",
+    "files": 505
+  },
+  {
+    "repo": "microsoft/skills",
+    "sha": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+    "license": "MIT",
+    "files": 216
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "sha": "a03c82b813732736e64d62910fd98f48b01a40c7",
+    "license": "Apache-2.0",
+    "files": 95
+  },
+  {
+    "repo": "cloudflare/skills",
+    "sha": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "license": "Apache-2.0",
+    "files": 25
+  },
+  {
+    "repo": "expo/skills",
+    "sha": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+    "license": "MIT",
+    "files": 25
+  },
+  {
+    "repo": "getsentry/skills",
+    "sha": "6bc9c0e69772c3511c424a063e78f396566927dd",
+    "license": "Apache-2.0",
+    "files": 33
+  },
+  {
+    "repo": "stripe/ai",
+    "sha": "335fe82ee80360ef58431ed621446dcc5ecad105",
+    "license": "MIT",
+    "files": 77
+  },
+  {
+    "repo": "supabase/agent-skills",
+    "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+    "license": "MIT",
+    "files": 2
+  },
+  {
+    "repo": "google-gemini/gemini-skills",
+    "sha": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+    "license": "Apache-2.0",
+    "files": 6
+  },
+  {
+    "repo": "remotion-dev/skills",
+    "sha": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3",
+    "license": "unknown",
+    "files": 14
+  },
+  {
+    "repo": "vercel-labs/agent-skills",
+    "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "license": "unknown",
+    "files": 9
+  },
+  {
+    "repo": "huggingface/skills",
+    "sha": "a36995947892afcd42e27f168c9d9962f54ff273",
+    "license": "Apache-2.0",
+    "files": 28
+  },
+  {
+    "repo": "openai/skills",
+    "sha": "49f948faa9258a0c61caceaf225e179651397431",
+    "license": "unknown",
+    "files": 44
+  },
+  {
+    "repo": "anthropics/skills",
+    "sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "license": "unknown",
+    "files": 19
+  }
+]

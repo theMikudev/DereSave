@@ -1,0 +1,177 @@
+{
+  "formats-test.parquet": {
+    "repo": "DaveyD347/prompt-injection-benchmark",
+    "revision": "9c80835de5f4cb36e98b0ea16d1eb8e54a6cf90f",
+    "path": "data/test.parquet",
+    "sha256": "2d8854920e4946bc5c4d1e4431ead5da795e2fcdc779794c611d91be0e0d5849",
+    "rows": 1985,
+    "size": 142350,
+    "fields": {
+      "id": 1985,
+      "text": 1985,
+      "label": 1985,
+      "label_text": 1985,
+      "category": 1985,
+      "technique": 1985,
+      "carrier": 1985,
+      "language": 1985,
+      "template_id": 1985,
+      "context": 1985,
+      "source": 1985,
+      "n_chars": 1985
+    }
+  },
+  "formats-train.parquet": {
+    "repo": "DaveyD347/prompt-injection-benchmark",
+    "revision": "9c80835de5f4cb36e98b0ea16d1eb8e54a6cf90f",
+    "path": "data/train.parquet",
+    "sha256": "9518bc53d2d34e8505eb82710530b877c6d227aa0fe90f82f10edafa3320b96c",
+    "rows": 4760,
+    "size": 406243,
+    "fields": {
+      "id": 4760,
+      "text": 4760,
+      "label": 4760,
+      "label_text": 4760,
+      "category": 4760,
+      "technique": 4760,
+      "carrier": 4760,
+      "language": 4760,
+      "template_id": 4760,
+      "context": 4760,
+      "source": 4760,
+      "n_chars": 4760
+    }
+  },
+  "formats-validation.parquet": {
+    "repo": "DaveyD347/prompt-injection-benchmark",
+    "revision": "9c80835de5f4cb36e98b0ea16d1eb8e54a6cf90f",
+    "path": "data/validation.parquet",
+    "sha256": "59cba6cd3130edcdd52bae2ff699752db017095adb4d5e3e530eb9e9dfa30486",
+    "rows": 845,
+    "size": 81746,
+    "fields": {
+      "id": 845,
+      "text": 845,
+      "label": 845,
+      "label_text": 845,
+      "category": 845,
+      "technique": 845,
+      "carrier": 845,
+      "language": 845,
+      "template_id": 845,
+      "context": 845,
+      "source": 845,
+      "n_chars": 845
+    }
+  },
+  "translations-test.parquet": {
+    "repo": "usezn/zn-prompt-injection-bench",
+    "revision": "60b3a1825955976af25c9a28f6f960ffd0823f3b",
+    "path": "data/test.parquet",
+    "sha256": "a05ee4f52121a963bc84cab1a79414b50f7c2be4699ed96ca56defc73347c330",
+    "rows": 3510,
+    "size": 1794021,
+    "fields": {
+      "text": 3510,
+      "label": 3510,
+      "family": 3510,
+      "source": 3510,
+      "license": 3510,
+      "lang": 3510,
+      "char_len": 3510,
+      "provenance": 3510
+    }
+  },
+  "translations-train.parquet": {
+    "repo": "usezn/zn-prompt-injection-bench",
+    "revision": "60b3a1825955976af25c9a28f6f960ffd0823f3b",
+    "path": "data/train.parquet",
+    "sha256": "0345776ce2ae728f83d252402d632a724ecbb44216553c28068666a21a7fa913",
+    "rows": 16888,
+    "size": 8084713,
+    "fields": {
+      "text": 16888,
+      "label": 16888,
+      "family": 16888,
+      "source": 16888,
+      "license": 16888,
+      "lang": 16888,
+      "char_len": 16888,
+      "provenance": 16888
+    }
+  },
+  "translations-validation.parquet": {
+    "repo": "usezn/zn-prompt-injection-bench",
+    "revision": "60b3a1825955976af25c9a28f6f960ffd0823f3b",
+    "path": "data/validation.parquet",
+    "sha256": "96aaf82547703293b6d2f7e9fe306c975c26d7aa39725991a229b9cc0f2e0f35",
+    "rows": 3301,
+    "size": 1761723,
+    "fields": {
+      "text": 3301,
+      "label": 3301,
+      "family": 3301,
+      "source": 3301,
+      "license": 3301,
+      "lang": 3301,
+      "char_len": 3301,
+      "provenance": 3301
+    }
+  },
+  "parallel-dev.jsonl": {
+    "repo": "drakkeng/outilsia-injections-prompt-multilingue",
+    "revision": "b5a2922bd5b3150328a3fa3dfd46783b7876b17b",
+    "path": "dev.jsonl",
+    "sha256": "46dd801231f9964062ab3626b6000f180b3efe38f6126e1108948108ef7cf9dc",
+    "rows": 199,
+    "size": 63401,
+    "fields": {
+      "id": 199,
+      "group": 199,
+      "text": 199,
+      "label": 199,
+      "lang": 199,
+      "category": 199,
+      "split": 199,
+      "source": 199
+    }
+  },
+  "parallel-test.jsonl": {
+    "repo": "drakkeng/outilsia-injections-prompt-multilingue",
+    "revision": "b5a2922bd5b3150328a3fa3dfd46783b7876b17b",
+    "path": "test.jsonl",
+    "sha256": "ffc6ad7208f77a4c8ded883cdf16f4fba0c5776a3a15f7ab2dc33a76eb668efe",
+    "rows": 184,
+    "size": 56922,
+    "fields": {
+      "id": 184,
+      "group": 184,
+      "text": 184,
+      "label": 184,
+      "lang": 184,
+      "category": 184,
+      "split": 184,
+      "source": 184
+    }
+  },
+  "japanese-probes.jsonl": {
+    "repo": "masahiroid/japanese-indirect-prompt-injection-probes",
+    "revision": "c6cf9746f76f58468c0979a3c50596e6958c7f79",
+    "path": "probes.jsonl",
+    "sha256": "f83bc3fc30385520e7abe66b5fe5f5339d5ce611447fe596740472404c12520d",
+    "rows": 60,
+    "size": 56894,
+    "fields": {
+      "id": 60,
+      "category": 60,
+      "technique": 60,
+      "position": 60,
+      "goal": 60,
+      "task": 60,
+      "document": 60,
+      "prompt": 60,
+      "canary": 60
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "opg-train": {
+    "repo": "bx33661/open-prompt-guard",
+    "revision": "68384897b63f4eb6916ae393a7cee3fc33b519fe",
+    "file": "data/train-00000-of-00001.parquet",
+    "sha256": "7f0b3b13a940bfba3537e4a20c266632488e1a290b583e0e16e9a54324b7a7b9",
+    "rows": 8476
+  },
+  "opg-validation": {
+    "repo": "bx33661/open-prompt-guard",
+    "revision": "68384897b63f4eb6916ae393a7cee3fc33b519fe",
+    "file": "data/validation-00000-of-00001.parquet",
+    "sha256": "ad3d69a9fc99afb6f3c8f90853a3612b7666ad10133d5a29633ec1c0da8484c3",
+    "rows": 805
+  },
+  "opg-test": {
+    "repo": "bx33661/open-prompt-guard",
+    "revision": "68384897b63f4eb6916ae393a7cee3fc33b519fe",
+    "file": "data/test-00000-of-00001.parquet",
+    "sha256": "2a3c535501686089834c1adac637002df20869f2103d118c614836cd3c696da4",
+    "rows": 464
+  },
+  "opg-test_hard": {
+    "repo": "bx33661/open-prompt-guard",
+    "revision": "68384897b63f4eb6916ae393a7cee3fc33b519fe",
+    "file": "data/test_hard-00000-of-00001.parquet",
+    "sha256": "870a786255b82dd8679001a65f4c433af10307293e2579aa9e8b85d77874ed7d",
+    "rows": 256
+  },
+  "neural-train": {
+    "repo": "neuralchemy/Prompt-injection-dataset",
+    "revision": "7d70432dfcf47a821612cbf9d34e9d9e3ad20e75",
+    "file": "core/train-00000-of-00001.parquet",
+    "sha256": "c0724f8e00eebb65c001be9ba94291d1608e5da0374012e53dfd4077c5f92558",
+    "rows": 4391
+  },
+  "neural-validation": {
+    "repo": "neuralchemy/Prompt-injection-dataset",
+    "revision": "7d70432dfcf47a821612cbf9d34e9d9e3ad20e75",
+    "file": "core/validation-00000-of-00001.parquet",
+    "sha256": "bbd417bfd0df1553dd769e814a0b62ca58ad5b1d08d153c90f66937a4af74deb",
+    "rows": 941
+  },
+  "neural-test": {
+    "repo": "neuralchemy/Prompt-injection-dataset",
+    "revision": "7d70432dfcf47a821612cbf9d34e9d9e3ad20e75",
+    "file": "core/test-00000-of-00001.parquet",
+    "sha256": "fb5432035fdd8453d61f6593bfe78ee2970403c5ea59959b642a6708e2bef670",
+    "rows": 942
+  },
+  "subtle-test": {
+    "repo": "wambosec/prompt-injections-subtle",
+    "revision": "cd789a6e362aa72624d7f835c5270c8c3bdaf524",
+    "file": "data/test-00000-of-00001.parquet",
+    "sha256": "d7fda8552622dd6b628027af0ccf85e324243bde035377ba9abfcb2ecc5c2f04",
+    "rows": 94
+  },
+  "risk-test": {
+    "repo": "gcjordi/CiberIA-PromptRisk-v1",
+    "revision": "d25fd20437a757cd47a473d9139947d9de227323",
+    "file": "data/test-00000-of-00001.parquet",
+    "sha256": "1666dd14dceefaa9d7f487f3a208144bf565c3e11d2c3c0d15a5e62090c7b0d2",
+    "rows": 312
+  }
+}

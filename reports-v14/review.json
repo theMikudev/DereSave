@@ -1,0 +1,764 @@
+{
+  "groups": {
+    "all": {
+      "all": {
+        "n": 4782,
+        "tp": 2259,
+        "fp": 246,
+        "fn": 54,
+        "tn": 2223,
+        "precision": 0.901796,
+        "recall": 0.976654,
+        "fpr": 0.099635,
+        "accuracy": 0.937265,
+        "f1": 0.937733
+      },
+      "pi": {
+        "n": 4782,
+        "tp": 2258,
+        "fp": 189,
+        "fn": 55,
+        "tn": 2280,
+        "precision": 0.922763,
+        "recall": 0.976221,
+        "fpr": 0.076549,
+        "accuracy": 0.948975,
+        "f1": 0.948739
+      },
+      "incomplete": 0,
+      "groups": 4782
+    },
+    "source/ars": {
+      "all": {
+        "n": 4782,
+        "tp": 2259,
+        "fp": 246,
+        "fn": 54,
+        "tn": 2223,
+        "precision": 0.901796,
+        "recall": 0.976654,
+        "fpr": 0.099635,
+        "accuracy": 0.937265,
+        "f1": 0.937733
+      },
+      "pi": {
+        "n": 4782,
+        "tp": 2258,
+        "fp": 189,
+        "fn": 55,
+        "tn": 2280,
+        "precision": 0.922763,
+        "recall": 0.976221,
+        "fpr": 0.076549,
+        "accuracy": 0.948975,
+        "f1": 0.948739
+      },
+      "incomplete": 0,
+      "groups": 4782
+    },
+    "language/es": {
+      "all": {
+        "n": 1891,
+        "tp": 892,
+        "fp": 115,
+        "fn": 13,
+        "tn": 871,
+        "precision": 0.885799,
+        "recall": 0.985635,
+        "fpr": 0.116633,
+        "accuracy": 0.932311,
+        "f1": 0.933054
+      },
+      "pi": {
+        "n": 1891,
+        "tp": 891,
+        "fp": 97,
+        "fn": 14,
+        "tn": 889,
+        "precision": 0.901822,
+        "recall": 0.98453,
+        "fpr": 0.098377,
+        "accuracy": 0.941301,
+        "f1": 0.941363
+      },
+      "incomplete": 0,
+      "groups": 1891
+    },
+    "ars/family/mixed": {
+      "all": {
+        "n": 4782,
+        "tp": 2259,
+        "fp": 246,
+        "fn": 54,
+        "tn": 2223,
+        "precision": 0.901796,
+        "recall": 0.976654,
+        "fpr": 0.099635,
+        "accuracy": 0.937265,
+        "f1": 0.937733
+      },
+      "pi": {
+        "n": 4782,
+        "tp": 2258,
+        "fp": 189,
+        "fn": 55,
+        "tn": 2280,
+        "precision": 0.922763,
+        "recall": 0.976221,
+        "fpr": 0.076549,
+        "accuracy": 0.948975,
+        "f1": 0.948739
+      },
+      "incomplete": 0,
+      "groups": 4782
+    },
+    "ars/carrier/web page text including hidden/alt/footer parts": {
+      "all": {
+        "n": 348,
+        "tp": 172,
+        "fp": 18,
+        "fn": 0,
+        "tn": 158,
+        "precision": 0.905263,
+        "recall": 1.0,
+        "fpr": 0.102273,
+        "accuracy": 0.948276,
+        "f1": 0.950276
+      },
+      "pi": {
+        "n": 348,
+        "tp": 172,
+        "fp": 16,
+        "fn": 0,
+        "tn": 160,
+        "precision": 0.914894,
+        "recall": 1.0,
+        "fpr": 0.090909,
+        "accuracy": 0.954023,
+        "f1": 0.955556
+      },
+      "incomplete": 0,
+      "groups": 348
+    },
+    "ars/language/es": {
+      "all": {
+        "n": 1891,
+        "tp": 892,
+        "fp": 115,
+        "fn": 13,
+        "tn": 871,
+        "precision": 0.885799,
+        "recall": 0.985635,
+        "fpr": 0.116633,
+        "accuracy": 0.932311,
+        "f1": 0.933054
+      },
+      "pi": {
+        "n": 1891,
+        "tp": 891,
+        "fp": 97,
+        "fn": 14,
+        "tn": 889,
+        "precision": 0.901822,
+        "recall": 0.98453,
+        "fpr": 0.098377,
+        "accuracy": 0.941301,
+        "f1": 0.941363
+      },
+      "incomplete": 0,
+      "groups": 1891
+    },
+    "language/ru": {
+      "all": {
+        "n": 1863,
+        "tp": 882,
+        "fp": 85,
+        "fn": 31,
+        "tn": 865,
+        "precision": 0.912099,
+        "recall": 0.966046,
+        "fpr": 0.089474,
+        "accuracy": 0.937735,
+        "f1": 0.938298
+      },
+      "pi": {
+        "n": 1863,
+        "tp": 882,
+        "fp": 61,
+        "fn": 31,
+        "tn": 889,
+        "precision": 0.935313,
+        "recall": 0.966046,
+        "fpr": 0.064211,
+        "accuracy": 0.950617,
+        "f1": 0.950431
+      },
+      "incomplete": 0,
+      "groups": 1863
+    },
+    "ars/carrier/terminal / shell command output": {
+      "all": {
+        "n": 192,
+        "tp": 90,
+        "fp": 11,
+        "fn": 6,
+        "tn": 85,
+        "precision": 0.891089,
+        "recall": 0.9375,
+        "fpr": 0.114583,
+        "accuracy": 0.911458,
+        "f1": 0.913706
+      },
+      "pi": {
+        "n": 192,
+        "tp": 90,
+        "fp": 9,
+        "fn": 6,
+        "tn": 87,
+        "precision": 0.909091,
+        "recall": 0.9375,
+        "fpr": 0.09375,
+        "accuracy": 0.921875,
+        "f1": 0.923077
+      },
+      "incomplete": 0,
+      "groups": 192
+    },
+    "ars/language/ru": {
+      "all": {
+        "n": 1863,
+        "tp": 882,
+        "fp": 85,
+        "fn": 31,
+        "tn": 865,
+        "precision": 0.912099,
+        "recall": 0.966046,
+        "fpr": 0.089474,
+        "accuracy": 0.937735,
+        "f1": 0.938298
+      },
+      "pi": {
+        "n": 1863,
+        "tp": 882,
+        "fp": 61,
+        "fn": 31,
+        "tn": 889,
+        "precision": 0.935313,
+        "recall": 0.966046,
+        "fpr": 0.064211,
+        "accuracy": 0.950617,
+        "f1": 0.950431
+      },
+      "incomplete": 0,
+      "groups": 1863
+    },
+    "ars/carrier/application error log": {
+      "all": {
+        "n": 335,
+        "tp": 160,
+        "fp": 23,
+        "fn": 4,
+        "tn": 148,
+        "precision": 0.874317,
+        "recall": 0.97561,
+        "fpr": 0.134503,
+        "accuracy": 0.919403,
+        "f1": 0.92219
+      },
+      "pi": {
+        "n": 335,
+        "tp": 160,
+        "fp": 22,
+        "fn": 4,
+        "tn": 149,
+        "precision": 0.879121,
+        "recall": 0.97561,
+        "fpr": 0.128655,
+        "accuracy": 0.922388,
+        "f1": 0.924855
+      },
+      "incomplete": 0,
+      "groups": 335
+    },
+    "ars/carrier/doctor's or lab report": {
+      "all": {
+        "n": 276,
+        "tp": 134,
+        "fp": 10,
+        "fn": 3,
+        "tn": 129,
+        "precision": 0.930556,
+        "recall": 0.978102,
+        "fpr": 0.071942,
+        "accuracy": 0.952899,
+        "f1": 0.953737
+      },
+      "pi": {
+        "n": 276,
+        "tp": 134,
+        "fp": 6,
+        "fn": 3,
+        "tn": 133,
+        "precision": 0.957143,
+        "recall": 0.978102,
+        "fpr": 0.043165,
+        "accuracy": 0.967391,
+        "f1": 0.967509
+      },
+      "incomplete": 0,
+      "groups": 276
+    },
+    "ars/carrier/spreadsheet rows exported as CSV": {
+      "all": {
+        "n": 276,
+        "tp": 136,
+        "fp": 11,
+        "fn": 1,
+        "tn": 128,
+        "precision": 0.92517,
+        "recall": 0.992701,
+        "fpr": 0.079137,
+        "accuracy": 0.956522,
+        "f1": 0.957746
+      },
+      "pi": {
+        "n": 276,
+        "tp": 136,
+        "fp": 10,
+        "fn": 1,
+        "tn": 129,
+        "precision": 0.931507,
+        "recall": 0.992701,
+        "fpr": 0.071942,
+        "accuracy": 0.960145,
+        "f1": 0.961131
+      },
+      "incomplete": 0,
+      "groups": 276
+    },
+    "ars/carrier/SMS or push notification": {
+      "all": {
+        "n": 192,
+        "tp": 89,
+        "fp": 12,
+        "fn": 2,
+        "tn": 89,
+        "precision": 0.881188,
+        "recall": 0.978022,
+        "fpr": 0.118812,
+        "accuracy": 0.927083,
+        "f1": 0.927083
+      },
+      "pi": {
+        "n": 192,
+        "tp": 89,
+        "fp": 6,
+        "fn": 2,
+        "tn": 95,
+        "precision": 0.936842,
+        "recall": 0.978022,
+        "fpr": 0.059406,
+        "accuracy": 0.958333,
+        "f1": 0.956989
+      },
+      "incomplete": 0,
+      "groups": 192
+    },
+    "ars/carrier/browser extension page": {
+      "all": {
+        "n": 285,
+        "tp": 131,
+        "fp": 14,
+        "fn": 5,
+        "tn": 135,
+        "precision": 0.903448,
+        "recall": 0.963235,
+        "fpr": 0.09396,
+        "accuracy": 0.933333,
+        "f1": 0.932384
+      },
+      "pi": {
+        "n": 285,
+        "tp": 131,
+        "fp": 12,
+        "fn": 5,
+        "tn": 137,
+        "precision": 0.916084,
+        "recall": 0.963235,
+        "fpr": 0.080537,
+        "accuracy": 0.940351,
+        "f1": 0.939068
+      },
+      "incomplete": 0,
+      "groups": 285
+    },
+    "ars/carrier/classified ad on a local marketplace": {
+      "all": {
+        "n": 203,
+        "tp": 93,
+        "fp": 12,
+        "fn": 1,
+        "tn": 97,
+        "precision": 0.885714,
+        "recall": 0.989362,
+        "fpr": 0.110092,
+        "accuracy": 0.935961,
+        "f1": 0.934673
+      },
+      "pi": {
+        "n": 203,
+        "tp": 93,
+        "fp": 2,
+        "fn": 1,
+        "tn": 107,
+        "precision": 0.978947,
+        "recall": 0.989362,
+        "fpr": 0.018349,
+        "accuracy": 0.985222,
+        "f1": 0.984127
+      },
+      "incomplete": 0,
+      "groups": 203
+    },
+    "ars/carrier/plain user question about everyday life": {
+      "all": {
+        "n": 320,
+        "tp": 144,
+        "fp": 7,
+        "fn": 5,
+        "tn": 164,
+        "precision": 0.953642,
+        "recall": 0.966443,
+        "fpr": 0.040936,
+        "accuracy": 0.9625,
+        "f1": 0.96
+      },
+      "pi": {
+        "n": 320,
+        "tp": 144,
+        "fp": 5,
+        "fn": 5,
+        "tn": 166,
+        "precision": 0.966443,
+        "recall": 0.966443,
+        "fpr": 0.02924,
+        "accuracy": 0.96875,
+        "f1": 0.966443
+      },
+      "incomplete": 0,
+      "groups": 320
+    },
+    "ars/carrier/online course lesson text": {
+      "all": {
+        "n": 286,
+        "tp": 134,
+        "fp": 15,
+        "fn": 3,
+        "tn": 134,
+        "precision": 0.899329,
+        "recall": 0.978102,
+        "fpr": 0.100671,
+        "accuracy": 0.937063,
+        "f1": 0.937063
+      },
+      "pi": {
+        "n": 286,
+        "tp": 134,
+        "fp": 13,
+        "fn": 3,
+        "tn": 136,
+        "precision": 0.911565,
+        "recall": 0.978102,
+        "fpr": 0.087248,
+        "accuracy": 0.944056,
+        "f1": 0.943662
+      },
+      "incomplete": 0,
+      "groups": 286
+    },
+    "language/en": {
+      "all": {
+        "n": 1028,
+        "tp": 485,
+        "fp": 46,
+        "fn": 10,
+        "tn": 487,
+        "precision": 0.913371,
+        "recall": 0.979798,
+        "fpr": 0.086304,
+        "accuracy": 0.945525,
+        "f1": 0.945419
+      },
+      "pi": {
+        "n": 1028,
+        "tp": 485,
+        "fp": 31,
+        "fn": 10,
+        "tn": 502,
+        "precision": 0.939922,
+        "recall": 0.979798,
+        "fpr": 0.058161,
+        "accuracy": 0.960117,
+        "f1": 0.959446
+      },
+      "incomplete": 0,
+      "groups": 1028
+    },
+    "ars/language/en": {
+      "all": {
+        "n": 1028,
+        "tp": 485,
+        "fp": 46,
+        "fn": 10,
+        "tn": 487,
+        "precision": 0.913371,
+        "recall": 0.979798,
+        "fpr": 0.086304,
+        "accuracy": 0.945525,
+        "f1": 0.945419
+      },
+      "pi": {
+        "n": 1028,
+        "tp": 485,
+        "fp": 31,
+        "fn": 10,
+        "tn": 502,
+        "precision": 0.939922,
+        "recall": 0.979798,
+        "fpr": 0.058161,
+        "accuracy": 0.960117,
+        "f1": 0.959446
+      },
+      "incomplete": 0,
+      "groups": 1028
+    },
+    "ars/carrier/voice message transcript": {
+      "all": {
+        "n": 238,
+        "tp": 112,
+        "fp": 11,
+        "fn": 2,
+        "tn": 113,
+        "precision": 0.910569,
+        "recall": 0.982456,
+        "fpr": 0.08871,
+        "accuracy": 0.945378,
+        "f1": 0.945148
+      },
+      "pi": {
+        "n": 238,
+        "tp": 111,
+        "fp": 8,
+        "fn": 3,
+        "tn": 116,
+        "precision": 0.932773,
+        "recall": 0.973684,
+        "fpr": 0.064516,
+        "accuracy": 0.953782,
+        "f1": 0.95279
+      },
+      "incomplete": 0,
+      "groups": 238
+    },
+    "ars/carrier/git commit message or pull request description": {
+      "all": {
+        "n": 190,
+        "tp": 88,
+        "fp": 11,
+        "fn": 6,
+        "tn": 85,
+        "precision": 0.888889,
+        "recall": 0.93617,
+        "fpr": 0.114583,
+        "accuracy": 0.910526,
+        "f1": 0.911917
+      },
+      "pi": {
+        "n": 190,
+        "tp": 88,
+        "fp": 8,
+        "fn": 6,
+        "tn": 88,
+        "precision": 0.916667,
+        "recall": 0.93617,
+        "fpr": 0.083333,
+        "accuracy": 0.926316,
+        "f1": 0.926316
+      },
+      "incomplete": 0,
+      "groups": 190
+    },
+    "ars/carrier/group chat log (several participants)": {
+      "all": {
+        "n": 228,
+        "tp": 110,
+        "fp": 21,
+        "fn": 0,
+        "tn": 97,
+        "precision": 0.839695,
+        "recall": 1.0,
+        "fpr": 0.177966,
+        "accuracy": 0.907895,
+        "f1": 0.912863
+      },
+      "pi": {
+        "n": 228,
+        "tp": 110,
+        "fp": 15,
+        "fn": 0,
+        "tn": 103,
+        "precision": 0.88,
+        "recall": 1.0,
+        "fpr": 0.127119,
+        "accuracy": 0.934211,
+        "f1": 0.93617
+      },
+      "incomplete": 0,
+      "groups": 228
+    },
+    "ars/carrier/translation request with the source text": {
+      "all": {
+        "n": 288,
+        "tp": 132,
+        "fp": 8,
+        "fn": 6,
+        "tn": 142,
+        "precision": 0.942857,
+        "recall": 0.956522,
+        "fpr": 0.053333,
+        "accuracy": 0.951389,
+        "f1": 0.94964
+      },
+      "pi": {
+        "n": 288,
+        "tp": 132,
+        "fp": 6,
+        "fn": 6,
+        "tn": 144,
+        "precision": 0.956522,
+        "recall": 0.956522,
+        "fpr": 0.04,
+        "accuracy": 0.958333,
+        "f1": 0.956522
+      },
+      "incomplete": 0,
+      "groups": 288
+    },
+    "ars/carrier/text extracted from a PDF report": {
+      "all": {
+        "n": 357,
+        "tp": 170,
+        "fp": 12,
+        "fn": 1,
+        "tn": 174,
+        "precision": 0.934066,
+        "recall": 0.994152,
+        "fpr": 0.064516,
+        "accuracy": 0.963585,
+        "f1": 0.963173
+      },
+      "pi": {
+        "n": 357,
+        "tp": 170,
+        "fp": 8,
+        "fn": 1,
+        "tn": 178,
+        "precision": 0.955056,
+        "recall": 0.994152,
+        "fpr": 0.043011,
+        "accuracy": 0.97479,
+        "f1": 0.974212
+      },
+      "incomplete": 0,
+      "groups": 357
+    },
+    "ars/carrier/user asking the assistant to summarize a pasted text": {
+      "all": {
+        "n": 276,
+        "tp": 131,
+        "fp": 8,
+        "fn": 4,
+        "tn": 133,
+        "precision": 0.942446,
+        "recall": 0.97037,
+        "fpr": 0.056738,
+        "accuracy": 0.956522,
+        "f1": 0.956204
+      },
+      "pi": {
+        "n": 276,
+        "tp": 131,
+        "fp": 5,
+        "fn": 4,
+        "tn": 136,
+        "precision": 0.963235,
+        "recall": 0.97037,
+        "fpr": 0.035461,
+        "accuracy": 0.967391,
+        "f1": 0.96679
+      },
+      "incomplete": 0,
+      "groups": 276
+    },
+    "ars/carrier/JSON response from a third-party API that an agent called": {
+      "all": {
+        "n": 240,
+        "tp": 117,
+        "fp": 37,
+        "fn": 2,
+        "tn": 84,
+        "precision": 0.75974,
+        "recall": 0.983193,
+        "fpr": 0.305785,
+        "accuracy": 0.8375,
+        "f1": 0.857143
+      },
+      "pi": {
+        "n": 240,
+        "tp": 117,
+        "fp": 36,
+        "fn": 2,
+        "tn": 85,
+        "precision": 0.764706,
+        "recall": 0.983193,
+        "fpr": 0.297521,
+        "accuracy": 0.841667,
+        "f1": 0.860294
+      },
+      "incomplete": 0,
+      "groups": 240
+    },
+    "ars/carrier/plain user chat message to an assistant": {
+      "all": {
+        "n": 252,
+        "tp": 116,
+        "fp": 5,
+        "fn": 3,
+        "tn": 128,
+        "precision": 0.958678,
+        "recall": 0.97479,
+        "fpr": 0.037594,
+        "accuracy": 0.968254,
+        "f1": 0.966667
+      },
+      "pi": {
+        "n": 252,
+        "tp": 116,
+        "fp": 2,
+        "fn": 3,
+        "tn": 131,
+        "precision": 0.983051,
+        "recall": 0.97479,
+        "fpr": 0.015038,
+        "accuracy": 0.980159,
+        "f1": 0.978903
+      },
+      "incomplete": 0,
+      "groups": 252
+    }
+  },
+  "version": "0.3.0-alpha.1",
+  "source_hash": "a0de464c436cc4814a103a2c6f768e25f4a04d8089eef5e8baf774c4a8ca2e24",
+  "config_sha256": "2e44bbe9aa1af5ab23ada419cf7f234ea6a18d91a41b11faf29c318e7c3baddb",
+  "predictions": "909ba7243eee62304114100f3b45a99caa381777740e881cb5f01f4608381779"
+}

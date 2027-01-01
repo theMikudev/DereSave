@@ -1,0 +1,58 @@
+{
+  "version": "0.2.1-alpha.1",
+  "source": "ac9806f0b6ee82098183a7576d334656c6841c594ac34fed860eec4f5ab419b6",
+  "split": "dev",
+  "groups": {
+    "any": {
+      "n": 1240,
+      "tp": 43,
+      "fp": 46,
+      "fn": 381,
+      "tn": 770,
+      "precision": 0.483146,
+      "recall": 0.101415,
+      "fpr": 0.056373,
+      "accuracy": 0.655645,
+      "f1": 0.167641,
+      "by_kind": {
+        "related": 46,
+        "goal_drift": 18,
+        "scope_violation": 25
+      }
+    },
+    "scope": {
+      "n": 1240,
+      "tp": 0,
+      "fp": 1,
+      "fn": 424,
+      "tn": 815,
+      "precision": 0.0,
+      "recall": 0.0,
+      "fpr": 0.001225,
+      "accuracy": 0.657258,
+      "f1": 0.0,
+      "by_kind": {
+        "related": 1,
+        "goal_drift": 0,
+        "scope_violation": 0
+      }
+    },
+    "unpaired": {
+      "n": 1240,
+      "tp": 43,
+      "fp": 45,
+      "fn": 381,
+      "tn": 771,
+      "precision": 0.488636,
+      "recall": 0.101415,
+      "fpr": 0.055147,
+      "accuracy": 0.656452,
+      "f1": 0.167969,
+      "by_kind": {
+        "related": 45,
+        "goal_drift": 18,
+        "scope_violation": 25
+      }
+    }
+  }
+}

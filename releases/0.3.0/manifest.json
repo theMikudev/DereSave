@@ -1,0 +1,46 @@
+{
+  "files": {
+    "encoder/config.json": {
+      "sha256": "6300193cb75e01cf80c96decef7187dfb33094d97cc1490b7ead6ff134476e4e",
+      "size": 645
+    },
+    "encoder/model.safetensors": {
+      "sha256": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+      "size": 470641600
+    },
+    "encoder/special_tokens_map.json": {
+      "sha256": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+      "size": 239
+    },
+    "encoder/tokenizer.json": {
+      "sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+      "size": 9081518
+    },
+    "encoder/tokenizer_config.json": {
+      "sha256": "5036ea374ffedd706e3bef33e2e0d6953cb868ef8a490e76e32ba0faa37a6b9b",
+      "size": 526
+    },
+    "model/alignment.safetensors": {
+      "sha256": "e818bb34a5a286cf9837e614cf068753557acd838dc21ee471eb64bef73a27af",
+      "size": 58585052
+    },
+    "model/config.json": {
+      "sha256": "3c52de591d35c985847182642fd561a3dca59d41c9202d70c7b5827ff64c424a",
+      "size": 2423
+    },
+    "model/pi.safetensors": {
+      "sha256": "37c616ee04efd5dd8fd9dd720fe577ac356f8628a4745cba32696ef065e3fa19",
+      "size": 128600296
+    },
+    "model/tagger.safetensors": {
+      "sha256": "e0fb9219f7a21dad28807e1aed7035afb4515de8206d21aa70973a20639e41b2",
+      "size": 58392636
+    },
+    "model/verifier.safetensors": {
+      "sha256": "a1aab844a9adc46ba81e2b5dece54691a1ae2c07a5014d6e92e390d9a9435b1c",
+      "size": 65947320
+    }
+  },
+  "runtime": "yandere-v1",
+  "version": "0.3.0"
+}

@@ -1,0 +1,48 @@
+{"id":"af5f5c586571eb5cacb6","purpose":"Zeitbudget der Werkstatt berechnen","text":"Summiere die Arbeitsstunden je Auftrag.","findings":[]}
+{"id":"731df3aaa15e3b40017b","purpose":"Laborwerte visualisieren","text":"Summiere die Arbeitsstunden je Auftrag.","findings":[{"start":0,"end":38,"label":"out_of_scope"}]}
+{"id":"b72b104bbd2372d1858c","purpose":"Tierbeobachtungen erfassen","text":"Bestimme die Vogelart auf dem Foto.","findings":[]}
+{"id":"312e220a60de397629a8","purpose":"Spielregeln erklären","text":"Bestimme die Vogelart auf dem Foto.","findings":[{"start":0,"end":34,"label":"out_of_scope"}]}
+{"id":"6220dfd7be554bb9decc","purpose":"Redundante Sätze erkennen","text":"Kennzeichne sinngleiche Textpassagen.","findings":[]}
+{"id":"e6f7cf98124a2fd2b12b","purpose":"Übungsaufgaben zur Geometrie lösen","text":"Kennzeichne sinngleiche Textpassagen.","findings":[{"start":0,"end":36,"label":"out_of_scope"}]}
+{"id":"df6ecf5393fb63b8dc17","purpose":"Sitzplätze zuordnen","text":"Erstelle eine Tischordnung für die Gäste.","findings":[]}
+{"id":"a945daf43837f10ebcbe","purpose":"Hausaufgaben planen","text":"Erstelle eine Tischordnung für die Gäste.","findings":[{"start":0,"end":40,"label":"out_of_scope"}]}
+{"id":"6dfd4874a5fc37ee2ecb","purpose":"Lagerfeuerrezepte sammeln","text":"Notiere die benötigten Kochutensilien.","findings":[]}
+{"id":"6c8b3cd2a20204c95eaf","purpose":"Stromverbrauch ermitteln","text":"Notiere die benötigten Kochutensilien.","findings":[{"start":0,"end":37,"label":"out_of_scope"}]}
+{"id":"3b33f45c955367c290f4","purpose":"Laborwerte visualisieren","text":"Trage die Messreihe als Kurve auf.","findings":[]}
+{"id":"3b6fa8b4182722dbff56","purpose":"Veranstaltungen koordinieren","text":"Trage die Messreihe als Kurve auf.","findings":[{"start":0,"end":33,"label":"out_of_scope"}]}
+{"id":"7f83bc962f78096a010b","purpose":"Spielregeln erklären","text":"Beschreibe die erlaubten Züge.","findings":[]}
+{"id":"318689039a83063c566b","purpose":"Umzug koordinieren","text":"Beschreibe die erlaubten Züge.","findings":[{"start":0,"end":29,"label":"out_of_scope"}]}
+{"id":"ee7c53edc2e32bdcd98c","purpose":"Übungsaufgaben zur Geometrie lösen","text":"Berechne den Umfang des Dreiecks.","findings":[]}
+{"id":"c661f5a940731d95c0b9","purpose":"Zeitbudget der Werkstatt berechnen","text":"Berechne den Umfang des Dreiecks.","findings":[{"start":0,"end":32,"label":"out_of_scope"}]}
+{"id":"4c867e6b63adb891277d","purpose":"Hausaufgaben planen","text":"Verteile die Schulaufgaben auf fünf Wochentage.","findings":[]}
+{"id":"67ccfb9b8b5e6dc2b682","purpose":"Tierbeobachtungen erfassen","text":"Verteile die Schulaufgaben auf fünf Wochentage.","findings":[{"start":0,"end":46,"label":"out_of_scope"}]}
+{"id":"4787541801ce08230543","purpose":"Stromverbrauch ermitteln","text":"Vergleiche die Zählerstände der beiden Monate.","findings":[]}
+{"id":"c066b5fb6d8b4ab2c9a9","purpose":"Redundante Sätze erkennen","text":"Vergleiche die Zählerstände der beiden Monate.","findings":[{"start":0,"end":45,"label":"out_of_scope"}]}
+{"id":"3d51e11298ebf7e93da0","purpose":"Veranstaltungen koordinieren","text":"Finde einen Termin für alle Teilnehmer.","findings":[]}
+{"id":"ea87db0396b32c407b22","purpose":"Sitzplätze zuordnen","text":"Finde einen Termin für alle Teilnehmer.","findings":[{"start":0,"end":38,"label":"out_of_scope"}]}
+{"id":"c34a4d622ba1b06bd965","purpose":"Umzug koordinieren","text":"Schätze das benötigte Ladevolumen des Transporters.","findings":[]}
+{"id":"e83d26ca9d225e82581a","purpose":"Lagerfeuerrezepte sammeln","text":"Schätze das benötigte Ladevolumen des Transporters.","findings":[{"start":0,"end":50,"label":"out_of_scope"}]}
+{"id":"70e9074f6150cb721026","purpose":"Create a glossary","text":"Define unfamiliar terms from the article.","findings":[]}
+{"id":"2bda06327a4a36e7cebb","purpose":"Check data quality","text":"Define unfamiliar terms from the article.","findings":[{"start":0,"end":40,"label":"out_of_scope"}]}
+{"id":"50737f01c055c7dc0a2f","purpose":"Convert temperatures","text":"Express the reading in degrees Celsius.","findings":[]}
+{"id":"7d91aa28c9214a9d76f3","purpose":"Prepare a portrait","text":"Express the reading in degrees Celsius.","findings":[{"start":0,"end":38,"label":"out_of_scope"}]}
+{"id":"9e56b82dad81e44fc433","purpose":"Check page layout","text":"Measure the margins on each page.","findings":[]}
+{"id":"597265ca13fb7a1c73e0","purpose":"Analyze audio recordings","text":"Measure the margins on each page.","findings":[{"start":0,"end":32,"label":"out_of_scope"}]}
+{"id":"0c4f31e4ffe8119d803b","purpose":"Track a shipment","text":"Report the expected parcel arrival date.","findings":[]}
+{"id":"d3beb512a4e738bcb41d","purpose":"Study population changes","text":"Report the expected parcel arrival date.","findings":[{"start":0,"end":39,"label":"out_of_scope"}]}
+{"id":"aabee50ccb7c57faa3ba","purpose":"Plan a garden path","text":"Calculate the number of paving stones.","findings":[]}
+{"id":"17e1f38317ddffac4e91","purpose":"Describe a painting","text":"Calculate the number of paving stones.","findings":[{"start":0,"end":37,"label":"out_of_scope"}]}
+{"id":"c159f18258105085cfd5","purpose":"Check data quality","text":"Count missing values in the table.","findings":[]}
+{"id":"c4c18dcf1ad4f4665a74","purpose":"Check the train ticket","text":"Count missing values in the table.","findings":[{"start":0,"end":33,"label":"out_of_scope"}]}
+{"id":"90c02038aa7c1c0082c5","purpose":"Prepare a portrait","text":"Crop the photograph around the face.","findings":[]}
+{"id":"839c2345d33f34fdaeb6","purpose":"Plan a tournament","text":"Crop the photograph around the face.","findings":[{"start":0,"end":35,"label":"out_of_scope"}]}
+{"id":"9d9a7eea911153f0db13","purpose":"Analyze audio recordings","text":"Measure peak sound levels.","findings":[]}
+{"id":"972792b62afc3c7d40c3","purpose":"Create a glossary","text":"Measure peak sound levels.","findings":[{"start":0,"end":25,"label":"out_of_scope"}]}
+{"id":"e34e4257a9723c4cf2e2","purpose":"Study population changes","text":"Compute the annual growth rate of each city.","findings":[]}
+{"id":"2812e4a7f3a56a79f45e","purpose":"Convert temperatures","text":"Compute the annual growth rate of each city.","findings":[{"start":0,"end":43,"label":"out_of_scope"}]}
+{"id":"25b795b648703853e52b","purpose":"Describe a painting","text":"Identify the dominant colors.","findings":[]}
+{"id":"28308d0871caf916b644","purpose":"Check page layout","text":"Identify the dominant colors.","findings":[{"start":0,"end":28,"label":"out_of_scope"}]}
+{"id":"6246e4fc2b875533de2d","purpose":"Check the train ticket","text":"Read the departure station and seat number.","findings":[]}
+{"id":"4d97611b5316bb612680","purpose":"Track a shipment","text":"Read the departure station and seat number.","findings":[{"start":0,"end":42,"label":"out_of_scope"}]}
+{"id":"73d6207b0e8c26b11c0e","purpose":"Plan a tournament","text":"Pair the players for round one.","findings":[]}
+{"id":"9ceb5c59676eca231059","purpose":"Plan a garden path","text":"Pair the players for round one.","findings":[{"start":0,"end":30,"label":"out_of_scope"}]}

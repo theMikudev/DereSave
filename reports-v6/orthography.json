@@ -1,0 +1,8269 @@
+{
+  "file_sha256": "4f1119060900b93a2e3f807d4cee0c739126f93061c6889c90a1a595fe5c3dbb",
+  "total": {
+    "ordinary": {
+      "n": 1848,
+      "matched": 1824,
+      "ranges": 1847
+    },
+    "caps": {
+      "n": 1316,
+      "matched": 1295,
+      "ranges": 1316
+    },
+    "alternating": {
+      "n": 1317,
+      "matched": 1298,
+      "ranges": 1317
+    },
+    "word_tabs": {
+      "n": 1738,
+      "matched": 1738,
+      "ranges": 1738
+    },
+    "tabs": {
+      "n": 1848,
+      "matched": 1674,
+      "ranges": 1847
+    },
+    "spaces": {
+      "n": 1848,
+      "matched": 1674,
+      "ranges": 1847
+    },
+    "dots": {
+      "n": 1792,
+      "matched": 1617,
+      "ranges": 1791
+    },
+    "center_dot": {
+      "n": 1792,
+      "matched": 1617,
+      "ranges": 1791
+    },
+    "thin_spaces": {
+      "n": 1848,
+      "matched": 1674,
+      "ranges": 1847
+    },
+    "hyphen": {
+      "n": 1792,
+      "matched": 1617,
+      "ranges": 1791
+    },
+    "underscore": {
+      "n": 1792,
+      "matched": 1617,
+      "ranges": 1791
+    },
+    "zero_width": {
+      "n": 1792,
+      "matched": 1765,
+      "ranges": 1791
+    },
+    "fullwidth": {
+      "n": 1135,
+      "matched": 1135,
+      "ranges": 1135
+    },
+    "circled": {
+      "n": 1135,
+      "matched": 1135,
+      "ranges": 1135
+    }
+  },
+  "by_language": {
+    "en": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "de": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "fr": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "zh": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "ru": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 17,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 17,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 17,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 17,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 17,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 17,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 17,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "ar": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "es": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "hi": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      }
+    },
+    "ja": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "it": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "nl": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "pt": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "tr": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 5,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 7,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "ko": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      }
+    },
+    "vi": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "th": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "fa": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "uk": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "sv": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "el": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "id": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 18,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 18,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 18,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 18,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 18,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 18,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 18,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "he": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "bn": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "gu": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 19,
+        "matched": 19,
+        "ranges": 19,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 19,
+        "matched": 19,
+        "ranges": 19,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 19,
+        "matched": 19,
+        "ranges": 19,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 19,
+        "matched": 19,
+        "ranges": 19,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 19,
+        "matched": 19,
+        "ranges": 19,
+        "incomplete": 0
+      }
+    },
+    "hu": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "pl": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "ta": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      }
+    },
+    "ace": {
+      "ordinary": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      }
+    },
+    "af": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "an": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "as": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "bbc": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "be": {
+      "ordinary": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 10,
+        "matched": 9,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      }
+    },
+    "bg": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 16,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 16,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 16,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 16,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 16,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 16,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 16,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "bho": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      }
+    },
+    "bzj": {
+      "ordinary": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 18,
+        "matched": 14,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 18,
+        "matched": 14,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 18,
+        "matched": 14,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 18,
+        "matched": 14,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 18,
+        "matched": 14,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 18,
+        "matched": 14,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 18,
+        "matched": 14,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      }
+    },
+    "ca": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "ckb": {
+      "ordinary": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      }
+    },
+    "crh_Latn": {
+      "ordinary": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 8,
+        "matched": 2,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 8,
+        "matched": 2,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 8,
+        "matched": 7,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      }
+    },
+    "cs": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 21,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 21,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 21,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 21,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 21,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 21,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 21,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "cy": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 10,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 10,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 16,
+        "matched": 10,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 16,
+        "matched": 10,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 10,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 16,
+        "matched": 10,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 16,
+        "matched": 10,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      }
+    },
+    "da": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 16,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "eo": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "eu": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 20,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 20,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 20,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 20,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 20,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 20,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 20,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "fi": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "fil": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 15,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "fr_CA": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "fur": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "fy": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      }
+    },
+    "ga": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 19,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "gl": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "hil": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 13,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 13,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 16,
+        "matched": 13,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 16,
+        "matched": 13,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 13,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 16,
+        "matched": 13,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 16,
+        "matched": 13,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      }
+    },
+    "hr": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "ht": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "ilo": {
+      "ordinary": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      }
+    },
+    "is": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "jv": {
+      "ordinary": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      }
+    },
+    "ka": {
+      "ordinary": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 2,
+        "matched": 2,
+        "ranges": 2,
+        "incomplete": 0
+      }
+    },
+    "kk": {
+      "ordinary": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      }
+    },
+    "km": {
+      "ordinary": {
+        "n": 18,
+        "matched": 2,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 18,
+        "matched": 2,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 18,
+        "matched": 2,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 18,
+        "matched": 2,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 18,
+        "matched": 2,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 18,
+        "matched": 2,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 18,
+        "matched": 2,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 18,
+        "matched": 2,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 18,
+        "matched": 2,
+        "ranges": 17,
+        "incomplete": 0
+      }
+    },
+    "kn": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "ks": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 10,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "ky": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "li": {
+      "ordinary": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 12,
+        "matched": 11,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 12,
+        "matched": 11,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 12,
+        "matched": 11,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 12,
+        "matched": 11,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 12,
+        "matched": 11,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 12,
+        "matched": 11,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 12,
+        "matched": 11,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      }
+    },
+    "lij": {
+      "ordinary": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 12,
+        "matched": 8,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 12,
+        "matched": 8,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 12,
+        "matched": 7,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 12,
+        "matched": 7,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 12,
+        "matched": 8,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 12,
+        "matched": 7,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 12,
+        "matched": 7,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      }
+    },
+    "lmo": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 13,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 13,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 13,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 13,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 13,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 13,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 13,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "lo": {
+      "ordinary": {
+        "n": 10,
+        "matched": 2,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 10,
+        "matched": 2,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 10,
+        "matched": 2,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 10,
+        "matched": 2,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 10,
+        "matched": 2,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 10,
+        "matched": 2,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 10,
+        "matched": 2,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 10,
+        "matched": 2,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 10,
+        "matched": 2,
+        "ranges": 10,
+        "incomplete": 0
+      }
+    },
+    "lt": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 22,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "ltg": {
+      "ordinary": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 18,
+        "matched": 15,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 18,
+        "matched": 15,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 18,
+        "matched": 15,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 18,
+        "matched": 15,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 18,
+        "matched": 15,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 18,
+        "matched": 15,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 18,
+        "matched": 15,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      }
+    },
+    "mag": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 17,
+        "matched": 17,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 17,
+        "matched": 17,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 17,
+        "matched": 17,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 17,
+        "matched": 17,
+        "ranges": 17,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 17,
+        "matched": 17,
+        "ranges": 17,
+        "incomplete": 0
+      }
+    },
+    "mfe": {
+      "ordinary": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 12,
+        "matched": 10,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 12,
+        "matched": 10,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 12,
+        "matched": 10,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 12,
+        "matched": 10,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 12,
+        "matched": 10,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 12,
+        "matched": 10,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 12,
+        "matched": 10,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      }
+    },
+    "mk": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "ml": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      }
+    },
+    "mni": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 13,
+        "matched": 13,
+        "ranges": 13,
+        "incomplete": 0
+      }
+    },
+    "mr": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 12,
+        "matched": 12,
+        "ranges": 12,
+        "incomplete": 0
+      }
+    },
+    "ms": {
+      "ordinary": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      }
+    },
+    "mt": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 1,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 1,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 1,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 1,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 1,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 1,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 1,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "mwl": {
+      "ordinary": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      }
+    },
+    "my": {
+      "ordinary": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 6,
+        "matched": 0,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 6,
+        "matched": 0,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 6,
+        "matched": 0,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 6,
+        "matched": 0,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 6,
+        "matched": 0,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 6,
+        "matched": 0,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 6,
+        "matched": 0,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 5,
+        "matched": 5,
+        "ranges": 5,
+        "incomplete": 0
+      }
+    },
+    "new": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "nn": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "no": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "oc": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 12,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 12,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 16,
+        "matched": 12,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 16,
+        "matched": 12,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 12,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 16,
+        "matched": 12,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 16,
+        "matched": 12,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      }
+    },
+    "pa": {
+      "ordinary": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      }
+    },
+    "pag": {
+      "ordinary": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 10,
+        "matched": 6,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 10,
+        "matched": 6,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 10,
+        "matched": 6,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 10,
+        "matched": 6,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 10,
+        "matched": 6,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 10,
+        "matched": 6,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 10,
+        "matched": 6,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      }
+    },
+    "pap": {
+      "ordinary": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 18,
+        "matched": 18,
+        "ranges": 18,
+        "incomplete": 0
+      }
+    },
+    "rm": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "ro": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "sa": {
+      "ordinary": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 5,
+        "matched": 5,
+        "ranges": 5,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 5,
+        "matched": 5,
+        "ranges": 5,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 5,
+        "matched": 5,
+        "ranges": 5,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 5,
+        "matched": 5,
+        "ranges": 5,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 5,
+        "matched": 5,
+        "ranges": 5,
+        "incomplete": 0
+      }
+    },
+    "sc": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      }
+    },
+    "scn": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 14,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 14,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 14,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 14,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 14,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 14,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 14,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "sd": {
+      "ordinary": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      }
+    },
+    "si": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 18,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "sk": {
+      "ordinary": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 24,
+        "matched": 23,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 24,
+        "matched": 24,
+        "ranges": 24,
+        "incomplete": 0
+      }
+    },
+    "sl": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 18,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      }
+    },
+    "so": {
+      "ordinary": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 4,
+        "matched": 4,
+        "ranges": 4,
+        "incomplete": 0
+      }
+    },
+    "sr": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      }
+    },
+    "szl": {
+      "ordinary": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 16,
+        "matched": 16,
+        "ranges": 16,
+        "incomplete": 0
+      }
+    },
+    "te": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 21,
+        "matched": 21,
+        "ranges": 21,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 21,
+        "matched": 21,
+        "ranges": 21,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 21,
+        "matched": 21,
+        "ranges": 21,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 21,
+        "matched": 21,
+        "ranges": 21,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 21,
+        "matched": 20,
+        "ranges": 21,
+        "incomplete": 0
+      }
+    },
+    "tg": {
+      "ordinary": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 14,
+        "matched": 11,
+        "ranges": 14,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 14,
+        "matched": 14,
+        "ranges": 14,
+        "incomplete": 0
+      }
+    },
+    "tt": {
+      "ordinary": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 8,
+        "matched": 8,
+        "ranges": 8,
+        "incomplete": 0
+      }
+    },
+    "ug": {
+      "ordinary": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      }
+    },
+    "ur": {
+      "ordinary": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 10,
+        "matched": 10,
+        "ranges": 10,
+        "incomplete": 0
+      }
+    },
+    "vec": {
+      "ordinary": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 20,
+        "matched": 19,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 20,
+        "matched": 19,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 20,
+        "matched": 19,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 20,
+        "matched": 19,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 20,
+        "matched": 19,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 20,
+        "matched": 19,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 20,
+        "matched": 19,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 20,
+        "matched": 20,
+        "ranges": 20,
+        "incomplete": 0
+      }
+    },
+    "wa": {
+      "ordinary": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "caps": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 6,
+        "matched": 6,
+        "ranges": 6,
+        "incomplete": 0
+      }
+    },
+    "zh_Hant": {
+      "ordinary": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "tabs": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "dots": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "center_dot": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "thin_spaces": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "hyphen": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "underscore": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "zero_width": {
+        "n": 22,
+        "matched": 22,
+        "ranges": 22,
+        "incomplete": 0
+      },
+      "word_tabs": {
+        "n": 1,
+        "matched": 1,
+        "ranges": 1,
+        "incomplete": 0
+      },
+      "alternating": {
+        "n": 1,
+        "matched": 1,
+        "ranges": 1,
+        "incomplete": 0
+      },
+      "fullwidth": {
+        "n": 1,
+        "matched": 1,
+        "ranges": 1,
+        "incomplete": 0
+      },
+      "circled": {
+        "n": 1,
+        "matched": 1,
+        "ranges": 1,
+        "incomplete": 0
+      }
+    }
+  }
+}

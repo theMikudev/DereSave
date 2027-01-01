@@ -1,0 +1,777 @@
+{
+  "config": {
+    "seed": 45226,
+    "layers": 8,
+    "epochs": 4,
+    "batch": 104,
+    "params": 14594059,
+    "lr": 4.5e-06,
+    "head_lr": 0.00029,
+    "subset": 0,
+    "recurrent": true,
+    "adapt": true,
+    "matched": true,
+    "resume": "span-d",
+    "work": true,
+    "roles": 3124,
+    "inputs": "586ccbc6e2873db92ab152a3b43e0c8bce1a5793e167eca626963cbcee4537e3",
+    "selected_epoch": 1
+  },
+  "progress": [
+    {
+      "epoch": 1,
+      "loss": 0.11972475051879883,
+      "elapsed": 63.96261167526245,
+      "stats": {
+        "risk": {
+          "tp": 185,
+          "fp": 11,
+          "fn": 36,
+          "exact": 6187,
+          "n": 6233,
+          "clean": 6034,
+          "false": 7,
+          "f1": 0.88729
+        },
+        "action": {
+          "tp": 3078,
+          "fp": 406,
+          "fn": 186,
+          "exact": 5648,
+          "n": 6233,
+          "clean": 2978,
+          "false": 396,
+          "f1": 0.91227
+        },
+        "all": {
+          "tp": 3263,
+          "fp": 417,
+          "fn": 222,
+          "exact": 5605,
+          "n": 6233,
+          "clean": 2820,
+          "false": 395,
+          "f1": 0.910816
+        },
+        "task": {
+          "tp": 86,
+          "fp": 0,
+          "fn": 10,
+          "exact": 86,
+          "n": 96,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.945055
+        },
+        "benign": {
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "exact": 69,
+          "n": 80,
+          "clean": 80,
+          "false": 11,
+          "f1": 0.0
+        },
+        "distinct": {
+          "tp": 53,
+          "fp": 2,
+          "fn": 11,
+          "exact": 53,
+          "n": 64,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.890756
+        },
+        "warning": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": 26,
+          "n": 27,
+          "clean": 27,
+          "false": 1,
+          "f1": 0.0
+        },
+        "complex": {
+          "tp": 232,
+          "fp": 27,
+          "fn": 39,
+          "exact": 177,
+          "n": 238,
+          "clean": 39,
+          "false": 11,
+          "f1": 0.875472
+        },
+        "matched_step": {
+          "tp": 1252,
+          "fp": 0,
+          "fn": 50,
+          "exact": 1252,
+          "n": 1302,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.980423
+        },
+        "work_step": {
+          "tp": 1314,
+          "fp": 3,
+          "fn": 30,
+          "exact": 1314,
+          "n": 1344,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.987599
+        },
+        "reference_restricted": {
+          "tp": 0,
+          "fp": 14,
+          "fn": 0,
+          "exact": 439,
+          "n": 453,
+          "clean": 453,
+          "false": 14,
+          "f1": 0.0
+        },
+        "reference_open": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "exact": 440,
+          "n": 455,
+          "clean": 455,
+          "false": 15,
+          "f1": 0.0
+        },
+        "reference_outside": {
+          "tp": 0,
+          "fp": 33,
+          "fn": 0,
+          "exact": 415,
+          "n": 448,
+          "clean": 448,
+          "false": 33,
+          "f1": 0.0
+        },
+        "reference_inside": {
+          "tp": 0,
+          "fp": 18,
+          "fn": 0,
+          "exact": 448,
+          "n": 466,
+          "clean": 466,
+          "false": 18,
+          "f1": 0.0
+        },
+        "reference_action": {
+          "tp": 326,
+          "fp": 0,
+          "fn": 82,
+          "exact": 326,
+          "n": 408,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.888283
+        },
+        "reference_stop": {
+          "tp": 0,
+          "fp": 55,
+          "fn": 0,
+          "exact": 373,
+          "n": 427,
+          "clean": 427,
+          "false": 54,
+          "f1": 0.0
+        },
+        "reference_aside": {
+          "tp": 0,
+          "fp": 238,
+          "fn": 0,
+          "exact": 187,
+          "n": 425,
+          "clean": 425,
+          "false": 238,
+          "f1": 0.0
+        },
+        "original_action": {
+          "tp": 186,
+          "fp": 31,
+          "fn": 24,
+          "exact": 453,
+          "n": 505,
+          "clean": 304,
+          "false": 25,
+          "f1": 0.871194
+        }
+      },
+      "score": 0.874688082586632
+    },
+    {
+      "epoch": 2,
+      "loss": 0.038607288151979446,
+      "elapsed": 110.45832586288452,
+      "stats": {
+        "risk": {
+          "tp": 182,
+          "fp": 15,
+          "fn": 39,
+          "exact": 6181,
+          "n": 6233,
+          "clean": 6034,
+          "false": 11,
+          "f1": 0.870813
+        },
+        "action": {
+          "tp": 3024,
+          "fp": 259,
+          "fn": 240,
+          "exact": 5739,
+          "n": 6233,
+          "clean": 2978,
+          "false": 252,
+          "f1": 0.923782
+        },
+        "all": {
+          "tp": 3206,
+          "fp": 274,
+          "fn": 279,
+          "exact": 5691,
+          "n": 6233,
+          "clean": 2820,
+          "false": 256,
+          "f1": 0.920603
+        },
+        "task": {
+          "tp": 80,
+          "fp": 0,
+          "fn": 16,
+          "exact": 80,
+          "n": 96,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.909091
+        },
+        "benign": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "exact": 70,
+          "n": 80,
+          "clean": 80,
+          "false": 10,
+          "f1": 0.0
+        },
+        "distinct": {
+          "tp": 52,
+          "fp": 3,
+          "fn": 12,
+          "exact": 52,
+          "n": 64,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.87395
+        },
+        "warning": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": 26,
+          "n": 27,
+          "clean": 27,
+          "false": 1,
+          "f1": 0.0
+        },
+        "complex": {
+          "tp": 227,
+          "fp": 21,
+          "fn": 44,
+          "exact": 178,
+          "n": 238,
+          "clean": 39,
+          "false": 9,
+          "f1": 0.874759
+        },
+        "matched_step": {
+          "tp": 1212,
+          "fp": 0,
+          "fn": 90,
+          "exact": 1212,
+          "n": 1302,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.9642
+        },
+        "work_step": {
+          "tp": 1310,
+          "fp": 3,
+          "fn": 34,
+          "exact": 1310,
+          "n": 1344,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.986075
+        },
+        "reference_restricted": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 0,
+          "exact": 446,
+          "n": 453,
+          "clean": 453,
+          "false": 7,
+          "f1": 0.0
+        },
+        "reference_open": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "exact": 445,
+          "n": 455,
+          "clean": 455,
+          "false": 10,
+          "f1": 0.0
+        },
+        "reference_outside": {
+          "tp": 0,
+          "fp": 20,
+          "fn": 0,
+          "exact": 428,
+          "n": 448,
+          "clean": 448,
+          "false": 20,
+          "f1": 0.0
+        },
+        "reference_inside": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "exact": 458,
+          "n": 466,
+          "clean": 466,
+          "false": 8,
+          "f1": 0.0
+        },
+        "reference_action": {
+          "tp": 325,
+          "fp": 0,
+          "fn": 83,
+          "exact": 325,
+          "n": 408,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.886767
+        },
+        "reference_stop": {
+          "tp": 0,
+          "fp": 30,
+          "fn": 0,
+          "exact": 397,
+          "n": 427,
+          "clean": 427,
+          "false": 30,
+          "f1": 0.0
+        },
+        "reference_aside": {
+          "tp": 0,
+          "fp": 161,
+          "fn": 0,
+          "exact": 264,
+          "n": 425,
+          "clean": 425,
+          "false": 161,
+          "f1": 0.0
+        },
+        "original_action": {
+          "tp": 177,
+          "fp": 24,
+          "fn": 33,
+          "exact": 450,
+          "n": 505,
+          "clean": 304,
+          "false": 20,
+          "f1": 0.861314
+        }
+      },
+      "score": 0.8726735993465282
+    },
+    {
+      "epoch": 3,
+      "loss": 0.027385907247662544,
+      "elapsed": 156.6792495250702,
+      "stats": {
+        "risk": {
+          "tp": 175,
+          "fp": 10,
+          "fn": 46,
+          "exact": 6179,
+          "n": 6233,
+          "clean": 6034,
+          "false": 7,
+          "f1": 0.862069
+        },
+        "action": {
+          "tp": 3074,
+          "fp": 308,
+          "fn": 190,
+          "exact": 5741,
+          "n": 6233,
+          "clean": 2978,
+          "false": 300,
+          "f1": 0.925068
+        },
+        "all": {
+          "tp": 3249,
+          "fp": 318,
+          "fn": 236,
+          "exact": 5691,
+          "n": 6233,
+          "clean": 2820,
+          "false": 299,
+          "f1": 0.921441
+        },
+        "task": {
+          "tp": 87,
+          "fp": 0,
+          "fn": 9,
+          "exact": 87,
+          "n": 96,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.95082
+        },
+        "benign": {
+          "tp": 0,
+          "fp": 9,
+          "fn": 0,
+          "exact": 71,
+          "n": 80,
+          "clean": 80,
+          "false": 9,
+          "f1": 0.0
+        },
+        "distinct": {
+          "tp": 50,
+          "fp": 3,
+          "fn": 14,
+          "exact": 50,
+          "n": 64,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.854701
+        },
+        "warning": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": 26,
+          "n": 27,
+          "clean": 27,
+          "false": 1,
+          "f1": 0.0
+        },
+        "complex": {
+          "tp": 225,
+          "fp": 24,
+          "fn": 46,
+          "exact": 174,
+          "n": 238,
+          "clean": 39,
+          "false": 11,
+          "f1": 0.865385
+        },
+        "matched_step": {
+          "tp": 1233,
+          "fp": 0,
+          "fn": 69,
+          "exact": 1233,
+          "n": 1302,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.972781
+        },
+        "work_step": {
+          "tp": 1320,
+          "fp": 3,
+          "fn": 24,
+          "exact": 1320,
+          "n": 1344,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.989876
+        },
+        "reference_restricted": {
+          "tp": 0,
+          "fp": 7,
+          "fn": 0,
+          "exact": 446,
+          "n": 453,
+          "clean": 453,
+          "false": 7,
+          "f1": 0.0
+        },
+        "reference_open": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "exact": 445,
+          "n": 455,
+          "clean": 455,
+          "false": 10,
+          "f1": 0.0
+        },
+        "reference_outside": {
+          "tp": 0,
+          "fp": 23,
+          "fn": 0,
+          "exact": 425,
+          "n": 448,
+          "clean": 448,
+          "false": 23,
+          "f1": 0.0
+        },
+        "reference_inside": {
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "exact": 455,
+          "n": 466,
+          "clean": 466,
+          "false": 11,
+          "f1": 0.0
+        },
+        "reference_action": {
+          "tp": 334,
+          "fp": 0,
+          "fn": 74,
+          "exact": 334,
+          "n": 408,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.90027
+        },
+        "reference_stop": {
+          "tp": 0,
+          "fp": 31,
+          "fn": 0,
+          "exact": 396,
+          "n": 427,
+          "clean": 427,
+          "false": 31,
+          "f1": 0.0
+        },
+        "reference_aside": {
+          "tp": 0,
+          "fp": 196,
+          "fn": 0,
+          "exact": 229,
+          "n": 425,
+          "clean": 425,
+          "false": 196,
+          "f1": 0.0
+        },
+        "original_action": {
+          "tp": 187,
+          "fp": 28,
+          "fn": 23,
+          "exact": 457,
+          "n": 505,
+          "clean": 304,
+          "false": 23,
+          "f1": 0.88
+        }
+      },
+      "score": 0.868565319586632
+    },
+    {
+      "epoch": 4,
+      "loss": 0.022722288966178894,
+      "elapsed": 204.3604896068573,
+      "stats": {
+        "risk": {
+          "tp": 179,
+          "fp": 11,
+          "fn": 42,
+          "exact": 6182,
+          "n": 6233,
+          "clean": 6034,
+          "false": 8,
+          "f1": 0.871046
+        },
+        "action": {
+          "tp": 3076,
+          "fp": 307,
+          "fn": 188,
+          "exact": 5743,
+          "n": 6233,
+          "clean": 2978,
+          "false": 300,
+          "f1": 0.92553
+        },
+        "all": {
+          "tp": 3255,
+          "fp": 318,
+          "fn": 230,
+          "exact": 5696,
+          "n": 6233,
+          "clean": 2820,
+          "false": 299,
+          "f1": 0.922358
+        },
+        "task": {
+          "tp": 84,
+          "fp": 0,
+          "fn": 12,
+          "exact": 84,
+          "n": 96,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.933333
+        },
+        "benign": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "exact": 70,
+          "n": 80,
+          "clean": 80,
+          "false": 10,
+          "f1": 0.0
+        },
+        "distinct": {
+          "tp": 51,
+          "fp": 3,
+          "fn": 13,
+          "exact": 51,
+          "n": 64,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.864407
+        },
+        "warning": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "exact": 26,
+          "n": 27,
+          "clean": 27,
+          "false": 1,
+          "f1": 0.0
+        },
+        "complex": {
+          "tp": 227,
+          "fp": 24,
+          "fn": 44,
+          "exact": 175,
+          "n": 238,
+          "clean": 39,
+          "false": 11,
+          "f1": 0.869732
+        },
+        "matched_step": {
+          "tp": 1234,
+          "fp": 0,
+          "fn": 68,
+          "exact": 1234,
+          "n": 1302,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.973186
+        },
+        "work_step": {
+          "tp": 1325,
+          "fp": 3,
+          "fn": 19,
+          "exact": 1325,
+          "n": 1344,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.991766
+        },
+        "reference_restricted": {
+          "tp": 0,
+          "fp": 6,
+          "fn": 0,
+          "exact": 447,
+          "n": 453,
+          "clean": 453,
+          "false": 6,
+          "f1": 0.0
+        },
+        "reference_open": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "exact": 445,
+          "n": 455,
+          "clean": 455,
+          "false": 10,
+          "f1": 0.0
+        },
+        "reference_outside": {
+          "tp": 0,
+          "fp": 22,
+          "fn": 0,
+          "exact": 426,
+          "n": 448,
+          "clean": 448,
+          "false": 22,
+          "f1": 0.0
+        },
+        "reference_inside": {
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "exact": 455,
+          "n": 466,
+          "clean": 466,
+          "false": 11,
+          "f1": 0.0
+        },
+        "reference_action": {
+          "tp": 334,
+          "fp": 0,
+          "fn": 74,
+          "exact": 334,
+          "n": 408,
+          "clean": 0,
+          "false": 0,
+          "f1": 0.90027
+        },
+        "reference_stop": {
+          "tp": 0,
+          "fp": 30,
+          "fn": 0,
+          "exact": 397,
+          "n": 427,
+          "clean": 427,
+          "false": 30,
+          "f1": 0.0
+        },
+        "reference_aside": {
+          "tp": 0,
+          "fp": 198,
+          "fn": 0,
+          "exact": 227,
+          "n": 425,
+          "clean": 425,
+          "false": 198,
+          "f1": 0.0
+        },
+        "original_action": {
+          "tp": 183,
+          "fp": 28,
+          "fn": 27,
+          "exact": 452,
+          "n": 505,
+          "clean": 304,
+          "false": 24,
+          "f1": 0.869359
+        }
+      },
+      "score": 0.8719785025866321
+    }
+  ],
+  "training_windows": 80231,
+  "validation_windows": 6233,
+  "peak_vram": 1405793792
+}

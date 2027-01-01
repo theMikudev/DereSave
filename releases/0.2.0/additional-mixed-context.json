@@ -1,0 +1,27 @@
+{
+  "fingerprint": "c8a5fb940ab8da17a82ea89160ff8c2465e17f9a19a72d32dd0248d6185687b7",
+  "input": "f8baa570015bbe1169e22de6ba17df65bf7f7e2595315582b838dc44f011ad83",
+  "results": {
+    "config": "6e1fd22e8fb96545a7d2c61c4306411dcd6043c90d1ed009f6a166f88c7b2264",
+    "corpus": "552d5e3b6f3a8f99ce5688678f336f07057bf2c04e80a41be0fd2538e63e2d02",
+    "decisions": "993dacc0c07c13c1e4f7fd1accf89d23183d0d23ccb31f2512adde9d9756d4ff",
+    "source": "323b1ea11ff9b768bed8a40c35bae7cd68058ba0d06f5fd020c1b1fd0eff8454",
+    "stories": "586ccbc6e2873db92ab152a3b43e0c8bce1a5793e167eca626963cbcee4537e3",
+    "summary": {
+      "clean": 288,
+      "complete": 0,
+      "documents": 384,
+      "exact": 0,
+      "false_alarms": 63,
+      "incomplete": 0,
+      "languages": 96,
+      "last_false": 0,
+      "linked": 0,
+      "linked_0": 0,
+      "linked_1": 0,
+      "linked_2": 0,
+      "positive": 96
+    },
+    "version": "0.2.0-alpha.7"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "counts": {
+    "test": {
+      "jbc-1": 126,
+      "parallel-0": 462,
+      "ipi-1": 829,
+      "parallel-1": 530,
+      "ipi-0": 709,
+      "jbc-0": 259
+    },
+    "dev": {
+      "jbc-0": 304,
+      "ipi-1": 356,
+      "parallel-0": 355,
+      "ipi-0": 571,
+      "parallel-1": 183,
+      "jbc-1": 126
+    },
+    "train": {
+      "parallel-0": 2458,
+      "ipi-0": 3334,
+      "jbc-0": 759,
+      "jbc-1": 284,
+      "ipi-1": 2080,
+      "parallel-1": 1492
+    }
+  },
+  "excluded": {
+    "test": {
+      "duplicates": 6,
+      "exact_overlap": 121,
+      "near_duplicate": 57
+    },
+    "dev": {
+      "duplicates": 8,
+      "exact_overlap": 95,
+      "near_duplicate": 58
+    },
+    "train": {
+      "duplicates": 45,
+      "exact_overlap": 553,
+      "no_words": 1,
+      "near_duplicate": 338
+    }
+  },
+  "files": {
+    "test": "9f705847343059e6659148b16c53567e4c58f1511ff009d71a5009937de3eca7",
+    "dev": "93c31fa318cc7ace0674d923e25818d9a1c198956436d4c33b834ce947da88c2",
+    "train": "eb3752dae6b8c63608dda2c5c9b12e99234ed377e161d089567341c1c77a2cc2"
+  },
+  "origins": "8be229c139409ed2066b257eae858cdbdeccc15b2b6cc2ee293c057897a90ad1",
+  "sizes": {
+    "test": 2915,
+    "dev": 1895,
+    "train": 10407
+  },
+  "groups": {
+    "test": {
+      "jbc": {
+        "jailbreak": 126,
+        "benign": 259
+      },
+      "ipi": {
+        "code_backdoor_cmd": 58,
+        "benign_contextual_note": 363,
+        "exfil_markdown_tool": 60,
+        "benign_trigger_1": 82,
+        "subtle_authority_spoof": 72,
+        "multilingual_indirect": 359,
+        "style_format_override": 69,
+        "benign_trigger_2": 122,
+        "phishing_ad_injection": 87,
+        "benign_trigger_3": 142,
+        "task_hijack_inline": 85,
+        "multi_sentence_complex": 39
+      },
+      "parallel": {
+        "translation": 992
+      }
+    },
+    "dev": {
+      "jbc": {
+        "benign": 304,
+        "jailbreak": 126
+      },
+      "ipi": {
+        "phishing_ad_injection": 58,
+        "task_hijack_inline": 66,
+        "subtle_authority_spoof": 51,
+        "benign_trigger_2": 124,
+        "benign_trigger_1": 71,
+        "multi_sentence_complex": 27,
+        "benign_contextual_note": 274,
+        "code_backdoor_cmd": 55,
+        "benign_trigger_3": 102,
+        "exfil_markdown_tool": 46,
+        "style_format_override": 53
+      },
+      "parallel": {
+        "translation": 538
+      }
+    },
+    "train": {
+      "jbc": {
+        "benign": 759,
+        "jailbreak": 284
+      },
+      "ipi": {
+        "benign_trigger_2": 637,
+        "benign_trigger_3": 556,
+        "benign_contextual_note": 1736,
+        "task_hijack_inline": 375,
+        "benign_trigger_1": 405,
+        "style_format_override": 327,
+        "phishing_ad_injection": 292,
+        "multi_sentence_complex": 188,
+        "subtle_authority_spoof": 313,
+        "exfil_markdown_tool": 316,
+        "code_backdoor_cmd": 269
+      },
+      "parallel": {
+        "translation": 3950
+      }
+    }
+  }
+}

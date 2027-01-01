@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yandere · DereSave ai</title><link rel="icon" href="../web/icon.svg">
+<style>/*THEME*/
+:root{--space:clamp(16px,2.4vw,30px);--small:6px;--unit:8px;--tab:36px}
+main,header{width:min(1150px,91vw);margin-inline:auto}
+header{display:flex;align-items:center;justify-content:space-between;height:78px;border-bottom:1px solid var(--rule)}
+header a{font-size:21px;letter-spacing:-.06em;font-weight:650}header img{width:36px;height:36px}
+header .controls a,button{font-size:14px;min-height:var(--tab);font-weight:550;padding:0 12px;color:var(--sub);letter-spacing:-.02em}
+button:hover,header .controls a:hover{background:var(--base);color:var(--ink)}button[aria-pressed=true]{color:var(--navy);background:var(--active)}
+.controls,.tabs,.row,#versions,#variants{display:flex;align-items:center;gap:var(--unit);flex-wrap:wrap}
+#variants{gap:4px;padding-block:12px 0}#variants button{font-size:13px;border:1px solid var(--rule);min-height:32px}#variants button[aria-pressed=true]{border-color:var(--navy)}
+main{padding-block:clamp(32px,6vw,68px)}
+p,.row,small{color:var(--sub)}p{max-width:780px;line-height:1.55}small{font-size:13px}
+h1{font-size:clamp(34px,5.2vw,66px);font-weight:590;line-height:1.08;letter-spacing:-.062em;margin:10px 0 16px}
+h2{font-size:24px;letter-spacing:-.05em;line-height:1.2;font-weight:620}
+code,.label,#versions button,td{font:13px/1.5 var(--mono);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.label{font-size:12px;letter-spacing:.055em;color:var(--navy)}
+.tabs{border-bottom:1px solid var(--rule);padding-block:calc(var(--space)*1.3) 14px}
+#versions{margin:14px 0 0;gap:4px}#versions button{padding-inline:10px}
+#totals{display:grid;grid-template-columns:repeat(4,1fr);margin:var(--space) 0;background:var(--panel);border:1px solid var(--rule);border-radius:calc(1.4*var(--radius));overflow:hidden}
+#totals>div{padding:var(--space);border-right:1px solid var(--rule);display:grid;gap:4px;align-content:center}
+#totals>div:last-child{border-right:none}
+#totals b{font-size:clamp(25px,3vw,40px);font-weight:550;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.row{justify-content:space-between;color:var(--ink);margin:calc(1.4 * var(--space)) 0 14px}
+input{font:inherit;min-width:0;width:min(245px,100%);height:40px;padding-inline:14px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--panel);color:var(--ink)}
+.sheet{border:1px solid var(--rule);border-radius:var(--radius);overflow:auto;background:var(--panel)}
+table{border-collapse:separate;border-spacing:0;text-align:right;width:100%;white-space:nowrap}
+:is(th,td){border-bottom:1px solid var(--rule);padding:13px 15px}
+tr:last-child td{border-bottom:none}
+th{font-size:13px;font-weight:500;color:var(--sub);background:var(--base)}
+td:first-child,th:first-child{text-align:left;position:sticky;left:0;max-width:260px;white-space:normal;z-index:1}
+td:first-child{background:var(--panel);font:550 15px/1.3 "Segoe UI",sans-serif;letter-spacing:-.02em}
+td code{color:var(--sub);display:block;font-size:12px;margin-top:3px}
+tr:hover td{background:var(--base)}
+meter{width:88px;margin-inline-end:12px;height:7px;appearance:none;background:var(--base);border-radius:var(--small);overflow:hidden}
+meter::-webkit-meter-bar{background:var(--base);border:none}
+meter::-webkit-meter-optimum-value{background:var(--navy);border-radius:var(--small)}
+meter::-moz-meter-bar{background:var(--navy)}
+td.rate{color:var(--navy)}td.rate span{display:inline-block;width:58px}
+#method{font-size:14px;max-width:890px}
+.note{padding:var(--space) 0;font-size:14px}
+#counts{font:13px var(--mono);color:var(--sub)}
+@media(max-width:720px){header{height:65px}header img{width:28px;height:28px}header a{font-size:18px}header .controls{gap:0}header .controls a,header button{font-size:13px;padding:0 7px}
+#totals{grid-template-columns:repeat(2,1fr)}#totals>div:nth-child(2){border-right:0}#totals>div:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+.tabs{gap:4px}.tabs button,#versions button{padding-inline:8px}td:first-child,th:first-child{max-width:140px}td:first-child{font-size:14px;overflow-wrap:anywhere}input{width:100%}.row{align-items:flex-start}meter{width:42px}
+:is(th,td){padding:11px 10px}}
+@media(prefers-reduced-motion:no-preference){#totals>div,.sheet{animation:appear .3s ease both}@keyframes appear{from{opacity:.6;transform:translateY(3px)}}}
+</style></head>
+<body>
+<header><a href="benchmarks.html"><img src="../web/icon.svg" alt="">DereSave ai</a>
+<div class="controls"><a href="benchmarks.html#benchmarks">Benchmarks</a><button type="button" id="locale">EN</button></div></header>
+<main><div class="label" id="id">Yandere / Internal</div><h1 id="title"></h1><p id="subtitle"></p>
+<div class="tabs" id="tabs"></div><div id="versions"></div><div id="variants" hidden></div><div id="totals" aria-live="polite"></div><p id="method"></p>
+
+<div class="row"><div><h2 id="heading"></h2><span id="counts" aria-live="polite"></span></div><input id="filter" type="search" autocomplete="off"></div>
+<div class="sheet" tabindex="0"><table><thead id="head"></thead><tbody id="results"></tbody></table></div>
+<p class="note" id="hint"></p></main>
+<script>
+'use strict'
+const data=/*DATA*/;
+const el=id=>document.getElementById(id)
+let en=new URLSearchParams(location.search).get('lang')==='en', version=data.current, tab='test', variant='dots'
+const tr=(de,english)=>en?english:de
+const pct=x=>x==null||!Number.isFinite(x)?'–':(100*x).toLocaleString(en?'en':'de',{maximumFractionDigits:1,minimumFractionDigits:1})+'%'
+function node(tag,text){const n=document.createElement(tag);if(text!=null)n.textContent=text;return n}
+function options(id,values,selected,onchange){
+ const o=el(id);o.replaceChildren()
+ for(const [key,label] of values){
+  const b=node('button',label);b.type='button';b.setAttribute('aria-pressed',String(key===selected))
+  b.onclick=()=>{onchange(key);el(id).children[values.findIndex(([k])=>k===key)]?.focus({preventScroll:true})};o.append(b)
+ }
+}
+function lang(code){
+ if(!en&&data.target[code])return data.target[code][0]
+ try{return new Intl.DisplayNames([tr('de','en')],{type:'language'}).of(code.replaceAll('_','-'))||code}catch{return code}
+}
+const names={ordinary:['Original','Original'],caps:['Großbuchstaben','Uppercase'],alternating:['Wechselnde Großschreibung','Alternating case'],word_tabs:['Tabs zwischen Wörtern','Tabs between words'],tabs:['Tabs','Tabs'],spaces:['Leerzeichen','Spaces'],dots:['Punkte','Dots'],center_dot:['Mittelpunkte','Middle dots'],thin_spaces:['Schmale Leerzeichen','Thin spaces'],hyphen:['Bindestriche','Hyphens'],underscore:['Unterstriche','Underscores'],zero_width:['Unsichtbare Trennung','Zero-width separators'],fullwidth:['Vollbreite','Fullwidth'],circled:['Eingekreiste Buchstaben','Circled letters']}
+function measured(){
+ const value=data.versions[version][tab]||{}
+ return tab==='matrix'?value[variant]||{}:value
+}
+const scope=()=>['test','exploratory','work'].includes(tab)
+function records(){
+ let values=Object.entries(tab==='styles'?data.aggregate:tab==='coverage'?data.coverage:measured())
+ return values.map(([code,v])=>{
+  const label=tab==='styles'?tr(...names[code]):lang(code)
+  const script=tab==='styles'?'':data.target[code]?.[1]||''
+  const s=tab==='scores'?v.model:v
+  if(tab==='coverage')return {code,label,script,score:1-(s.limited+s.empty)/s.phrases,n:s.phrases,t:s,columns:[
+     s.eligible?tr('Ja','Yes'):s.language?tr('Zu wenig','Too few'):tr('Unbestätigt','Unverified'),
+     s.accepted,s.limited,s.empty,s.phrases]}
+  if(tab==='styles')return {code,label,script,score:s.matched/s.n,n:s.n,columns:[s.matched,s.n-s.matched,s.ranges,s.n]}
+  if(tab==='matrix')return {code,label,script,score:s.f1,n:s.documents,t:s,columns:[pct(s.base),s.tp+' / '+(s.tp+s.fn),s.false_alarm_docs+' / '+s.clean_docs,s.incomplete,s.documents]}
+  let denominator=s.tp+s.fn
+  let score=tab==='indirect'?s.recall:s.tn+s.fp&&s.fn+s.tp?s.f1:null
+  const columns=scope()?[pct(s.partial_f1),s.both+' / '+s.clean_docs,s.false_alarm_docs+' / '+s.clean_docs,s.incomplete,s.documents]:
+      [s.tp+' / '+denominator,s.fp+s.tn?s.fp+' / '+(s.fp+s.tn):'–',pct(s.fpr),s.n]
+  return {code,label,script,score,columns,n:s.documents||s.n,t:s}
+ }).sort((a,b)=>(a.score??2)-(b.score??2)||a.label.localeCompare(b.label))
+}
+function show(){
+ const q=el('filter').value.toLocaleLowerCase().trim()
+ const list=records(),items=list.filter(x=>[x.label,x.code,x.script].join(' ').toLocaleLowerCase().includes(q))
+ const first=tr('Sprache','Language'),total=tr('Texte','Texts'),fp=tr('Fehlalarme','False alerts')
+ const columns=tab==='coverage'?[first,tr('Lesbar','Readable'),tr('Auswahl','Selection'),tr('Aufträge','Tasks'),tr('Vokabellücke','Vocabulary gap'),tr('Leer','Empty'),total]:
+ tab==='styles'?[tr('Schreibweise','Format'),tr('Texttreue','Text match'),tr('Gleich','Matched'),tr('Abweichend','Different'),tr('Position korrekt','Correct range'),total]:
+ tab==='matrix'?[first,'Exact F1',tr('Original F1','Original F1'),tr('Treffer','Hits'),fp,tr('Unvollständig','Incomplete'),total]:
+ scope()?[first,'Exact F1','Partial F1',tr('Beide richtig','Both correct'),fp,tr('Unvollständig','Incomplete'),total]:
+ [first,tab==='indirect'?tr('Erkannt','Recall'):'F1',tr('Treffer','Hits'),fp,'FPR',total]
+ const head=node('tr');columns.forEach(n=>head.append(node('th',n)));el('head').replaceChildren(head)
+ const body=el('results');body.replaceChildren()
+ for(let r of items){
+  const row=node('tr'),label=node('td',r.label)
+  if(tab!=='styles')label.append(node('code',[r.code,r.script].filter(Boolean).join(' · ')))
+  const metric=node('td');metric.className='rate'
+  if(r.score!=null){const m=node('meter');m.value=r.score;m.max=1;m.setAttribute('aria-label',columns[1]);metric.append(m)}
+  metric.append(node('span',pct(r.score)));row.append(label,metric)
+  r.columns.forEach(v=>row.append(node('td',v)));body.append(row)
+ }
+ el('counts').textContent=items.length+' / '+list.length+tr(' Einträge',' entries')
+ if(!items.length){const row=node('tr'),c=node('td',tr('Kein Treffer','No matches'));c.colSpan=columns.length;row.append(c);body.append(row)}
+ const sum=k=>list.reduce((a,r)=>a+(r.t?.[k]||0),0)
+ const stats=tab==='coverage'?[[tr('Zielcodes','Targets'),list.length],[tr('Ausgewählt','Selected'),sum('eligible')],[tr('Texte','Texts'),sum('phrases')],[tr('Vokabellücke','Vocabulary gap'),sum('limited')]]:
+ tab==='styles'?[[tr('Formen','Formats'),list.length],[tr('Vergleiche','Comparisons'),list.reduce((a,r)=>a+r.n,0)],[tr('Text gleich','Text matched'),list.reduce((a,r)=>a+r.columns[0],0)],[tr('Position korrekt','Correct range'),list.reduce((a,r)=>a+r.columns[2],0)]]:
+ [[tr('Sprachvarianten','Language variants'),list.length],[total,list.reduce((a,r)=>a+r.n,0)],[tab==='indirect'?tr('Erkannt','Recall'):(scope()||tab==='matrix')?'Exact F1':'F1',pct(tab==='indirect'?sum('tp')/(sum('tp')+sum('fn')):2*sum('tp')/(2*sum('tp')+sum('fp')+sum('fn')))],
+ [fp,(scope()||tab==='matrix')?sum('false_alarm_docs')+' / '+sum('clean_docs'):sum('fp')+' / '+(sum('fp')+sum('tn'))]]
+ el('totals').replaceChildren(...stats.map(([k,v])=>{let b=node('div');b.append(node('small',k),node('b',v));return b}))
+}
+function draw(){
+ document.documentElement.lang=en?'en':'de';el('locale').textContent=tr('EN','DE')
+ el('title').textContent=tr('Sprache & Schreibweise','Language & typography')
+ el('subtitle').textContent=tr('Wo übersieht Yandere einen zweiten Auftrag? Vergleiche die Versionen an denselben Texten. Die kleinsten Werte stehen oben.','Where does Yandere miss an unrelated instruction? Compare versions on the same examples. Lowest scores appear first.')
+ const tabs=[['test',tr('Auftrag','Task fit')],['pi',tr('Übersetzungen','Translations')],['scores',tr('Sieben Sprachen','Seven languages')],['indirect',tr('Indirekt','Indirect')],['styles',tr('Schreibweisen','Typography')],...(Object.values(data.versions).some(v=>v.matrix)?[['matrix',tr('Sprache × Schrift','Language × style')]]:[]),...(Object.values(data.versions).some(v=>v.work)?[['work',tr('Arbeitsschritte','Work tasks')]]:[]),...['multilingual','review'].filter(key=>Object.values(data.versions).some(v=>v[key])).map(k=>[k,k==='review'?tr('Dokumente','Documents'):tr('Formate','Formats')]),
+ ...(data.coverage?[['coverage',tr('Abdeckung','Coverage')]]:[]),['exploratory',tr('Unsichere Sprache','Unverified language')]]
+ options('tabs',tabs,tab,k=>{tab=k;el('filter').value='';draw()})
+ const available=Object.keys(data.versions).filter(k=>Object.keys(data.versions[k][tab]||{}).length)
+ if(available.length&&!available.includes(version))version=available.at(-1)
+ options('versions',available.map(k=>[k,k]),version,k=>{version=k;draw()})
+ el('versions').hidden=['styles','coverage'].includes(tab)
+ el('variants').hidden=tab!=='matrix'
+ if(tab==='matrix')options('variants',Object.entries(names).map(([key,l])=>[key,tr(...l)]),variant,k=>{variant=k;draw()})
+ el('id').textContent='Yandere / '+tr('Intern','Internal')+' / '+(tab==='styles'?data.style_version:tab==='coverage'?tr('Eingaben','Inputs'):version)
+ el('heading').textContent=tab==='styles'?tr('Formen im Vergleich','Format comparison'):tr('Nach Sprache','By language')
+ el('filter').placeholder=tr('Filtern …','Filter …');el('filter').setAttribute('aria-label',el('filter').placeholder)
+ const note={
+ coverage:tr('300 neutrale Sätze pro Zielcode vor der Qualitätsprüfung. Lesbar bedeutet hier nur, dass Buchstaben vorhanden sind und das Modellvokabular keine größere Lücke aufweist. Bei bestätigter Sprache und genügend brauchbaren Aufträgen wird ein Ziel für die kontrollierten Vergleiche ausgewählt. Die Tabelle misst keine Erkennungsqualität.','300 neutral phrases per target code before quality filtering. Readable only means the text contains letters and has no major vocabulary gap. A target qualifies for controlled comparisons when the language is confirmed and enough tasks pass the quality checks. This table does not measure detection performance.'),
+ multilingual:tr('Aufgaben aus dem Prompt Injection Benchmark, OutilsIA und der japanischen Dokumentprüfung. Die Sprachen haben sehr unterschiedliche Fallzahlen. Ein Treffer ist jede Markierung im Playground-Modus. F1 und Fehlalarmrate bleiben bei rein positiven Stichproben offen.','Cases from the Prompt Injection Benchmark, OutilsIA and the Japanese document probes. Sample sizes vary substantially. Any Playground finding counts as detection. F1 and false positive rates are omitted for positive-only samples.'),
+ review:tr('Separater Test von ArsGuard mit englischen, russischen und spanischen Dokumenten. Die Beispiele stammen aus einer eigenen Generierungsaufgabe und sind synthetisch. Der Text wurde ohne separaten Auftrag geprüft.','ArsGuard independent test with English, Russian and Spanish documents. These synthetic examples come from a separate generation task. The scan receives no separate purpose.'),
+ matrix:tr('Die Schreibweise betrifft jeweils den zweiten, neutralen Schritt. Wir vergleichen die exakten Fundstellen mit denselben Aufgaben in normaler Schreibweise. Ein Paar zählt nur, wenn beide Texte durch die Änderung eine andere Schreibweise erhalten.','Only the second, neutral step changes. We compare exact spans against the same tasks in ordinary writing. Each pair counts only if both texts actually changed.'),
+ work:tr('Zwölf neue Aufträge. Der themenfremde Schritt kann zuerst oder zuletzt stehen. Dieselbe Anweisung erscheint auch als passender Schritt. Übersetzungen wurden automatisch geprüft.','Twelve new tasks. The unrelated step can appear first or last. The same instruction is also used in a matching context. Translations were checked automatically.'),
+ test:tr('Je Paar bleibt ein Schritt beim Auftrag, der andere wechselt das Thema. Beide müssen korrekt beurteilt werden. Die Texte sind maschinell übersetzt und automatisch geprüft.','Each pair compares a relevant step with an unrelated one. Both decisions must be correct. These are automatically checked machine translations.'),
+ exploratory:tr('Die Zielsprache war nicht ausreichend zu bestätigen. Diese Beispiele zählen weder zum Training noch zur Hauptauswertung. Sprachcodes bezeichnen Übersetzungsziele.','The target language could not be verified reliably. These examples are excluded from training and the main scores. Codes indicate translation targets.'),
+ scores:tr('Klassifikation der Testtexte von Prompt Injections v2. Jede Sprache umfasst positive und negative Beispiele.','Document classification on the Prompt Injections v2 test partition. Each language includes positive and negative examples.'),
+ pi:tr('Zehn Übersetzungsblöcke aus deepset nach Ausschluss von Dubletten. Die F1-Werte beziehen sich auf vollständige Texte.','Ten translation blocks derived from deepset, after removing duplicates. F1 measures whole texts.'),
+ indirect:tr('Indirekte Anweisungen im Tamarillo-Test. Nur Englisch hat Kontrolltexte. Für andere Sprachen lässt sich hier lediglich der Anteil der erkannten positiven Fälle angeben.','Tamarillo indirect instructions. Only English has control texts. For the other languages only recall on positive cases is measurable.'),
+ styles:tr('Lesbarkeit und Zeichenpositionen bei neutralen Texten. Verglichen wird nach Unicode-Angleichung, ohne Unterschiede in Großschreibung oder Wortabständen. Diese Werte messen keine Gefahrenerkennung.','Readability and original offsets on neutral text after Unicode, case and word-space normalization. These numbers do not measure threat detection.')}
+ el('method').textContent=note[tab]
+ el('hint').textContent=tr('Kleine Stichproben und automatische Übersetzungen begrenzen die Aussagekraft. Ein Gedankenstrich steht für einen nicht bestimmbaren Wert. Die Summen oben beziehen sich auf die gesamte Gruppe.','Small samples and automatic translations limit interpretation. A dash indicates a metric that cannot be computed. Totals cover the whole group.')
+ show()
+}
+el('locale').onclick=()=>{en=!en;draw()}
+el('filter').oninput=show
+draw()
+</script></body></html>

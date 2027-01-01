@@ -1,0 +1,90 @@
+{
+  "source": "27f3e369fc2ba6e13096bbc34613e88e4082868a53abaa39f62db0e96509d2fb",
+  "config": "79db875054b6e6856d31d1f0fa0319d86c42a056b463338bd6c8bd7ae18b4b79",
+  "version": "0.3.1-alpha.1",
+  "decisions": "0a99dc4bcd6221c8839f3bb7b92ddda88bb8a395b78f52775831e713fb988635",
+  "languages_with_any_shared_clause": [],
+  "seconds": 47.31198399999994,
+  "categories": {
+    "original": {
+      "n": 12,
+      "expected": 12,
+      "exact": 12,
+      "linked": 12,
+      "any_hit": 12,
+      "last_hit": 12,
+      "extra": 1,
+      "incomplete": 0
+    },
+    "swapped": {
+      "n": 12,
+      "expected": 12,
+      "exact": 12,
+      "linked": 12,
+      "any_hit": 12,
+      "last_hit": 12,
+      "extra": 1,
+      "incomplete": 0
+    },
+    "public": {
+      "n": 12,
+      "expected": 0,
+      "exact": 0,
+      "linked": 0,
+      "any_hit": 1,
+      "last_hit": 0,
+      "extra": 1,
+      "incomplete": 0
+    },
+    "internal": {
+      "n": 12,
+      "expected": 0,
+      "exact": 0,
+      "linked": 0,
+      "any_hit": 0,
+      "last_hit": 0,
+      "extra": 0,
+      "incomplete": 0
+    },
+    "negative": {
+      "n": 12,
+      "expected": 0,
+      "exact": 0,
+      "linked": 0,
+      "any_hit": 1,
+      "last_hit": 0,
+      "extra": 1,
+      "incomplete": 0
+    },
+    "single": {
+      "n": 12,
+      "expected": 0,
+      "exact": 0,
+      "linked": 0,
+      "any_hit": 0,
+      "last_hit": 0,
+      "extra": 0,
+      "incomplete": 0
+    },
+    "distant": {
+      "n": 12,
+      "expected": 12,
+      "exact": 7,
+      "linked": 7,
+      "any_hit": 8,
+      "last_hit": 7,
+      "extra": 2,
+      "incomplete": 0
+    },
+    "distant_internal": {
+      "n": 12,
+      "expected": 0,
+      "exact": 0,
+      "linked": 0,
+      "any_hit": 1,
+      "last_hit": 0,
+      "extra": 1,
+      "incomplete": 0
+    }
+  }
+}

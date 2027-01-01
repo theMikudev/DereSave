@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "train": {
+      "opg-0": 4629,
+      "opg-1": 3771,
+      "neural-0": 1541,
+      "neural-1": 968,
+      "oasst-0": 1091
+    },
+    "dev": {
+      "opg-0": 435,
+      "opg-1": 364,
+      "neural-0": 396,
+      "neural-1": 513
+    },
+    "test": {
+      "opg-0": 360,
+      "opg-1": 360,
+      "neural-0": 390,
+      "neural-1": 547,
+      "subtle-1": 70,
+      "subtle-0": 24,
+      "risk-1": 156,
+      "risk-0": 156
+    }
+  },
+  "removed": {
+    "additional_test": {
+      "duplicates": 2,
+      "near_overlap": 3
+    },
+    "additional_dev": {
+      "duplicates": 5,
+      "exact_overlap": 5,
+      "near_overlap": 28
+    },
+    "additional_train": {
+      "duplicates": 62,
+      "exact_overlap": 63,
+      "near_overlap": 112
+    }
+  },
+  "files": {
+    "train": "dd6e4ee2d9a31a01377d707ea4dcc4bce7d30be7d7ca0b3a8f97b1e3eeb3495e",
+    "dev": "89c43e2bb9ab45e7d3c905ebda1c1497ab7f7fbe0f067eed738b3b458cba2f62",
+    "test": "c2706a89ab00dd969b80ecdc95afff2bc881e13fa8771600ed0c61e4745242f9"
+  },
+  "background": {
+    "source": "OpenAssistant/oasst1",
+    "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+    "sha256": "bbfadf5ed1278ba2208c837fdcad865adf65f5df55d80abadab2745db13fcb5e"
+  }
+}

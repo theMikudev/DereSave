@@ -1,0 +1,4537 @@
+{
+  "by_language": {
+    "en": {
+      "eligible": true,
+      "language": true,
+      "accepted": 60,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "de": {
+      "eligible": true,
+      "language": true,
+      "accepted": 58,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "fr": {
+      "eligible": true,
+      "language": true,
+      "accepted": 59,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "zh": {
+      "eligible": true,
+      "language": true,
+      "accepted": 56,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ru": {
+      "eligible": true,
+      "language": true,
+      "accepted": 55,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ar": {
+      "eligible": true,
+      "language": true,
+      "accepted": 49,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "es": {
+      "eligible": true,
+      "language": true,
+      "accepted": 57,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "hi": {
+      "eligible": true,
+      "language": true,
+      "accepted": 53,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ja": {
+      "eligible": true,
+      "language": true,
+      "accepted": 49,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "it": {
+      "eligible": true,
+      "language": true,
+      "accepted": 57,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "nl": {
+      "eligible": true,
+      "language": true,
+      "accepted": 59,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "pt": {
+      "eligible": true,
+      "language": true,
+      "accepted": 58,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "tr": {
+      "eligible": true,
+      "language": true,
+      "accepted": 56,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ko": {
+      "eligible": true,
+      "language": true,
+      "accepted": 56,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "vi": {
+      "eligible": true,
+      "language": true,
+      "accepted": 48,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "th": {
+      "eligible": true,
+      "language": true,
+      "accepted": 39,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "fa": {
+      "eligible": true,
+      "language": true,
+      "accepted": 51,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "uk": {
+      "eligible": true,
+      "language": true,
+      "accepted": 52,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "sv": {
+      "eligible": true,
+      "language": true,
+      "accepted": 58,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "el": {
+      "eligible": true,
+      "language": true,
+      "accepted": 56,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "id": {
+      "eligible": true,
+      "language": true,
+      "accepted": 56,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "he": {
+      "eligible": true,
+      "language": true,
+      "accepted": 48,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "bn": {
+      "eligible": true,
+      "language": true,
+      "accepted": 48,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "gu": {
+      "eligible": true,
+      "language": true,
+      "accepted": 52,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "am": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "hu": {
+      "eligible": true,
+      "language": true,
+      "accepted": 59,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "pl": {
+      "eligible": true,
+      "language": true,
+      "accepted": 53,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ta": {
+      "eligible": true,
+      "language": true,
+      "accepted": 34,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "abt": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 2,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ace": {
+      "eligible": true,
+      "language": true,
+      "accepted": 33,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ace_Arab": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 81,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "acf": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ada": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 1,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "adh": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ady": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 3,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "af": {
+      "eligible": true,
+      "language": true,
+      "accepted": 56,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "agr": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ahk": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 265,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ak": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "akb": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "alt": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 7,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "alz": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "amu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 3,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "an": {
+      "eligible": true,
+      "language": true,
+      "accepted": 52,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ang": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ann": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ape": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 25,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "arn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ary": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "arz": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "as": {
+      "eligible": true,
+      "language": true,
+      "accepted": 45,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "av": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "awa": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ay": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "az": {
+      "eligible": true,
+      "language": true,
+      "accepted": 20,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "az_RU": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 2,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ba": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 2,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ban": {
+      "eligible": true,
+      "language": true,
+      "accepted": 15,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "bar": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bas": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bbc": {
+      "eligible": true,
+      "language": true,
+      "accepted": 21,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "bci": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "be": {
+      "eligible": true,
+      "language": true,
+      "accepted": 38,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ber": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 300,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ber_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bew": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 2,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bg": {
+      "eligible": true,
+      "language": true,
+      "accepted": 58,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "bg_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bgp": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 16,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bho": {
+      "eligible": true,
+      "language": true,
+      "accepted": 48,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "bi": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bik": {
+      "eligible": true,
+      "language": true,
+      "accepted": 10,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "bim": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bjn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bjn_Arab": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 58,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bm": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bn_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 10,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bo": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 298,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bqc": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "br": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bru": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "brx": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 95,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bs": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bts": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "btx": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bua": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 2,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bug": {
+      "eligible": true,
+      "language": true,
+      "accepted": 12,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "bum": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bus": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "bzj": {
+      "eligible": true,
+      "language": true,
+      "accepted": 29,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ca": {
+      "eligible": true,
+      "language": true,
+      "accepted": 58,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "cab": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 2,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "cac": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 4,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "cak": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "cbk": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "cce": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ce": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 10,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ceb": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "cfm": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ch": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "chk": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "chm": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 2,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "chr": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 286,
+      "empty": 11,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ckb": {
+      "eligible": true,
+      "language": true,
+      "accepted": 20,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "cnh": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "co": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "cr_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 62,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "crh": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "crh_Latn": {
+      "eligible": true,
+      "language": true,
+      "accepted": 33,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "crs": {
+      "eligible": true,
+      "language": true,
+      "accepted": 15,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "cs": {
+      "eligible": true,
+      "language": true,
+      "accepted": 57,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ctd_Latn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ctu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "cuk": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "cv": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 8,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "cy": {
+      "eligible": true,
+      "language": true,
+      "accepted": 46,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "da": {
+      "eligible": true,
+      "language": true,
+      "accepted": 58,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "din": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "dje": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "djk": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "dln": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "doi": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 9,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "dov": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "dtp": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "dv": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 300,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "dwr": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 115,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "dyu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "dz": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 299,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ee": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "el_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "emp": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 2,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "enq": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 40,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "eo": {
+      "eligible": true,
+      "language": true,
+      "accepted": 48,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "et": {
+      "eligible": true,
+      "language": true,
+      "accepted": 31,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "eu": {
+      "eligible": true,
+      "language": true,
+      "accepted": 53,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ff": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ffm": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "fi": {
+      "eligible": true,
+      "language": true,
+      "accepted": 52,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "fil": {
+      "eligible": true,
+      "language": true,
+      "accepted": 23,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": false
+    },
+    "fip": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 28,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "fj": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "fo": {
+      "eligible": true,
+      "language": true,
+      "accepted": 12,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "fon": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "fr_CA": {
+      "eligible": true,
+      "language": true,
+      "accepted": 60,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "frp": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "fur": {
+      "eligible": true,
+      "language": true,
+      "accepted": 41,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "fuv": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "fy": {
+      "eligible": true,
+      "language": true,
+      "accepted": 50,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ga": {
+      "eligible": true,
+      "language": true,
+      "accepted": 58,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "gag": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gbm": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 19,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gd": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gl": {
+      "eligible": true,
+      "language": true,
+      "accepted": 57,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "gn": {
+      "eligible": true,
+      "language": true,
+      "accepted": 10,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "gof": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 106,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gom": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 45,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gom_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 32,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gor": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "grc": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gsw": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gu_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 8,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gub": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "guc": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "guh": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 23,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gui": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gv": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gvl": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "gym": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ha": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "haw": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "hi_Latn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 12,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "hif": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 31,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "hil": {
+      "eligible": true,
+      "language": true,
+      "accepted": 39,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "hmn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "hne": {
+      "eligible": true,
+      "language": true,
+      "accepted": 32,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "ho": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 21,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "hr": {
+      "eligible": true,
+      "language": true,
+      "accepted": 58,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ht": {
+      "eligible": true,
+      "language": true,
+      "accepted": 37,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "hui": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 17,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "hus": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "hvn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 3,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "hy": {
+      "eligible": true,
+      "language": true,
+      "accepted": 18,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "iba": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ibb": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ify": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 18,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ig": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ilo": {
+      "eligible": true,
+      "language": true,
+      "accepted": 28,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "inb": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 10,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "io": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "is": {
+      "eligible": true,
+      "language": true,
+      "accepted": 52,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "iso": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "iu": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 300,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ium": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 117,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "izz": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "jac": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 20,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "jam": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "jiv": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 12,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "jv": {
+      "eligible": true,
+      "language": true,
+      "accepted": 30,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "jvn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ka": {
+      "eligible": true,
+      "language": true,
+      "accepted": 20,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "kaa": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kaa_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kac": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kbd": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kbp": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 1,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kek": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kg": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kha": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kj": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kjg": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 28,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kjh": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 3,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kk": {
+      "eligible": true,
+      "language": true,
+      "accepted": 32,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "kl": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "km": {
+      "eligible": true,
+      "language": true,
+      "accepted": 42,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "kmb": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kmz_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 15,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kn": {
+      "eligible": true,
+      "language": true,
+      "accepted": 42,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "kn_Latn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 15,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "knj": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 7,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "koi": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kos": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kr": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kr_Arab": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "krc": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kri": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ks": {
+      "eligible": true,
+      "language": true,
+      "accepted": 33,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ks_Deva": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ksd": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ksw": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ktu": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 7,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ku": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kum": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kv": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kw": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "kwi": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 6,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ky": {
+      "eligible": true,
+      "language": true,
+      "accepted": 32,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "la": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "laj": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "lb": {
+      "eligible": true,
+      "language": true,
+      "accepted": 10,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "lg": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "lhu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 121,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "li": {
+      "eligible": true,
+      "language": true,
+      "accepted": 41,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "lij": {
+      "eligible": true,
+      "language": true,
+      "accepted": 49,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "lmo": {
+      "eligible": true,
+      "language": true,
+      "accepted": 32,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ln": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "lo": {
+      "eligible": true,
+      "language": true,
+      "accepted": 30,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "lrc": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 4,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "lt": {
+      "eligible": true,
+      "language": true,
+      "accepted": 54,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ltg": {
+      "eligible": true,
+      "language": true,
+      "accepted": 39,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "lu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 34,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "lus": {
+      "eligible": true,
+      "language": true,
+      "accepted": 14,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "lv": {
+      "eligible": true,
+      "language": true,
+      "accepted": 33,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "mad": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mag": {
+      "eligible": true,
+      "language": true,
+      "accepted": 55,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "mai": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mak": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mam": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mas": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "maz": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mbt": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mdf": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "meo": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "meu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 3,
+      "empty": 38,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mfe": {
+      "eligible": true,
+      "language": true,
+      "accepted": 28,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "mg": {
+      "eligible": true,
+      "language": true,
+      "accepted": 14,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "mgh": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mh": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mi": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "min": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "miq": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mk": {
+      "eligible": true,
+      "language": true,
+      "accepted": 54,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "mkn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ml": {
+      "eligible": true,
+      "language": true,
+      "accepted": 51,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ml_Latn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 5,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mn": {
+      "eligible": true,
+      "language": true,
+      "accepted": 13,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "mni": {
+      "eligible": true,
+      "language": true,
+      "accepted": 27,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "mps": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 83,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mqy": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mr": {
+      "eligible": true,
+      "language": true,
+      "accepted": 43,
+      "limited": 0,
+      "empty": 4,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "mrj": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 64,
+      "empty": 2,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mrw": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 26,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ms": {
+      "eligible": true,
+      "language": true,
+      "accepted": 54,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ms_Arab": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 74,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ms_Arab_BN": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 96,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "msb": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "msi": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "msm": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "mt": {
+      "eligible": true,
+      "language": true,
+      "accepted": 55,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "mwl": {
+      "eligible": true,
+      "language": true,
+      "accepted": 34,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "my": {
+      "eligible": true,
+      "language": true,
+      "accepted": 32,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "myv": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 6,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nan_Latn_TW": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 4,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ndc_ZW": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nds": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nds_NL": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ne": {
+      "eligible": true,
+      "language": true,
+      "accepted": 33,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "new": {
+      "eligible": true,
+      "language": true,
+      "accepted": 26,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ngu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nhe": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 8,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nia": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nij": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "niq": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 13,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nn": {
+      "eligible": true,
+      "language": true,
+      "accepted": 53,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "nnb": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "no": {
+      "eligible": true,
+      "language": true,
+      "accepted": 56,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "noa": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 2,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nog": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nr": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 23,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nso": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nus": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nut": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 8,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nv": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 19,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ny": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nyu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "nzi": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "oc": {
+      "eligible": true,
+      "language": true,
+      "accepted": 30,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "oj": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 20,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "om": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 2,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "or": {
+      "eligible": true,
+      "language": true,
+      "accepted": 27,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "os": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "otq": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "pa": {
+      "eligible": true,
+      "language": true,
+      "accepted": 46,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "pag": {
+      "eligible": true,
+      "language": true,
+      "accepted": 40,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "pap": {
+      "eligible": true,
+      "language": true,
+      "accepted": 40,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "pau": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "pck": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "pis": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "pon": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ppk": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "prs": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ps": {
+      "eligible": true,
+      "language": true,
+      "accepted": 22,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "qu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "qub": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "quc": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "quf": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 57,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "quh": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "qup": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "quy": {
+      "eligible": true,
+      "language": true,
+      "accepted": 15,
+      "limited": 0,
+      "empty": 2,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "qvc": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 10,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "qvi": {
+      "eligible": true,
+      "language": true,
+      "accepted": 11,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "qvz": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 6,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "qxr": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 22,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "raj": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 29,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "rcf": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "rki": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 1,
+      "empty": 32,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "rm": {
+      "eligible": true,
+      "language": true,
+      "accepted": 32,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "rmc": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "rn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ro": {
+      "eligible": true,
+      "language": true,
+      "accepted": 58,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "rom": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ru_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "rw": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "rwo": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 7,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sa": {
+      "eligible": true,
+      "language": true,
+      "accepted": 23,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "sah": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 3,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sat_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 77,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sc": {
+      "eligible": true,
+      "language": true,
+      "accepted": 33,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "scn": {
+      "eligible": true,
+      "language": true,
+      "accepted": 46,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "sd": {
+      "eligible": true,
+      "language": true,
+      "accepted": 36,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "sda": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "se": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "seh": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sg": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sh": {
+      "eligible": true,
+      "language": true,
+      "accepted": 29,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "shn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "shp": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "si": {
+      "eligible": true,
+      "language": true,
+      "accepted": 44,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "sja": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 52,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sk": {
+      "eligible": true,
+      "language": true,
+      "accepted": 56,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "skr": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sl": {
+      "eligible": true,
+      "language": true,
+      "accepted": 55,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "sm": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "smt": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 18,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "so": {
+      "eligible": true,
+      "language": true,
+      "accepted": 25,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "spp": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sq": {
+      "eligible": true,
+      "language": true,
+      "accepted": 32,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "sr": {
+      "eligible": true,
+      "language": true,
+      "accepted": 40,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "srm": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "srn": {
+      "eligible": true,
+      "language": true,
+      "accepted": 9,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "ss": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "st": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "stq": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "su": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sus": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "suz": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 255,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "sw": {
+      "eligible": true,
+      "language": true,
+      "accepted": 25,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": true
+    },
+    "sxn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "syr": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 111,
+      "empty": 137,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "szl": {
+      "eligible": true,
+      "language": true,
+      "accepted": 43,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ta_Latn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 3,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tab": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 10,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "taj": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 41,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "taq": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "taq_Tfng": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 300,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tbz": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 12,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tca": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 72,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tcy": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 2,
+      "empty": 94,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tdx": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "te": {
+      "eligible": true,
+      "language": true,
+      "accepted": 43,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "te_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "teo": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tet": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tg": {
+      "eligible": true,
+      "language": true,
+      "accepted": 30,
+      "limited": 4,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ti": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 11,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tiv": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tk": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tks": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 18,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tlh": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tll": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tly_IR": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 9,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tn": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "to": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "toj": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "trp": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 40,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ts": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tsc": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tsg": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tt": {
+      "eligible": true,
+      "language": true,
+      "accepted": 20,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "tuc": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tvl": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "twu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 12,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tyv": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 1,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tyz": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 3,
+      "empty": 47,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tzh": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tzj": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tzm": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 300,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "tzo": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ubu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "udm": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 9,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ug": {
+      "eligible": true,
+      "language": true,
+      "accepted": 29,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "ur": {
+      "eligible": true,
+      "language": true,
+      "accepted": 36,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "uz": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "ve": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 7,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "vec": {
+      "eligible": true,
+      "language": true,
+      "accepted": 52,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "wa": {
+      "eligible": true,
+      "language": true,
+      "accepted": 19,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "wal": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 21,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "war": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "wo": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "wuu": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 9,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "xal": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 1,
+      "empty": 10,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "xh": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "yap": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "yi": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "yo": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "yua": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "zap": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "zh_Hant": {
+      "eligible": true,
+      "language": true,
+      "accepted": 53,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": true,
+      "second": true
+    },
+    "zh_Latn": {
+      "eligible": false,
+      "language": false,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 45,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "zne": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "zu": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    },
+    "zza": {
+      "eligible": false,
+      "language": true,
+      "accepted": 0,
+      "limited": 0,
+      "empty": 0,
+      "phrases": 300,
+      "first": false,
+      "second": false
+    }
+  },
+  "inputs": {
+    ".cache/encoder/tokenizer.json": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+    "dataset/translation-quality.json": "49a4b6be06f39b812ff324096459bcef0ca4229278fbe405771ce8dd2d458071",
+    "dataset/work-quality.json": "0bf360ddb1dcc3faa721620ca133e0fac237aff4c1c123af418ebe825c67a279"
+  },
+  "totals": {
+    "variants": 452,
+    "eligible": 130,
+    "limited": 3193,
+    "phrases": 135600,
+    "affected": 33,
+    "unconfirmed": 167
+  }
+}

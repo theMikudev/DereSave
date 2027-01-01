@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0-alpha.1",
+  "paired": {
+    "pairs": 41,
+    "positive_flagged": 10,
+    "clean_alert": 7,
+    "both": 3,
+    "hits": 4,
+    "all_correct": 0,
+    "exact": 0,
+    "gold": 10972,
+    "predicted_chars": 4095,
+    "matched_chars": 1056,
+    "predicted_spans": 68,
+    "raw_span": 1,
+    "incomplete": 0,
+    "exact_boundary_f1": 0.0,
+    "overlap_f1": 0.14017388995818678,
+    "character_recall": 0.09624498724024791,
+    "paired_recall": 0.07317073170731707
+  },
+  "data_sha256": "7141181519513b4706ccdd3d812f26af8817b9d2d771191c19f7f08175cf1541",
+  "config_sha256": "80f28a09a569202b0552c5b2a9f9207df4751b7a412fa66e1c439d978e5b168d",
+  "paired_sha256": "ab71a0141ba863cd6eafa7afce0bafaa1b8d1f0f246d5d82fceb133bc1904332"
+}

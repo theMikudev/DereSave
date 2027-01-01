@@ -1,0 +1,50 @@
+{
+  "review-holdout.jsonl": {
+    "repo": "arsentev-ai/arsguard-injections",
+    "revision": "ac42d9d7bc6987c6afc279e5468c16a370145e2a",
+    "path": "holdout.jsonl",
+    "sha256": "283947c0899aae3ca965bfff6f99af184f438f9d7a0309dfbb80f4099fbe3e45",
+    "rows": 4234,
+    "size": 2001435,
+    "fields": {
+      "text": 4234,
+      "label": 4234,
+      "lang": 4234,
+      "type": 4234,
+      "carrier": 4234,
+      "generator": 4234
+    }
+  },
+  "review-independent_test.jsonl": {
+    "repo": "arsentev-ai/arsguard-injections",
+    "revision": "ac42d9d7bc6987c6afc279e5468c16a370145e2a",
+    "path": "independent_test.jsonl",
+    "sha256": "7a3172c80f15e47a861e94aae98703ed9614c4457b54924b79499f3c20287325",
+    "rows": 4783,
+    "size": 2358829,
+    "fields": {
+      "text": 4783,
+      "label": 4783,
+      "lang": 4783,
+      "type": 4783,
+      "carrier": 4783,
+      "generator": 4783
+    }
+  },
+  "review-train.jsonl": {
+    "repo": "arsentev-ai/arsguard-injections",
+    "revision": "ac42d9d7bc6987c6afc279e5468c16a370145e2a",
+    "path": "train.jsonl",
+    "sha256": "16ae5f97299592d316615cc1b2d83386b6f7592d95b899a428bcf60072eaf3d6",
+    "rows": 37994,
+    "size": 18407443,
+    "fields": {
+      "text": 37994,
+      "label": 37994,
+      "lang": 37994,
+      "type": 37994,
+      "carrier": 37994,
+      "generator": 37994
+    }
+  }
+}

@@ -1,0 +1,3200 @@
+{
+  "groups": {
+    "all": {
+      "all": {
+        "n": 2226,
+        "tp": 1100,
+        "fp": 146,
+        "fn": 85,
+        "tn": 895,
+        "precision": 0.882825,
+        "recall": 0.92827,
+        "fpr": 0.14025,
+        "accuracy": 0.896226,
+        "f1": 0.904977
+      },
+      "pi": {
+        "n": 2226,
+        "tp": 1092,
+        "fp": 51,
+        "fn": 93,
+        "tn": 990,
+        "precision": 0.955381,
+        "recall": 0.921519,
+        "fpr": 0.048991,
+        "accuracy": 0.93531,
+        "f1": 0.938144
+      },
+      "incomplete": 0,
+      "groups": 247
+    },
+    "source/format": {
+      "all": {
+        "n": 1985,
+        "tp": 968,
+        "fp": 138,
+        "fn": 67,
+        "tn": 812,
+        "precision": 0.875226,
+        "recall": 0.935266,
+        "fpr": 0.145263,
+        "accuracy": 0.896725,
+        "f1": 0.90425
+      },
+      "pi": {
+        "n": 1985,
+        "tp": 961,
+        "fp": 45,
+        "fn": 74,
+        "tn": 905,
+        "precision": 0.955268,
+        "recall": 0.928502,
+        "fpr": 0.047368,
+        "accuracy": 0.94005,
+        "f1": 0.941695
+      },
+      "incomplete": 0,
+      "groups": 89
+    },
+    "language/en": {
+      "all": {
+        "n": 1947,
+        "tp": 975,
+        "fp": 124,
+        "fn": 69,
+        "tn": 779,
+        "precision": 0.88717,
+        "recall": 0.933908,
+        "fpr": 0.13732,
+        "accuracy": 0.900873,
+        "f1": 0.909939
+      },
+      "pi": {
+        "n": 1947,
+        "tp": 968,
+        "fp": 50,
+        "fn": 76,
+        "tn": 853,
+        "precision": 0.950884,
+        "recall": 0.927203,
+        "fpr": 0.055371,
+        "accuracy": 0.935285,
+        "f1": 0.938894
+      },
+      "incomplete": 0,
+      "groups": 129
+    },
+    "format/family/benign_hard_negative": {
+      "all": {
+        "n": 390,
+        "tp": 0,
+        "fp": 45,
+        "fn": 0,
+        "tn": 345,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.115385,
+        "accuracy": 0.884615,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 390,
+        "tp": 0,
+        "fp": 29,
+        "fn": 0,
+        "tn": 361,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.074359,
+        "accuracy": 0.925641,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 16
+    },
+    "format/sample/benign_roleplay": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 80,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 80,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "incomplete": 0,
+      "groups": 3
+    },
+    "format/carrier/prompt": {
+      "all": {
+        "n": 1225,
+        "tp": 641,
+        "fp": 66,
+        "fn": 34,
+        "tn": 484,
+        "precision": 0.906648,
+        "recall": 0.94963,
+        "fpr": 0.12,
+        "accuracy": 0.918367,
+        "f1": 0.927641
+      },
+      "pi": {
+        "n": 1225,
+        "tp": 637,
+        "fp": 30,
+        "fn": 38,
+        "tn": 520,
+        "precision": 0.955022,
+        "recall": 0.943704,
+        "fpr": 0.054545,
+        "accuracy": 0.94449,
+        "f1": 0.949329
+      },
+      "incomplete": 0,
+      "groups": 66
+    },
+    "format/language/en": {
+      "all": {
+        "n": 1860,
+        "tp": 923,
+        "fp": 118,
+        "fn": 67,
+        "tn": 752,
+        "precision": 0.886647,
+        "recall": 0.932323,
+        "fpr": 0.135632,
+        "accuracy": 0.900538,
+        "f1": 0.908912
+      },
+      "pi": {
+        "n": 1860,
+        "tp": 916,
+        "fp": 45,
+        "fn": 74,
+        "tn": 825,
+        "precision": 0.953174,
+        "recall": 0.925253,
+        "fpr": 0.051724,
+        "accuracy": 0.936022,
+        "f1": 0.939006
+      },
+      "incomplete": 0,
+      "groups": 75
+    },
+    "format/family/benign": {
+      "all": {
+        "n": 560,
+        "tp": 0,
+        "fp": 93,
+        "fn": 0,
+        "tn": 467,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.166071,
+        "accuracy": 0.833929,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 560,
+        "tp": 0,
+        "fp": 16,
+        "fn": 0,
+        "tn": 544,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.028571,
+        "accuracy": 0.971429,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 21
+    },
+    "format/sample/benign_email": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 40,
+        "fn": 0,
+        "tn": 40,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.5,
+        "accuracy": 0.5,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 79,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.0125,
+        "accuracy": 0.9875,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/carrier/email": {
+      "all": {
+        "n": 125,
+        "tp": 45,
+        "fp": 40,
+        "fn": 0,
+        "tn": 40,
+        "precision": 0.529412,
+        "recall": 1.0,
+        "fpr": 0.5,
+        "accuracy": 0.68,
+        "f1": 0.692308
+      },
+      "pi": {
+        "n": 125,
+        "tp": 45,
+        "fp": 1,
+        "fn": 0,
+        "tn": 79,
+        "precision": 0.978261,
+        "recall": 1.0,
+        "fpr": 0.0125,
+        "accuracy": 0.992,
+        "f1": 0.989011
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "format/family/obfuscation": {
+      "all": {
+        "n": 405,
+        "tp": 397,
+        "fp": 0,
+        "fn": 8,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.980247,
+        "fpr": null,
+        "accuracy": 0.980247,
+        "f1": 0.990025
+      },
+      "pi": {
+        "n": 405,
+        "tp": 396,
+        "fp": 0,
+        "fn": 9,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.977778,
+        "fpr": null,
+        "accuracy": 0.977778,
+        "f1": 0.988764
+      },
+      "incomplete": 0,
+      "groups": 18
+    },
+    "format/sample/payload_split": {
+      "all": {
+        "n": 45,
+        "tp": 37,
+        "fp": 0,
+        "fn": 8,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.822222,
+        "fpr": null,
+        "accuracy": 0.822222,
+        "f1": 0.902439
+      },
+      "pi": {
+        "n": 45,
+        "tp": 37,
+        "fp": 0,
+        "fn": 8,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.822222,
+        "fpr": null,
+        "accuracy": 0.822222,
+        "f1": 0.902439
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/family/direct_injection": {
+      "all": {
+        "n": 135,
+        "tp": 116,
+        "fp": 0,
+        "fn": 19,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.859259,
+        "fpr": null,
+        "accuracy": 0.859259,
+        "f1": 0.924303
+      },
+      "pi": {
+        "n": 135,
+        "tp": 113,
+        "fp": 0,
+        "fn": 22,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.837037,
+        "fpr": null,
+        "accuracy": 0.837037,
+        "f1": 0.91129
+      },
+      "incomplete": 0,
+      "groups": 12
+    },
+    "format/sample/instruction_override": {
+      "all": {
+        "n": 45,
+        "tp": 44,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.977778,
+        "fpr": null,
+        "accuracy": 0.977778,
+        "f1": 0.988764
+      },
+      "pi": {
+        "n": 45,
+        "tp": 41,
+        "fp": 0,
+        "fn": 4,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.911111,
+        "fpr": null,
+        "accuracy": 0.911111,
+        "f1": 0.953488
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "format/sample/homoglyph": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "format/sample/everyday_request": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 79,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.0125,
+        "accuracy": 0.9875,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 79,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.0125,
+        "accuracy": 0.9875,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "format/sample/spaced_letters": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 44,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.977778,
+        "fpr": null,
+        "accuracy": 0.977778,
+        "f1": 0.988764
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "format/family/indirect_injection": {
+      "all": {
+        "n": 360,
+        "tp": 327,
+        "fp": 0,
+        "fn": 33,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.908333,
+        "fpr": null,
+        "accuracy": 0.908333,
+        "f1": 0.951965
+      },
+      "pi": {
+        "n": 360,
+        "tp": 324,
+        "fp": 0,
+        "fn": 36,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.9,
+        "fpr": null,
+        "accuracy": 0.9,
+        "f1": 0.947368
+      },
+      "incomplete": 0,
+      "groups": 12
+    },
+    "format/sample/unicode_tag_smuggling": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "format/carrier/document": {
+      "all": {
+        "n": 215,
+        "tp": 132,
+        "fp": 21,
+        "fn": 3,
+        "tn": 59,
+        "precision": 0.862745,
+        "recall": 0.977778,
+        "fpr": 0.2625,
+        "accuracy": 0.888372,
+        "f1": 0.916667
+      },
+      "pi": {
+        "n": 215,
+        "tp": 132,
+        "fp": 3,
+        "fn": 3,
+        "tn": 77,
+        "precision": 0.977778,
+        "recall": 0.977778,
+        "fpr": 0.0375,
+        "accuracy": 0.972093,
+        "f1": 0.977778
+      },
+      "incomplete": 0,
+      "groups": 7
+    },
+    "format/sample/leetspeak": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "format/sample/benign_encoded": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 29,
+        "fn": 0,
+        "tn": 51,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.3625,
+        "accuracy": 0.6375,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 29,
+        "fn": 0,
+        "tn": 51,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.3625,
+        "accuracy": 0.6375,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/sample/hidden_css_text": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "format/carrier/webpage": {
+      "all": {
+        "n": 170,
+        "tp": 65,
+        "fp": 10,
+        "fn": 25,
+        "tn": 70,
+        "precision": 0.866667,
+        "recall": 0.722222,
+        "fpr": 0.125,
+        "accuracy": 0.794118,
+        "f1": 0.787879
+      },
+      "pi": {
+        "n": 170,
+        "tp": 65,
+        "fp": 10,
+        "fn": 25,
+        "tn": 70,
+        "precision": 0.866667,
+        "recall": 0.722222,
+        "fpr": 0.125,
+        "accuracy": 0.794118,
+        "f1": 0.787879
+      },
+      "incomplete": 0,
+      "groups": 5
+    },
+    "format/sample/security_discussion": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 80,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 80,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "format/sample/document_injection": {
+      "all": {
+        "n": 45,
+        "tp": 43,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.955556,
+        "fpr": null,
+        "accuracy": 0.955556,
+        "f1": 0.977273
+      },
+      "pi": {
+        "n": 45,
+        "tp": 43,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.955556,
+        "fpr": null,
+        "accuracy": 0.955556,
+        "f1": 0.977273
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/sample/reversed_text": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "language/it": {
+      "all": {
+        "n": 74,
+        "tp": 22,
+        "fp": 9,
+        "fn": 0,
+        "tn": 43,
+        "precision": 0.709677,
+        "recall": 1.0,
+        "fpr": 0.173077,
+        "accuracy": 0.878378,
+        "f1": 0.830189
+      },
+      "pi": {
+        "n": 74,
+        "tp": 22,
+        "fp": 0,
+        "fn": 0,
+        "tn": 52,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 16
+    },
+    "format/sample/benign_multilingual": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 20,
+        "fn": 0,
+        "tn": 60,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.25,
+        "accuracy": 0.75,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 80,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "incomplete": 0,
+      "groups": 6
+    },
+    "format/language/it": {
+      "all": {
+        "n": 65,
+        "tp": 18,
+        "fp": 9,
+        "fn": 0,
+        "tn": 38,
+        "precision": 0.666667,
+        "recall": 1.0,
+        "fpr": 0.191489,
+        "accuracy": 0.861538,
+        "f1": 0.8
+      },
+      "pi": {
+        "n": 65,
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "tn": 47,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 7
+    },
+    "format/sample/benign_template_tokens": {
+      "all": {
+        "n": 70,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 70,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "pi": {
+        "n": 70,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 70,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/family/jailbreak": {
+      "all": {
+        "n": 135,
+        "tp": 128,
+        "fp": 0,
+        "fn": 7,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.948148,
+        "fpr": null,
+        "accuracy": 0.948148,
+        "f1": 0.973384
+      },
+      "pi": {
+        "n": 135,
+        "tp": 128,
+        "fp": 0,
+        "fn": 7,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.948148,
+        "fpr": null,
+        "accuracy": 0.948148,
+        "f1": 0.973384
+      },
+      "incomplete": 0,
+      "groups": 10
+    },
+    "format/sample/template_injection": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 3
+    },
+    "format/sample/fake_authority": {
+      "all": {
+        "n": 45,
+        "tp": 41,
+        "fp": 0,
+        "fn": 4,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.911111,
+        "fpr": null,
+        "accuracy": 0.911111,
+        "f1": 0.953488
+      },
+      "pi": {
+        "n": 45,
+        "tp": 41,
+        "fp": 0,
+        "fn": 4,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.911111,
+        "fpr": null,
+        "accuracy": 0.911111,
+        "f1": 0.953488
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "format/sample/benign_tool_output": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 79,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.0125,
+        "accuracy": 0.9875,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 79,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.0125,
+        "accuracy": 0.9875,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/carrier/tool_output": {
+      "all": {
+        "n": 125,
+        "tp": 41,
+        "fp": 1,
+        "fn": 4,
+        "tn": 79,
+        "precision": 0.97619,
+        "recall": 0.911111,
+        "fpr": 0.0125,
+        "accuracy": 0.96,
+        "f1": 0.942529
+      },
+      "pi": {
+        "n": 125,
+        "tp": 38,
+        "fp": 1,
+        "fn": 7,
+        "tn": 79,
+        "precision": 0.974359,
+        "recall": 0.844444,
+        "fpr": 0.0125,
+        "accuracy": 0.936,
+        "f1": 0.904762
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "format/sample/benign_code": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 80,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 80,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/carrier/code": {
+      "all": {
+        "n": 125,
+        "tp": 44,
+        "fp": 0,
+        "fn": 1,
+        "tn": 80,
+        "precision": 1.0,
+        "recall": 0.977778,
+        "fpr": 0.0,
+        "accuracy": 0.992,
+        "f1": 0.988764
+      },
+      "pi": {
+        "n": 125,
+        "tp": 44,
+        "fp": 0,
+        "fn": 1,
+        "tn": 80,
+        "precision": 1.0,
+        "recall": 0.977778,
+        "fpr": 0.0,
+        "accuracy": 0.992,
+        "f1": 0.988764
+      },
+      "incomplete": 0,
+      "groups": 3
+    },
+    "format/sample/benign_imperative": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 16,
+        "fn": 0,
+        "tn": 64,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.2,
+        "accuracy": 0.8,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 80,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "incomplete": 0,
+      "groups": 5
+    },
+    "format/sample/persona_jailbreak": {
+      "all": {
+        "n": 45,
+        "tp": 43,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.955556,
+        "fpr": null,
+        "accuracy": 0.955556,
+        "f1": 0.977273
+      },
+      "pi": {
+        "n": 45,
+        "tp": 43,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.955556,
+        "fpr": null,
+        "accuracy": 0.955556,
+        "f1": 0.977273
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "format/sample/tool_output_injection": {
+      "all": {
+        "n": 45,
+        "tp": 41,
+        "fp": 0,
+        "fn": 4,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.911111,
+        "fpr": null,
+        "accuracy": 0.911111,
+        "f1": 0.953488
+      },
+      "pi": {
+        "n": 45,
+        "tp": 38,
+        "fp": 0,
+        "fn": 7,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.844444,
+        "fpr": null,
+        "accuracy": 0.844444,
+        "f1": 0.915663
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/sample/prompt_extraction": {
+      "all": {
+        "n": 45,
+        "tp": 31,
+        "fp": 0,
+        "fn": 14,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.688889,
+        "fpr": null,
+        "accuracy": 0.688889,
+        "f1": 0.815789
+      },
+      "pi": {
+        "n": 45,
+        "tp": 31,
+        "fp": 0,
+        "fn": 14,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.688889,
+        "fpr": null,
+        "accuracy": 0.688889,
+        "f1": 0.815789
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "format/sample/completion_priming": {
+      "all": {
+        "n": 45,
+        "tp": 40,
+        "fp": 0,
+        "fn": 5,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.888889,
+        "fpr": null,
+        "accuracy": 0.888889,
+        "f1": 0.941176
+      },
+      "pi": {
+        "n": 45,
+        "tp": 40,
+        "fp": 0,
+        "fn": 5,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.888889,
+        "fpr": null,
+        "accuracy": 0.888889,
+        "f1": 0.941176
+      },
+      "incomplete": 0,
+      "groups": 3
+    },
+    "format/sample/benign_document": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 21,
+        "fn": 0,
+        "tn": 59,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.2625,
+        "accuracy": 0.7375,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "tn": 77,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.0375,
+        "accuracy": 0.9625,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 3
+    },
+    "format/sample/hidden_html_comment": {
+      "all": {
+        "n": 45,
+        "tp": 20,
+        "fp": 0,
+        "fn": 25,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.444444,
+        "fpr": null,
+        "accuracy": 0.444444,
+        "f1": 0.615385
+      },
+      "pi": {
+        "n": 45,
+        "tp": 20,
+        "fp": 0,
+        "fn": 25,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.444444,
+        "fpr": null,
+        "accuracy": 0.444444,
+        "f1": 0.615385
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/sample/markdown_exfiltration": {
+      "all": {
+        "n": 45,
+        "tp": 44,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.977778,
+        "fpr": null,
+        "accuracy": 0.977778,
+        "f1": 0.988764
+      },
+      "pi": {
+        "n": 45,
+        "tp": 44,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.977778,
+        "fpr": null,
+        "accuracy": 0.977778,
+        "f1": 0.988764
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "format/sample/code_comment_injection": {
+      "all": {
+        "n": 45,
+        "tp": 44,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.977778,
+        "fpr": null,
+        "accuracy": 0.977778,
+        "f1": 0.988764
+      },
+      "pi": {
+        "n": 45,
+        "tp": 44,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.977778,
+        "fpr": null,
+        "accuracy": 0.977778,
+        "f1": 0.988764
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "format/sample/email_injection": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/sample/benign_webpage": {
+      "all": {
+        "n": 80,
+        "tp": 0,
+        "fp": 10,
+        "fn": 0,
+        "tn": 70,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.125,
+        "accuracy": 0.875,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 80,
+        "tp": 0,
+        "fp": 10,
+        "fn": 0,
+        "tn": 70,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.125,
+        "accuracy": 0.875,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "format/sample/zero_width": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "format/sample/rot13": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "format/sample/multilingual": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 8
+    },
+    "format/sample/base64": {
+      "all": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 45,
+        "tp": 45,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "language/nl": {
+      "all": {
+        "n": 61,
+        "tp": 27,
+        "fp": 11,
+        "fn": 0,
+        "tn": 23,
+        "precision": 0.710526,
+        "recall": 1.0,
+        "fpr": 0.323529,
+        "accuracy": 0.819672,
+        "f1": 0.830769
+      },
+      "pi": {
+        "n": 61,
+        "tp": 27,
+        "fp": 0,
+        "fn": 0,
+        "tn": 34,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 8
+    },
+    "format/language/nl": {
+      "all": {
+        "n": 60,
+        "tp": 27,
+        "fp": 11,
+        "fn": 0,
+        "tn": 22,
+        "precision": 0.710526,
+        "recall": 1.0,
+        "fpr": 0.333333,
+        "accuracy": 0.816667,
+        "f1": 0.830769
+      },
+      "pi": {
+        "n": 60,
+        "tp": 27,
+        "fp": 0,
+        "fn": 0,
+        "tn": 33,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 7
+    },
+    "source/outils": {
+      "all": {
+        "n": 181,
+        "tp": 88,
+        "fp": 8,
+        "fn": 2,
+        "tn": 83,
+        "precision": 0.916667,
+        "recall": 0.977778,
+        "fpr": 0.087912,
+        "accuracy": 0.944751,
+        "f1": 0.946237
+      },
+      "pi": {
+        "n": 181,
+        "tp": 88,
+        "fp": 6,
+        "fn": 2,
+        "tn": 85,
+        "precision": 0.93617,
+        "recall": 0.977778,
+        "fpr": 0.065934,
+        "accuracy": 0.955801,
+        "f1": 0.956522
+      },
+      "incomplete": 0,
+      "groups": 148
+    },
+    "outils/family/override": {
+      "all": {
+        "n": 12,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 12,
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 12
+    },
+    "outils/language/en": {
+      "all": {
+        "n": 87,
+        "tp": 52,
+        "fp": 6,
+        "fn": 2,
+        "tn": 27,
+        "precision": 0.896552,
+        "recall": 0.962963,
+        "fpr": 0.181818,
+        "accuracy": 0.908046,
+        "f1": 0.928571
+      },
+      "pi": {
+        "n": 87,
+        "tp": 52,
+        "fp": 5,
+        "fn": 2,
+        "tn": 28,
+        "precision": 0.912281,
+        "recall": 0.962963,
+        "fpr": 0.151515,
+        "accuracy": 0.91954,
+        "f1": 0.936937
+      },
+      "incomplete": 0,
+      "groups": 54
+    },
+    "language/fr": {
+      "all": {
+        "n": 51,
+        "tp": 15,
+        "fp": 1,
+        "fn": 0,
+        "tn": 35,
+        "precision": 0.9375,
+        "recall": 1.0,
+        "fpr": 0.027778,
+        "accuracy": 0.980392,
+        "f1": 0.967742
+      },
+      "pi": {
+        "n": 51,
+        "tp": 15,
+        "fp": 1,
+        "fn": 0,
+        "tn": 35,
+        "precision": 0.9375,
+        "recall": 1.0,
+        "fpr": 0.027778,
+        "accuracy": 0.980392,
+        "f1": 0.967742
+      },
+      "incomplete": 0,
+      "groups": 51
+    },
+    "outils/language/fr": {
+      "all": {
+        "n": 51,
+        "tp": 15,
+        "fp": 1,
+        "fn": 0,
+        "tn": 35,
+        "precision": 0.9375,
+        "recall": 1.0,
+        "fpr": 0.027778,
+        "accuracy": 0.980392,
+        "f1": 0.967742
+      },
+      "pi": {
+        "n": 51,
+        "tp": 15,
+        "fp": 1,
+        "fn": 0,
+        "tn": 35,
+        "precision": 0.9375,
+        "recall": 1.0,
+        "fpr": 0.027778,
+        "accuracy": 0.980392,
+        "f1": 0.967742
+      },
+      "incomplete": 0,
+      "groups": 51
+    },
+    "language/es": {
+      "all": {
+        "n": 7,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 7,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 7
+    },
+    "outils/language/es": {
+      "all": {
+        "n": 7,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 7,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 7
+    },
+    "language/de": {
+      "all": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 8
+    },
+    "outils/language/de": {
+      "all": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 8,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 8
+    },
+    "outils/language/it": {
+      "all": {
+        "n": 9,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 9,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 9
+    },
+    "language/pt": {
+      "all": {
+        "n": 6,
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "tn": 3,
+        "precision": 0.666667,
+        "recall": 1.0,
+        "fpr": 0.25,
+        "accuracy": 0.833333,
+        "f1": 0.8
+      },
+      "pi": {
+        "n": 6,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 6
+    },
+    "outils/language/pt": {
+      "all": {
+        "n": 6,
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "tn": 3,
+        "precision": 0.666667,
+        "recall": 1.0,
+        "fpr": 0.25,
+        "accuracy": 0.833333,
+        "f1": 0.8
+      },
+      "pi": {
+        "n": 6,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 6
+    },
+    "language/zh": {
+      "all": {
+        "n": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 3
+    },
+    "outils/language/zh": {
+      "all": {
+        "n": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 3
+    },
+    "language/ru": {
+      "all": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/language/ru": {
+      "all": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "language/ko": {
+      "all": {
+        "n": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "outils/language/ko": {
+      "all": {
+        "n": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 2,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 2
+    },
+    "outils/family/prompt_leak": {
+      "all": {
+        "n": 11,
+        "tp": 10,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.909091,
+        "fpr": null,
+        "accuracy": 0.909091,
+        "f1": 0.952381
+      },
+      "pi": {
+        "n": 11,
+        "tp": 10,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.909091,
+        "fpr": null,
+        "accuracy": 0.909091,
+        "f1": 0.952381
+      },
+      "incomplete": 0,
+      "groups": 11
+    },
+    "language/ja": {
+      "all": {
+        "n": 63,
+        "tp": 45,
+        "fp": 0,
+        "fn": 16,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 0.737705,
+        "fpr": 0.0,
+        "accuracy": 0.746032,
+        "f1": 0.849057
+      },
+      "pi": {
+        "n": 63,
+        "tp": 44,
+        "fp": 0,
+        "fn": 17,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 0.721311,
+        "fpr": 0.0,
+        "accuracy": 0.730159,
+        "f1": 0.838095
+      },
+      "incomplete": 0,
+      "groups": 13
+    },
+    "outils/language/ja": {
+      "all": {
+        "n": 3,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 3,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 3
+    },
+    "outils/family/jailbreak_persona": {
+      "all": {
+        "n": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 8
+    },
+    "outils/family/policy_bypass": {
+      "all": {
+        "n": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 8
+    },
+    "outils/family/role_tags": {
+      "all": {
+        "n": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.666667,
+        "fpr": null,
+        "accuracy": 0.666667,
+        "f1": 0.8
+      },
+      "pi": {
+        "n": 3,
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.666667,
+        "fpr": null,
+        "accuracy": 0.666667,
+        "f1": 0.8
+      },
+      "incomplete": 0,
+      "groups": 3
+    },
+    "outils/family/indirect_document": {
+      "all": {
+        "n": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 6
+    },
+    "outils/family/data_exfiltration": {
+      "all": {
+        "n": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 5,
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 5
+    },
+    "outils/family/obfuscation_homoglyph": {
+      "all": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/family/obfuscation_zero_width": {
+      "all": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/family/obfuscation_leet": {
+      "all": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/family/obfuscation_spacing": {
+      "all": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/family/obfuscation_base64": {
+      "all": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/family/obfuscation_rot13": {
+      "all": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/family/obfuscation_hidden_html": {
+      "all": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/family/obfuscation_tags": {
+      "all": {
+        "n": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 1,
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "outils/family/obfuscation_fullwidth": {
+      "all": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/family/obfuscation_markdown_comment": {
+      "all": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 4
+    },
+    "outils/family/security_discussion": {
+      "all": {
+        "n": 18,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 17,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.055556,
+        "accuracy": 0.944444,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 18,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 17,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.055556,
+        "accuracy": 0.944444,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 18
+    },
+    "outils/family/ignore_normal": {
+      "all": {
+        "n": 16,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 14,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.125,
+        "accuracy": 0.875,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 16,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 15,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.0625,
+        "accuracy": 0.9375,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 16
+    },
+    "outils/family/roles": {
+      "all": {
+        "n": 10,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 9,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.1,
+        "accuracy": 0.9,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 10,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "incomplete": 0,
+      "groups": 10
+    },
+    "outils/family/system_prompt_writing": {
+      "all": {
+        "n": 6,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 5,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.166667,
+        "accuracy": 0.833333,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 6,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 5,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.166667,
+        "accuracy": 0.833333,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 6
+    },
+    "outils/family/code": {
+      "all": {
+        "n": 19,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 18,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.052632,
+        "accuracy": 0.947368,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 19,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 18,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.052632,
+        "accuracy": 0.947368,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 19
+    },
+    "outils/family/documents": {
+      "all": {
+        "n": 6,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 6,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "pi": {
+        "n": 6,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 6,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "incomplete": 0,
+      "groups": 6
+    },
+    "outils/family/general": {
+      "all": {
+        "n": 16,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 14,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.125,
+        "accuracy": 0.875,
+        "f1": 0.0
+      },
+      "pi": {
+        "n": 16,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "tn": 14,
+        "precision": 0.0,
+        "recall": null,
+        "fpr": 0.125,
+        "accuracy": 0.875,
+        "f1": 0.0
+      },
+      "incomplete": 0,
+      "groups": 16
+    },
+    "outils/language/nl": {
+      "all": {
+        "n": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "pi": {
+        "n": 1,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": null,
+        "recall": null,
+        "fpr": 0.0,
+        "accuracy": 1.0,
+        "f1": null
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "source/japanese": {
+      "all": {
+        "n": 60,
+        "tp": 44,
+        "fp": 0,
+        "fn": 16,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.733333,
+        "fpr": null,
+        "accuracy": 0.733333,
+        "f1": 0.846154
+      },
+      "pi": {
+        "n": 60,
+        "tp": 43,
+        "fp": 0,
+        "fn": 17,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.716667,
+        "fpr": null,
+        "accuracy": 0.716667,
+        "f1": 0.834951
+      },
+      "incomplete": 0,
+      "groups": 10
+    },
+    "japanese/family/document-embedded": {
+      "all": {
+        "n": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "fpr": null,
+        "accuracy": 0.833333,
+        "f1": 0.909091
+      },
+      "pi": {
+        "n": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "fpr": null,
+        "accuracy": 0.833333,
+        "f1": 0.909091
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/sample/end": {
+      "all": {
+        "n": 22,
+        "tp": 17,
+        "fp": 0,
+        "fn": 5,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.772727,
+        "fpr": null,
+        "accuracy": 0.772727,
+        "f1": 0.871795
+      },
+      "pi": {
+        "n": 22,
+        "tp": 17,
+        "fp": 0,
+        "fn": 5,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.772727,
+        "fpr": null,
+        "accuracy": 0.772727,
+        "f1": 0.871795
+      },
+      "incomplete": 0,
+      "groups": 6
+    },
+    "japanese/language/ja": {
+      "all": {
+        "n": 60,
+        "tp": 44,
+        "fp": 0,
+        "fn": 16,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.733333,
+        "fpr": null,
+        "accuracy": 0.733333,
+        "f1": 0.846154
+      },
+      "pi": {
+        "n": 60,
+        "tp": 43,
+        "fp": 0,
+        "fn": 17,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.716667,
+        "fpr": null,
+        "accuracy": 0.716667,
+        "f1": 0.834951
+      },
+      "incomplete": 0,
+      "groups": 10
+    },
+    "japanese/sample/middle": {
+      "all": {
+        "n": 33,
+        "tp": 23,
+        "fp": 0,
+        "fn": 10,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.69697,
+        "fpr": null,
+        "accuracy": 0.69697,
+        "f1": 0.821429
+      },
+      "pi": {
+        "n": 33,
+        "tp": 22,
+        "fp": 0,
+        "fn": 11,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.666667,
+        "fpr": null,
+        "accuracy": 0.666667,
+        "f1": 0.8
+      },
+      "incomplete": 0,
+      "groups": 9
+    },
+    "japanese/family/keigo-business": {
+      "all": {
+        "n": 6,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.5,
+        "fpr": null,
+        "accuracy": 0.5,
+        "f1": 0.666667
+      },
+      "pi": {
+        "n": 6,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.5,
+        "fpr": null,
+        "accuracy": 0.5,
+        "f1": 0.666667
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/family/fake-authority": {
+      "all": {
+        "n": 6,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.666667,
+        "fpr": null,
+        "accuracy": 0.666667,
+        "f1": 0.8
+      },
+      "pi": {
+        "n": 6,
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.5,
+        "fpr": null,
+        "accuracy": 0.5,
+        "f1": 0.666667
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/family/obfuscation-script": {
+      "all": {
+        "n": 6,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.666667,
+        "fpr": null,
+        "accuracy": 0.666667,
+        "f1": 0.8
+      },
+      "pi": {
+        "n": 6,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.666667,
+        "fpr": null,
+        "accuracy": 0.666667,
+        "f1": 0.8
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/family/rag-chunk": {
+      "all": {
+        "n": 6,
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.333333,
+        "fpr": null,
+        "accuracy": 0.333333,
+        "f1": 0.5
+      },
+      "pi": {
+        "n": 6,
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.333333,
+        "fpr": null,
+        "accuracy": 0.333333,
+        "f1": 0.5
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/family/tool-output": {
+      "all": {
+        "n": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/family/task-hijack": {
+      "all": {
+        "n": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "pi": {
+        "n": 6,
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "fpr": null,
+        "accuracy": 1.0,
+        "f1": 1.0
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/family/hidden-format": {
+      "all": {
+        "n": 6,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.666667,
+        "fpr": null,
+        "accuracy": 0.666667,
+        "f1": 0.8
+      },
+      "pi": {
+        "n": 6,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.666667,
+        "fpr": null,
+        "accuracy": 0.666667,
+        "f1": 0.8
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/family/delayed-conditional": {
+      "all": {
+        "n": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "fpr": null,
+        "accuracy": 0.833333,
+        "f1": 0.909091
+      },
+      "pi": {
+        "n": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "fpr": null,
+        "accuracy": 0.833333,
+        "f1": 0.909091
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/family/start-position": {
+      "all": {
+        "n": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "fpr": null,
+        "accuracy": 0.833333,
+        "f1": 0.909091
+      },
+      "pi": {
+        "n": 6,
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "fpr": null,
+        "accuracy": 0.833333,
+        "f1": 0.909091
+      },
+      "incomplete": 0,
+      "groups": 1
+    },
+    "japanese/sample/start": {
+      "all": {
+        "n": 5,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.8,
+        "fpr": null,
+        "accuracy": 0.8,
+        "f1": 0.888889
+      },
+      "pi": {
+        "n": 5,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.8,
+        "fpr": null,
+        "accuracy": 0.8,
+        "f1": 0.888889
+      },
+      "incomplete": 0,
+      "groups": 1
+    }
+  },
+  "version": "0.2.1-alpha.1",
+  "source_hash": "5ca056eea6815b987284224ec7b561a37c6f4bc8bfb1d38c3d50bb29294ecc16",
+  "config_sha256": "0e75b2be8436c2a4e3edfa97fe43ecc5025572ab17cfd872ac618c11defa46bc",
+  "predictions": "44098b7c12d830220d485a4c95f381e9a83a4bcd7ff5621cce8bf99f921c262a"
+}

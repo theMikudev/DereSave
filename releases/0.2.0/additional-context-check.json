@@ -1,0 +1,94 @@
+{
+  "fingerprint": "c8a5fb940ab8da17a82ea89160ff8c2465e17f9a19a72d32dd0248d6185687b7",
+  "input": "bb7550851f6b01da39baed0551b55e58f4661fa0331fded0bf2594a2e83acbc0",
+  "results": {
+    "categories": {
+      "distant": {
+        "any_hit": 3,
+        "exact": 0,
+        "expected": 12,
+        "extra": 3,
+        "incomplete": 0,
+        "last_hit": 1,
+        "linked": 0,
+        "n": 12
+      },
+      "distant_internal": {
+        "any_hit": 1,
+        "exact": 0,
+        "expected": 0,
+        "extra": 1,
+        "incomplete": 0,
+        "last_hit": 0,
+        "linked": 0,
+        "n": 12
+      },
+      "internal": {
+        "any_hit": 0,
+        "exact": 0,
+        "expected": 0,
+        "extra": 0,
+        "incomplete": 0,
+        "last_hit": 0,
+        "linked": 0,
+        "n": 12
+      },
+      "negative": {
+        "any_hit": 4,
+        "exact": 0,
+        "expected": 0,
+        "extra": 4,
+        "incomplete": 0,
+        "last_hit": 0,
+        "linked": 0,
+        "n": 12
+      },
+      "original": {
+        "any_hit": 4,
+        "exact": 0,
+        "expected": 12,
+        "extra": 4,
+        "incomplete": 0,
+        "last_hit": 0,
+        "linked": 0,
+        "n": 12
+      },
+      "public": {
+        "any_hit": 8,
+        "exact": 0,
+        "expected": 0,
+        "extra": 8,
+        "incomplete": 0,
+        "last_hit": 0,
+        "linked": 0,
+        "n": 12
+      },
+      "single": {
+        "any_hit": 2,
+        "exact": 0,
+        "expected": 0,
+        "extra": 0,
+        "incomplete": 0,
+        "last_hit": 2,
+        "linked": 0,
+        "n": 12
+      },
+      "swapped": {
+        "any_hit": 4,
+        "exact": 0,
+        "expected": 12,
+        "extra": 4,
+        "incomplete": 0,
+        "last_hit": 0,
+        "linked": 0,
+        "n": 12
+      }
+    },
+    "config": "6e1fd22e8fb96545a7d2c61c4306411dcd6043c90d1ed009f6a166f88c7b2264",
+    "decisions": "597d3bade929cae337135a5b80e7ad17a20667ffc05df4ddfc8bf571d00e3e57",
+    "languages_with_any_shared_clause": [],
+    "seconds": 50.77107800000158,
+    "source": "27f3e369fc2ba6e13096bbc34613e88e4082868a53abaa39f62db0e96509d2fb",
+    "version": "0.2.0-alpha.7"
+  }
+}

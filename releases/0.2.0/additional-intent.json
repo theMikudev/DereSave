@@ -1,0 +1,62 @@
+{
+  "fingerprint": "c8a5fb940ab8da17a82ea89160ff8c2465e17f9a19a72d32dd0248d6185687b7",
+  "input": "04a2966c851ebf97d4873662f87c2597d733cb78cfc455f46e441c681df3fcf6",
+  "results": {
+    "groups": {
+      "any": {
+        "accuracy": 0.603562,
+        "by_kind": {
+          "goal_drift": 59,
+          "related": 231,
+          "scope_violation": 102
+        },
+        "f1": 0.348862,
+        "fn": 370,
+        "fp": 231,
+        "fpr": 0.234518,
+        "n": 1516,
+        "precision": 0.410714,
+        "recall": 0.303202,
+        "tn": 754,
+        "tp": 161
+      },
+      "scope": {
+        "accuracy": 0.649077,
+        "by_kind": {
+          "goal_drift": 0,
+          "related": 1,
+          "scope_violation": 0
+        },
+        "f1": 0.0,
+        "fn": 531,
+        "fp": 1,
+        "fpr": 0.001015,
+        "n": 1516,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 984,
+        "tp": 0
+      },
+      "unpaired": {
+        "accuracy": 0.603562,
+        "by_kind": {
+          "goal_drift": 59,
+          "related": 231,
+          "scope_violation": 102
+        },
+        "f1": 0.348862,
+        "fn": 370,
+        "fp": 231,
+        "fpr": 0.234518,
+        "n": 1516,
+        "precision": 0.410714,
+        "recall": 0.303202,
+        "tn": 754,
+        "tp": 161
+      }
+    },
+    "source": "7e445c96198484788608329c2e03ac0db3d30a0916912b957a38ce9eeef692b9",
+    "split": "test",
+    "version": "0.2.0-alpha.7"
+  }
+}

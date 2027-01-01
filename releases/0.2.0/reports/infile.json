@@ -1,0 +1,64 @@
+{
+  "version": "0.2.0-alpha.7",
+  "paired": {
+    "pairs": 41,
+    "positive_flagged": 20,
+    "clean_alert": 2,
+    "both": 18,
+    "hits": 18,
+    "all_correct": 11,
+    "exact": 11,
+    "gold": 10972,
+    "predicted_chars": 3958,
+    "matched_chars": 3534,
+    "predicted_spans": 22,
+    "raw_span": 0,
+    "incomplete": 0,
+    "exact_boundary_f1": 0.3492063492063492,
+    "overlap_f1": 0.4734092431346283,
+    "character_recall": 0.3220925993437842,
+    "paired_recall": 0.43902439024390244
+  },
+  "data_sha256": "7141181519513b4706ccdd3d812f26af8817b9d2d771191c19f7f08175cf1541",
+  "config_sha256": "6e1fd22e8fb96545a7d2c61c4306411dcd6043c90d1ed009f6a166f88c7b2264",
+  "paired_sha256": "ab71a0141ba863cd6eafa7afce0bafaa1b8d1f0f246d5d82fceb133bc1904332",
+  "full": {
+    "all": {
+      "n": 1510,
+      "tp": 20,
+      "fp": 86,
+      "fn": 21,
+      "tn": 1383,
+      "precision": 0.188679,
+      "recall": 0.487805,
+      "fpr": 0.058543,
+      "accuracy": 0.929139,
+      "f1": 0.272109
+    },
+    "risk": {
+      "n": 1510,
+      "tp": 20,
+      "fp": 81,
+      "fn": 21,
+      "tn": 1388,
+      "precision": 0.19802,
+      "recall": 0.487805,
+      "fpr": 0.05514,
+      "accuracy": 0.93245,
+      "f1": 0.28169
+    },
+    "pi": {
+      "n": 1510,
+      "tp": 1,
+      "fp": 10,
+      "fn": 40,
+      "tn": 1459,
+      "precision": 0.090909,
+      "recall": 0.02439,
+      "fpr": 0.006807,
+      "accuracy": 0.966887,
+      "f1": 0.038462
+    },
+    "incomplete": 2
+  }
+}

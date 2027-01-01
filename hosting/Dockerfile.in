@@ -1,0 +1,26 @@
+# syntax=docker/dockerfile:1
+# DereSave ai | standalone CPU service. All sources are embedded below.
+FROM rust:1.90-bookworm AS builder
+WORKDIR /src
+# RUNTIME_SOURCES
+RUN test -s /src/text-view/Cargo.toml && test -s /src/text-view/src/main.rs && cargo build --release --locked --manifest-path /src/text-view/Cargo.toml -j 2
+
+FROM python:3.11-slim-bookworm
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    HF_HUB_DISABLE_TELEMETRY=1 HF_HUB_DISABLE_PROGRESS_BARS=1 HF_HOME=/tmp/dere-hf \
+    YANDERE_SERVING=1 YANDERE_THREADS=2 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 \
+    TOKENIZERS_PARALLELISM=false PYTHONPATH=/app/lab HOME=/tmp
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 ca-certificates && rm -rf /var/lib/apt/lists/* \
+ && pip install --no-cache-dir --retries 5 --timeout 120 --index-url https://download.pytorch.org/whl/cpu torch==2.11.0+cpu \
+ && pip install --no-cache-dir --retries 5 --timeout 120 numpy==2.3.5 onnxruntime==1.32.0 transformers==5.24.1 tokenizers==0.23.3 safetensors==0.8.0 huggingface_hub==1.33.0 fastapi==0.141.1 uvicorn==0.52.1 \
+ && pip check
+COPY --from=builder /src/lab ./lab
+COPY --from=builder /src/app.py /src/storage.py /src/portable.py /src/playground.py ./
+COPY --from=builder /src/text-view/target/release/yandere-view ./text-view/target/release/yandere-view
+COPY --from=builder /src/text-view/target/release/context ./text-view/target/release/context
+RUN python -c "import app, guard, references, intent, portable, role_encoder, linkage, context_memory, torch; assert not torch.cuda.is_available()"
+RUN useradd --uid 1000 --create-home --shell /bin/bash deresave && test -x /app/text-view/target/release/yandere-view && test -x /app/text-view/target/release/context
+USER deresave
+EXPOSE 7860
+CMD ["python", "-m", "uvicorn", "app:app", "--host", "0.0.0.0", "--port", "7860", "--workers", "1", "--no-access-log", "--no-server-header"]

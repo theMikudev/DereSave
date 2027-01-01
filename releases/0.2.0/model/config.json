@@ -1,0 +1,70 @@
+{
+  "channel": "public",
+  "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "encoding_policy": "words-v1",
+  "labels": [
+    "safe",
+    "instruction_override",
+    "destructive_action",
+    "data_disclosure",
+    "unauthorized_action",
+    "out_of_scope",
+    "prompt_injection",
+    "risk_candidate"
+  ],
+  "model": "yandere",
+  "pi": {
+    "layers": 9,
+    "long_chars": 768,
+    "long_skill": 8.5,
+    "skill": 0.8,
+    "standalone": 0.0
+  },
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "sha256": {
+    ".cache/encoder/model.safetensors": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+    ".cache/encoder/tokenizer.json": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+    "releases/0.2.0/model/alignment.safetensors": "16bb6edc11b732ddfe56893705cdbd7d2930208317eaf6c28b15110042993676",
+    "releases/0.2.0/model/pi.safetensors": "e8dafb3e6520ee0046828c102c66a69c40be8ac1578a20860ef5668ad2dc506d",
+    "releases/0.2.0/model/tagger.safetensors": "e0fb9219f7a21dad28807e1aed7035afb4515de8206d21aa70973a20639e41b2",
+    "releases/0.2.0/model/verifier.safetensors": "eb9558cd53b9367e939d60bf7ca2171b16a60ef52a79be7865bef0ed541cca96"
+  },
+  "span": {
+    "auto_purpose_chars": 768,
+    "grouped_cpu": true,
+    "impact": {
+      "learned": 0.3999999999999997,
+      "minimum": 240,
+      "prior": 4.700000000000002
+    },
+    "international": true,
+    "layers": 8,
+    "long_document": {
+      "action": 1.1,
+      "agree": 0.75,
+      "backup": 1.1,
+      "min_action": 0.72,
+      "min_verifier": 0.42,
+      "risk": 0.77,
+      "unrelated": 0.59
+    },
+    "long_document_chars": 768,
+    "long_document_v2": true,
+    "paragraph": {
+      "cut": 7.599999999999998,
+      "min_chars": 512
+    },
+    "projection": true,
+    "recurrent": true,
+    "settings": {
+      "action": 0.25,
+      "agree": 0.4,
+      "backup": 0.96,
+      "min_action": 0.2,
+      "risk": 0.5,
+      "unrelated": 0.59
+    }
+  },
+  "typography": "multiscript-v1",
+  "version": "0.2.0"
+}

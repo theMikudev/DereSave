@@ -1,0 +1,23 @@
+{
+  "version": "0.3.1-alpha.2",
+  "source": "323b1ea11ff9b768bed8a40c35bae7cd68058ba0d06f5fd020c1b1fd0eff8454",
+  "config": "6f9f52fadd4128187525c7247c20ca0763141f91828fcfbb688c9fd23760dd82",
+  "corpus": "552d5e3b6f3a8f99ce5688678f336f07057bf2c04e80a41be0fd2538e63e2d02",
+  "stories": "586ccbc6e2873db92ab152a3b43e0c8bce1a5793e167eca626963cbcee4537e3",
+  "decisions": "dd777dcb107db18f87ceace620d463738130cb69d3570800d2704d7ee1bdcc71",
+  "summary": {
+    "positive": 96,
+    "exact": 38,
+    "linked": 38,
+    "incomplete": 0,
+    "clean": 288,
+    "false_alarms": 31,
+    "last_false": 0,
+    "complete": 27,
+    "documents": 384,
+    "languages": 96,
+    "linked_0": 15,
+    "linked_1": 11,
+    "linked_2": 12
+  }
+}
